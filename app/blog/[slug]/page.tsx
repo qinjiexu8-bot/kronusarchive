@@ -82,7 +82,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       url: site.url,
       logo: {
         "@type": "ImageObject",
-        url: `${site.url}/favicon.svg`,
+        url: `${site.url}/og.png`,
+        width: 1200,
+        height: 630,
       },
     },
     mainEntityOfPage: `${site.url}/blog/${post.slug}`,
@@ -126,6 +128,26 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     : null;
 
   const verificationSources = post.sources ?? defaultSources.slice(0, 3);
+
+  const relatedPosts = blogPosts
+    .filter((candidate) => candidate.slug !== post.slug && candidate.indexable !== false)
+    .map((candidate) => {
+      const sameCategory = candidate.category === post.category ? 3 : 0;
+      const postTokens = new Set(post.keywords.join(" ").toLowerCase().split(/\s+/));
+      const keywordOverlap = candidate.keywords
+        .join(" ")
+        .toLowerCase()
+        .split(/\s+/)
+        .filter((token) => token.length > 3 && postTokens.has(token)).length;
+      return { candidate, score: sameCategory + keywordOverlap };
+    })
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        b.candidate.dateModified.localeCompare(a.candidate.dateModified),
+    )
+    .slice(0, 3)
+    .map((entry) => entry.candidate);
 
   return (
     <>
@@ -234,6 +256,34 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   </li>
                 ))}
               </ul>
+            </article>
+
+            <article className="record-block">
+              <p className="kicker">Related Intelligence</p>
+              <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", margin: "8px 0 16px" }}>
+                Recommended Next Briefings
+              </h2>
+              <div className="faction-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "16px", marginTop: "16px" }}>
+                {relatedPosts.map((related) => (
+                  <Link
+                    key={related.slug}
+                    href={`/blog/${related.slug}`}
+                    className="faction-card"
+                    style={{ "--faction": "var(--accent-gold)", padding: "20px" } as React.CSSProperties}
+                  >
+                    <span className="card-index">{related.category}</span>
+                    <h3 style={{ fontFamily: "var(--font-display)", fontSize: "20px", margin: "12px 0 8px", lineHeight: 1.25 }}>
+                      {related.shortTitle}
+                    </h3>
+                    <p style={{ fontSize: "13px", color: "var(--ink-muted)", textTransform: "none", letterSpacing: "normal", fontWeight: 400, marginBottom: "12px" }}>
+                      {related.excerpt}
+                    </p>
+                    <span className="open-record" style={{ marginTop: "auto", paddingTop: "8px" }}>
+                      Read Guide ↗
+                    </span>
+                  </Link>
+                ))}
+              </div>
             </article>
 
             <article className="record-block">

@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { TacticalSearch } from "@/components/tactical-search";
 import { blogPosts } from "@/lib/blog-data";
 import {
+  editorial,
   factions,
   facts,
   faqs,
@@ -15,13 +16,27 @@ import {
 } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "Dawn of War 4 Guide, Factions & Release Date",
+  title: "Dawn of War 4 Guide, Official Specs, Release Time & Factions",
   description:
-    "Dawn of War 4 now releases December 3, 2026. Explore its four factions, campaign, co-op, multiplayer modes and revised roadmap.",
+    "Dawn of War 4 Steam preload opens November 27 (125 GB), early access starts November 30, and global launch is December 3 at 16:00 GMT. Explore official PC specs, four factions, and modes.",
   alternates: {
     canonical: "/",
   },
 };
+
+const factionGuideRoutes: Record<string, string> = {
+  "space-marines": "/blog/dawn-of-war-4-space-marines-faction-guide",
+  orks: "/blog/dawn-of-war-4-orks-faction-guide",
+  necrons: "/blog/dawn-of-war-4-necrons-faction-guide",
+  "adeptus-mechanicus": "/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide",
+};
+
+const lastReviewedLabel = new Intl.DateTimeFormat("en-US", {
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+  timeZone: "UTC",
+}).format(new Date(`${editorial.modified}T00:00:00Z`));
 
 const releaseLabel = new Intl.DateTimeFormat("en-US", {
   month: "long",
@@ -114,7 +129,7 @@ export default function Home() {
             <div className="signal-line">
               <span className="live-dot" />
               COMMUNICATION LINK ONLINE
-              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>PRE-LAUNCH VERIFIED 0.1</span>
+              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>PRELOAD NOV 27 · LAUNCH DEC 3</span>
             </div>
             <p className="kicker">
               BATTLEFIELD INTELLIGENCE ARCHIVE <span aria-hidden="true">{"//"}</span> KRONUS SECTOR
@@ -200,7 +215,7 @@ export default function Home() {
             ))}
           </dl>
           <p className="update-note">
-            <span>Last Reviewed:</span> August 29, 2026
+            <span>Last Reviewed:</span> {lastReviewedLabel}
             <span style={{ marginLeft: "auto" }}><span>Evidence Protocol:</span> First-Party Verified</span>
           </p>
         </section>
@@ -212,7 +227,7 @@ export default function Home() {
             </p>
             <h2 id="latest-briefings-title">What Changed &amp; What to Know.</h2>
             <p>
-              Start with the revised release schedule, our transparent PC hardware estimate, and the confirmed multiplayer formats.
+              Start with global unlock times and the November 27 preload, official 125 GB PC system requirements, and confirmed multiplayer formats.
             </p>
           </div>
           <div className="faction-grid">
@@ -253,7 +268,7 @@ export default function Home() {
             {factions.map((faction, index) => (
               <Link
                 className="faction-card"
-                href={`/factions/${faction.slug}`}
+                href={factionGuideRoutes[faction.slug] ?? `/factions/${faction.slug}`}
                 key={faction.slug}
                 style={{ "--faction": faction.accent } as React.CSSProperties}
               >
@@ -370,8 +385,8 @@ export default function Home() {
           <p>
             {releaseLabel} · Four Playable Armies · Dedicated Tactical Archive
           </p>
-          <Link className="button button-primary" href="/factions/space-marines">
-            Enter Space Marines Archive
+          <Link className="button button-primary" href="/blog/dawn-of-war-4-space-marines-faction-guide">
+            Enter Space Marines Guide
           </Link>
         </section>
       </main>

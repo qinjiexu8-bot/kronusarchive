@@ -98,6 +98,11 @@ gtag('consent', 'default', {
   ad_personalization: 'denied',
   functionality_storage: 'granted',
   security_storage: 'granted',
+  region: [
+    'AT','BE','BG','CH','CY','CZ','DE','DK','EE','ES','FI','FR','GB','GR',
+    'HR','HU','IE','IS','IT','LI','LT','LU','LV','MT','NL','NO','PL','PT',
+    'RO','SE','SI','SK'
+  ],
   wait_for_update: 500
 });`,
             }}

@@ -30,8 +30,6 @@ export function GoogleAnalytics({ measurementId }: { measurementId: string }) {
     window.gtag("js", new Date());
     window.gtag("config", measurementId, {
       anonymize_ip: true,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false,
     });
 
     return () => script.remove();
@@ -50,9 +48,9 @@ function updateGoogleConsent(consent: AnalyticsConsent) {
 
   window.gtag("consent", "update", {
     analytics_storage: consent,
-    ad_storage: "denied",
-    ad_user_data: "denied",
-    ad_personalization: "denied",
+    ad_storage: consent,
+    ad_user_data: consent,
+    ad_personalization: consent,
   });
 }
 
@@ -96,11 +94,11 @@ export function AnalyticsConsentBanner() {
     >
       <div>
         <p className="kicker">Privacy Controls</p>
-        <h2 id="analytics-consent-title">Optional analytics</h2>
+        <h2 id="analytics-consent-title">Analytics &amp; Ad Preferences</h2>
         <p id="analytics-consent-description">
-          We use Google Analytics to understand which guides are useful. Analytics
-          storage stays off unless you accept. Advertising and personalized-ad
-          storage remain disabled. Read our <Link href="/privacy">Privacy Policy</Link>.
+          We use Google Analytics and Google AdSense to measure guide usefulness and
+          fund the archive. Choose whether to allow optional analytics and personalized
+          advertising cookies. Read our <Link href="/privacy">Privacy Policy</Link>.
         </p>
       </div>
       <div className="analytics-consent-actions">
@@ -108,7 +106,7 @@ export function AnalyticsConsentBanner() {
           Reject optional
         </button>
         <button type="button" className="button button-primary" onClick={() => saveConsent("granted")}>
-          Accept analytics
+          Accept all
         </button>
       </div>
     </section>

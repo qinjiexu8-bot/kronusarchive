@@ -102,7 +102,7 @@ export const blogPosts: BlogPost[] = [
 <p>Compared to our earlier October benchmark estimates (which assumed 8–16 GB RAM and 60–80 GB of disk space), the final Steam listing is noticeably heavier on memory, storage, and CPU threading:</p>
 <ul>
   <li><strong>125 GB Storage Footprint:</strong> This is significantly larger than older RTS titles. The allocation accounts for four distinct faction campaigns (70+ missions), high-resolution cinematics, Sync Kill animation assets, and Day-One patch headroom.</li>
-  <li><strong>32 GB Recommended RAM:</strong> While 16 GB meets the minimum floor, large-scale engagements featuring <a href="/factions/orks">Orks hordes</a>, <a href="/factions/necrons">Necrons late-game armies</a>, and multi-player skirmishes benefit heavily from 32 GB to prevent paging stutter.</li>
+  <li><strong>32 GB Recommended RAM:</strong> While 16 GB meets the minimum floor, large-scale engagements featuring <a href="/blog/dawn-of-war-4-orks-faction-guide">Orks hordes</a>, <a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons late-game armies</a>, and multi-player skirmishes benefit heavily from 32 GB to prevent paging stutter.</li>
   <li><strong>Windows 11 Official Target:</strong> Both minimum and recommended rows specify Windows 11 (64-bit). Although players have reported Windows 10 compatibility, official support and driver optimization focus on Windows 11.</li>
 </ul>
 
@@ -265,7 +265,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="edition-comparison">3. Standard vs. Commander Edition Feature Comparison</h2>
 <p>
-  Both editions include the exact same base game: four launch factions (<a href="/factions/space-marines">Space Marines</a>, <a href="/factions/orks">Orks</a>, <a href="/factions/necrons">Necrons</a>, and <a href="/factions/adeptus-mechanicus">Adeptus Mechanicus</a>), 70+ campaign missions (solo or 2-player co-op), Skirmish, competitive multiplayer, and Last Stand. US list prices below are subject to regional pricing and pre-purchase discounts.
+  Both editions include the exact same base game: four launch factions (<a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines</a>, <a href="/blog/dawn-of-war-4-orks-faction-guide">Orks</a>, <a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons</a>, and <a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus</a>), 70+ campaign missions (solo or 2-player co-op), Skirmish, competitive multiplayer, and Last Stand. US list prices below are subject to regional pricing and pre-purchase discounts.
 </p>
 
 <table class="data-table">
@@ -471,7 +471,7 @@ export const blogPosts: BlogPost[] = [
 <div class="official-notice-box"><strong>Quick answer:</strong> The Blood Ravens and Dark Angels share the Space Marines faction foundation, but official material gives them distinct identities. Blood Ravens favor flexible strategic combat; Dark Angels bring shock-and-awe through Deathwing and Ravenwing formations. Commander selection is the clearest confirmed gameplay difference.</div>
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#shared-foundation">shared units</a> · <a href="#chapter-differences">confirmed differences</a> · <a href="#dark-angels-units">Deathwing and Ravenwing</a> · <a href="#chapter-choice">which Chapter fits you</a></nav>
 <h2 id="shared-foundation">What Blood Ravens and Dark Angels share</h2>
-<p>Both Chapters belong to the <a href="/factions/space-marines">Space Marines</a>, an elite army built around strong individual squads, upgrades, preservation, fortifications, and rapid redeployment. The official campaign includes both Chapters, so this is more than a cosmetic paint choice. However, the publisher has not released a complete side-by-side roster or balance sheet.</p>
+<p>Both Chapters belong to the <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines</a>, an elite army built around strong individual squads, upgrades, preservation, fortifications, and rapid redeployment. The official campaign includes both Chapters, so this is more than a cosmetic paint choice. However, the publisher has not released a complete side-by-side roster or balance sheet.</p>
 <p>For faction-wide systems—including orbital structures, Reserves, the Thunderhawk Relay, and on-field reinforcement—see our <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines faction guide</a>.</p>
 <h2 id="chapter-differences">Confirmed Chapter differences</h2>
 <table class="data-table">
@@ -686,7 +686,7 @@ export const blogPosts: BlogPost[] = [
     contentHtml: `
 <h2>1. Optimal Noosphere Connection Network Patterns</h2>
 <p>
-  The <a href="/factions/adeptus-mechanicus">Adeptus Mechanicus (AdMech)</a> rely on spatial structure positioning. Buildings placed within the blue Noosphere grid aura form linked nodes, reducing unit production costs and boosting turret fire rates.
+  The <a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus (AdMech)</a> rely on spatial structure positioning. Buildings placed within the blue Noosphere grid aura form linked nodes, reducing unit production costs and boosting turret fire rates.
 </p>
 
 <table class="data-table">
@@ -1060,7 +1060,7 @@ export const blogPosts: BlogPost[] = [
 <table class="data-table">
   <thead><tr><th>Mechanic</th><th>Primary use</th><th>Main trade-off</th><th>Confirmed exception</th></tr></thead>
   <tbody>
-    <tr><td><strong>Cover</strong></td><td>Reduce ranged damage while holding a position</td><td>Melee and anti-cover Wargear can dislodge squads</td><td><a href="/factions/necrons">Necrons</a> do not use cover</td></tr>
+    <tr><td><strong>Cover</strong></td><td>Reduce ranged damage while holding a position</td><td>Melee and anti-cover Wargear can dislodge squads</td><td><a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons</a> do not use cover</td></tr>
     <tr><td><strong>Retreat</strong></td><td>Escape melee or reposition toward production</td><td>Temporary loss of unit control</td><td>Order becomes cancellable after the icon turns yellow</td></tr>
     <tr><td><strong>On-field reinforcement</strong></td><td>Replace squad models without leaving the field</td><td>Can drain the economy during prolonged fights</td><td>Necrons use a distinctive variant</td></tr>
   </tbody>
@@ -1068,7 +1068,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Directional cover and garrisonable structures</h2>
 <p>Directional cover protects a squad from the relevant approach, so facing and flanking matter. Garrisonable structures provide protection from all directions. The developers describe cover as an optimization rather than an automatic win condition: it can swing an otherwise close engagement, but positioning, weapons, abilities, and matchups still matter.</p>
-<p>Faction asymmetry changes how players create safe positions. <a href="/factions/orks">Orks</a> can construct their own cover, while the <a href="/factions/adeptus-mechanicus">Adeptus Mechanicus</a> can build a garrisonable structure. Necrons sit outside this normal cover loop entirely.</p>
+<p>Faction asymmetry changes how players create safe positions. <a href="/blog/dawn-of-war-4-orks-faction-guide">Orks</a> can construct their own cover, while the <a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus</a> can build a garrisonable structure. Necrons sit outside this normal cover loop entirely.</p>
 
 <h2>What breaks or bypasses cover?</h2>
 <ul>
@@ -1085,7 +1085,7 @@ export const blogPosts: BlogPost[] = [
 <p>On-field reinforcement lets players invest resources directly into an active engagement. Auto-reinforce can make squads significantly harder to remove, but placing too many units on automatic replacement can consume resources needed for production, upgrades, or tech. It is a battlefield advantage tied directly to economy management—not free healing.</p>
 
 <h2>How faction asymmetry changes preservation</h2>
-<p>The same preservation tool does not carry identical value for every army. <a href="/factions/space-marines">Space Marines</a> field elite squads whose veterancy may make a successful retreat especially valuable. Orks can push infrastructure forward and create cover, shortening the distance between production and battle. Adeptus Mechanicus units operate around a connected Noosphere that can reward holding prepared territory. Necrons skip normal cover and receive a distinct reinforcement implementation.</p>
+<p>The same preservation tool does not carry identical value for every army. <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines</a> field elite squads whose veterancy may make a successful retreat especially valuable. Orks can push infrastructure forward and create cover, shortening the distance between production and battle. Adeptus Mechanicus units operate around a connected Noosphere that can reward holding prepared territory. Necrons skip normal cover and receive a distinct reinforcement implementation.</p>
 <p>Those descriptions come from official previews, but the relative value is an editorial interpretation. Final unit prices, reinforcement rates, retreat paths, and veterancy bonuses will determine whether preservation-heavy play is economically optimal in a specific matchup.</p>
 
 <h2>A practical decision framework</h2>

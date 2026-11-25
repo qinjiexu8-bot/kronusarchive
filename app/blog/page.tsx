@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BlogArchiveClient } from "@/components/blog-archive-client";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { blogPosts } from "@/lib/blog-data";
@@ -49,7 +50,7 @@ export default function BlogIndexPage() {
                   Intel Briefings Archive.
                 </h1>
                 <p style={{ color: "var(--ink-muted)", fontSize: "18px", maxWidth: "680px" }}>
-                  Deep-dive articles targeting confirmed gameplay systems, system requirement forecasts, and tactical breakdowns for Warhammer 40,000: Dawn of War IV.
+                  Source-checked guides covering official PC system requirements, global launch and preload schedules, four faction playbooks, and multiplayer modes for Warhammer 40,000: Dawn of War IV.
                 </p>
               </div>
             </div>
@@ -57,27 +58,16 @@ export default function BlogIndexPage() {
         </section>
 
         <section className="shell" style={{ paddingBlock: "60px 100px" }}>
-          <div className="faction-grid">
-            {publishedPosts.map((post) => (
-              <article key={post.slug} className="faction-card" style={{ "--faction": "var(--accent-gold)" } as React.CSSProperties}>
-                <span className="card-index">{post.category}</span>
-                <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", margin: "16px 0 10px", lineHeight: 1.2 }}>
-                  <Link href={`/blog/${post.slug}`} style={{ color: "var(--ink)" }}>
-                    {post.title}
-                  </Link>
-                </h2>
-                <p style={{ color: "var(--ink-muted)", fontSize: "14px", textTransform: "none", letterSpacing: "normal", fontWeight: 400, marginBottom: "20px" }}>
-                  {post.excerpt}
-                </p>
-                <div style={{ marginTop: "auto", display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: "20px", borderTop: "1px dashed var(--border-dim)" }}>
-                  <small style={{ color: "var(--ink-subtle)", fontSize: "12px" }}>{post.readTime} · Updated {post.dateModified}</small>
-                  <Link href={`/blog/${post.slug}`} className="open-record" style={{ paddingTop: 0 }}>
-                    Read Briefing ↗
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
+          <BlogArchiveClient
+            posts={publishedPosts.map((post) => ({
+              slug: post.slug,
+              title: post.title,
+              excerpt: post.excerpt,
+              category: post.category,
+              readTime: post.readTime,
+              dateModified: post.dateModified,
+            }))}
+          />
         </section>
       </main>
       <SiteFooter />
