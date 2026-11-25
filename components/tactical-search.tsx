@@ -106,7 +106,7 @@ export function TacticalSearch() {
             {filteredFactions.map((faction) => (
               <Link
                 className="faction-card"
-                href={`/factions/${faction.slug}`}
+                href={`/blog/dawn-of-war-4-${faction.slug}-faction-guide`}
                 key={faction.slug}
                 style={{ "--faction": faction.accent } as React.CSSProperties}
               >

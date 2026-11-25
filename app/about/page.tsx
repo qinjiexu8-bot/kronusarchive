@@ -18,7 +18,7 @@ export default function AboutPage() {
     name: site.name,
     url: site.url,
     description: site.description,
-    logo: `${site.url}/favicon.svg`,
+    logo: `${site.url}/og.png`,
   };
 
   return (

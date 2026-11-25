@@ -44,7 +44,7 @@ export default function StandardsPage() {
         <section className="dossier-body shell">
           <aside className="dossier-summary">
             <p className="kicker">Archive Status</p>
-            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", margin: "8px 0 16px" }}>Pre-Launch Edition 0.1</h2>
+            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", margin: "8px 0 16px" }}>Launch Edition</h2>
             <p style={{ color: "var(--ink-muted)", fontSize: "14px" }}>
               The current archive combines first-party records with labeled estimates based on comparable games, series precedent, and observed material. Hands-on results begin after playable access.
             </p>

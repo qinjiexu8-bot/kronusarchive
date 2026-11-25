@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
 const issuesUrl = "https://github.com/qinjiexu8-bot/kronusarchive/issues";
+const contactEmail = "contact@kronusarchive.com";
 
 export const metadata: Metadata = {
   title: "Contact & Corrections",
@@ -47,13 +48,21 @@ export default function ContactPage() {
 
           <div>
             <article className="record-block blog-post-content">
-              <p className="kicker">01 // Submit a Report</p>
-              <h2>Public issue tracker</h2>
-              <p>Corrections and site problems can be submitted through the project&apos;s public GitHub issue tracker. Reports are public, so include only information that can safely appear on the open web.</p>
-              <p>A useful report includes the affected Kronus Archive URL, the sentence or feature in question, the proposed correction, and a publisher, developer, store, or other reliable source.</p>
-              <a className="button button-primary" href={issuesUrl} target="_blank" rel="noreferrer">
-                Open GitHub Issues ↗
-              </a>
+              <p className="kicker">01 // Direct Contact</p>
+              <h2>Email &amp; public issue tracker</h2>
+              <p>
+                For editorial corrections, privacy requests, advertising inquiries, or rights notices, email the editorial desk directly at{" "}
+                <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+              </p>
+              <p>You can also submit public corrections and source updates through the project&apos;s GitHub issue tracker. Reports posted on GitHub are public, so use email for private inquiries.</p>
+              <div className="hero-actions" style={{ marginTop: "16px" }}>
+                <a className="button button-primary" href={`mailto:${contactEmail}`}>
+                  Email {contactEmail}
+                </a>
+                <a className="button button-quiet" href={issuesUrl} target="_blank" rel="noreferrer">
+                  Open GitHub Issues ↗
+                </a>
+              </div>
             </article>
 
             <article className="record-block blog-post-content">
