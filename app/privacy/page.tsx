@@ -28,7 +28,7 @@ export default function PrivacyPage() {
               Privacy Policy.
             </h1>
             <p style={{ color: "var(--ink-muted)", fontSize: "18px" }}>
-              Last updated: August 29, 2026. Transparency regarding analytics, advertising, cookies, and data processing.
+              Last updated: November 25, 2026. Transparency regarding analytics, advertising, cookies, and data processing.
             </p>
           </div>
         </section>
@@ -82,10 +82,15 @@ export default function PrivacyPage() {
                 Google AdSense &amp; Advertising Cookies
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                Kronus Archive may use Google AdSense to display advertising. Where required, advertising cookies and related storage remain disabled until the visitor makes a choice through a consent interface. Google and its advertising partners may process device identifiers, browser information, approximate location, page activity, and ad interactions to deliver, measure, and prevent fraud in advertising.
+                Kronus Archive uses Google AdSense to display advertising. Third-party vendors, including Google, use cookies to serve ads based on a visitor&apos;s prior visits to this website or other websites. Where required (such as in the EEA, UK, and applicable US states), advertising cookies and related storage remain subject to visitor consent controls. Google and its advertising partners may process device identifiers, browser information, approximate location, page activity, and ad interactions to deliver, measure, and prevent fraud in advertising.
               </p>
               <p style={{ color: "var(--ink-muted)" }}>
-                Visitors may receive non-personalized ads when consent for personalized advertising is unavailable or declined, subject to Google&apos;s regional controls and applicable law. Advertising partners operate under their own privacy policies. Learn more in <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noreferrer" style={{ color: "var(--accent-gold)" }}>Google&apos;s advertising privacy information</a>.
+                Visitors may opt out of personalized advertising by visiting{" "}
+                <a href="https://myadcenter.google.com/" target="_blank" rel="noreferrer" style={{ color: "var(--accent-gold)" }}>Google Ads Settings</a>{" "}
+                or opt out of third-party vendor cookies for personalized advertising via{" "}
+                <a href="https://www.aboutads.info/choices/" target="_blank" rel="noreferrer" style={{ color: "var(--accent-gold)" }}>aboutads.info</a>.
+                Visitors may receive non-personalized ads when consent for personalized advertising is unavailable or declined. Learn more in{" "}
+                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noreferrer" style={{ color: "var(--accent-gold)" }}>Google&apos;s advertising privacy information</a>.
               </p>
             </article>
 

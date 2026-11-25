@@ -4,7 +4,9 @@ export const site = {
   description:
     "An independent, source-led field guide to Warhammer 40,000: Dawn of War IV.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://kronusarchive.com",
+  preloadDate: "2026-11-27",
   releaseDate: "2026-12-03",
+  releaseTimeGmt: "16:00 GMT",
   earlyUnlockDate: "2026-11-30",
   steamUrl:
     "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
@@ -13,7 +15,7 @@ export const site = {
 export const editorial = {
   name: "Kronus Archive Editorial Desk",
   published: "2026-08-01",
-  modified: "2026-08-29",
+  modified: "2026-11-25",
 } as const;
 
 export type Faction = {
@@ -148,43 +150,43 @@ export const features = [
 
 export const roadmap = [
   {
+    date: "27 NOV 2026",
+    label: "Steam Preload",
+    detail: "Preload opens ahead of launch (125 GB storage required).",
+  },
+  {
     date: "30 NOV 2026",
     label: "Commander Edition",
-    detail: "Three-day early unlock begins.",
+    detail: "Three-day advance access begins.",
   },
   {
     date: "03 DEC 2026",
     label: "Global PC launch",
-    detail: "Standard release on Steam.",
+    detail: "Worldwide Steam unlock at 16:00 GMT.",
   },
   {
     date: "2027 · DATES TBA",
-    label: "Free operations",
-    detail: "Crusade mode, map packs, mission editor, and commander scenarios remain planned on the revised roadmap.",
-  },
-  {
-    date: "POST-LAUNCH",
-    label: "Aftermath expansion",
-    detail: "A deeper campaign and an additional playable faction.",
+    label: "Year One & Aftermath",
+    detail: "Free operations, Crusade mode, and the Aftermath expansion with a new faction.",
   },
 ] as const;
 
 export const facts = [
-  ["Release date", "December 3, 2026"],
+  ["Release date", "December 3, 2026 · 16:00 GMT"],
+  ["Steam preload", "November 27, 2026 · 125 GB storage"],
   ["Early unlock", "November 30 · Commander Edition"],
-  ["Platform", "Windows PC via Steam"],
+  ["Platform", "Windows 11 PC (64-bit) via Steam"],
   ["Launch factions", "Space Marines, Orks, Necrons, Adeptus Mechanicus"],
   ["Campaign", "70+ missions · solo or two-player co-op"],
   ["Other modes", "Skirmish, multiplayer, and Last Stand"],
-  ["Developer", "KING Art Games"],
-  ["Publisher", "Deep Silver"],
+  ["Developer / Publisher", "KING Art Games / Deep Silver"],
 ] as const;
 
 export const faqs = [
   {
     question: "When is Dawn of War 4 coming out?",
     answer:
-      "Deep Silver moved Warhammer 40,000: Dawn of War IV from September 17 to December 3, 2026 for Windows PC via Steam. Commander Edition advance access now begins November 30.",
+      "Warhammer 40,000: Dawn of War IV launches globally on Steam on December 3, 2026 at 16:00 GMT. Steam preload begins November 27, and Commander Edition advance access opens November 30.",
   },
   {
     question: "What factions are in Dawn of War IV?",
@@ -204,12 +206,12 @@ export const faqs = [
   {
     question: "Is Dawn of War IV coming to PlayStation or Xbox?",
     answer:
-      "Only the Windows PC version has been officially confirmed. No PlayStation or Xbox release has been announced as of August 29, 2026.",
+      "Only the Windows PC version via Steam has been officially confirmed. No PlayStation or Xbox release has been announced as of November 25, 2026.",
   },
   {
-    question: "Are the Dawn of War 4 system requirements available?",
+    question: "What are the official Dawn of War 4 PC system requirements?",
     answer:
-      "Final PC requirements remain unpublished. Our system-requirements guide provides a clearly labeled estimate based on comparable modern RTS games until Deep Silver posts official specifications.",
+      "Steam lists Windows 11 (64-bit) and 125 GB of storage for both tiers. Minimum specs require an i5-10600K or Ryzen 5 2600X, 16 GB RAM, and a GTX 1660 or RX 5700; recommended specs list an i7-12700 or Ryzen 5 7600X, 32 GB RAM, and an RTX 3060 Ti or RX 9060 (8GB).",
   },
 ] as const;
 

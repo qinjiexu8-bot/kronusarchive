@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/blog-data";
-import { site } from "@/lib/site-data";
+import { editorial, site } from "@/lib/site-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const updated = new Date("2026-08-29T00:00:00Z");
+  const updated = new Date(`${editorial.modified}T00:00:00Z`);
   
   const baseRoutes: MetadataRoute.Sitemap = [
     {

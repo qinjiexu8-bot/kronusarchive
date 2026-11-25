@@ -20,187 +20,252 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   {
     slug: "dawn-of-war-4-system-requirements-speculations",
-    title: "Dawn of War 4 System Requirements: Estimated PC Specs",
-    seoTitle: "Dawn of War 4 System Requirements: PC Specs Estimate",
-    shortTitle: "Dawn of War 4 System Requirements",
-    excerpt: "Dawn of War 4 PC requirements checked October 22: what Steam confirms, estimated minimum and recommended specs, storage guidance and a PC checklist.",
+    title: "Dawn of War 4 System Requirements: Official PC Specs & 125 GB Storage",
+    seoTitle: "Dawn of War 4 System Requirements: Official PC Specs",
+    shortTitle: "Dawn of War 4 Official PC System Requirements",
+    excerpt: "Official Dawn of War 4 PC system requirements checked November 25: Windows 11 64-bit, 16 GB minimum / 32 GB recommended RAM, GTX 1660 to RTX 3060 Ti, and 125 GB storage.",
     datePublished: "2026-08-01",
-    dateModified: "2026-10-22",
+    dateModified: "2026-11-25",
     author: "Kronus Archive Tech Desk",
     category: "System Specs",
     readTime: "8 min read",
-    keywords: ["Dawn of War 4 system requirements", "Dawn of War IV PC specs", "Dawn of War 4 hardware"],
-    officialStatus: "Editorial estimate — official specs not yet announced",
+    keywords: [
+      "Dawn of War 4 system requirements",
+      "Dawn of War IV official PC specs",
+      "Dawn of War 4 download size 125GB",
+      "Dawn of War 4 32GB RAM",
+    ],
+    officialStatus: "Publisher Confirmed: Official Steam PC Specs Live",
     sources: [
-      { label: "Dawn of War IV Steam listing", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+      { label: "Dawn of War IV Steam listing (Official PC Requirements)", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
       { label: "Dawn of War IV official FAQ", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
       { label: "Release date update and optimization note", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/release-date-update" },
-      { label: "Iron Harvest system requirements", publisher: "Steam", href: "https://store.steampowered.com/app/826630/Iron_Harvest/" },
-      { label: "Company of Heroes 3 system requirements", publisher: "Steam", href: "https://store.steampowered.com/app/1677280/Company_of_Heroes_3/" },
-      { label: "Tempest Rising PC system requirements", publisher: "Saber Support", href: "https://support.saber.games/hc/en/tempest-rising/articles/pc-system-requirements-2" },
     ],
     faqs: [
-      { question: "What are the estimated Dawn of War 4 system requirements?", answer: "Our working minimum is a Ryzen 5 1600 or Core i5-8600, GTX 1060 6GB or RX 580 8GB, 8 GB RAM, and roughly 60 GB of SSD space. For 1080p high settings, we would target a Ryzen 5 5600X or Core i5-11600K, RTX 3060 Ti or RX 6700 XT, and 16 GB RAM. These are estimates, not official requirements." },
-      { question: "Are the Dawn of War 4 system requirements official?", answer: "No. Steam currently confirms only a 64-bit processor and operating system. The named hardware on this page is an editorial estimate based on comparable RTS games and may change when Deep Silver publishes final specifications." },
-      { question: "Will Dawn of War 4 require Windows 11?", answer: "The supported Windows versions have not been confirmed. Older comparison games list Windows 10, but that does not establish support for Dawn of War IV. Wait for the final OS requirement before changing your operating system for this game." },
-      { question: "How much storage does Dawn of War 4 need?", answer: "The official download and installed sizes are not published in the Steam requirements checked October 22. Our 60–80 GB SSD allowance is a planning estimate, not a measured file size. Allow additional headroom for updates and do not treat it as a confirmed download requirement." },
-      { question: "Should I upgrade my PC before launch?", answer: "A system near the estimated recommended tier should be a sensible target for modern 1080p RTS gaming, but avoid buying a new GPU solely for Dawn of War 4 until official performance targets appear. An SSD and 16 GB RAM are lower-risk upgrades." },
+      { question: "What are the official Dawn of War 4 minimum PC requirements?", answer: "The official Steam minimum requirements are Windows 11 (64-bit), an Intel Core i5-10600K or AMD Ryzen 5 2600X, 16 GB RAM, an NVIDIA GeForce GTX 1660 or AMD Radeon RX 5700, Shader Model 6.0 support, and 125 GB of available storage space." },
+      { question: "What are the official Dawn of War 4 recommended PC specs?", answer: "The official recommended specs are Windows 11 (64-bit), an Intel Core i7-12700 or AMD Ryzen 5 7600X, 32 GB RAM, an NVIDIA GeForce RTX 3060 Ti or AMD Radeon RX 9060 (8GB), and 125 GB of available storage." },
+      { question: "Why does Dawn of War 4 need 125 GB of storage?", answer: "The 125 GB requirement covers roughly 100 GB for the base game installation plus headroom for high-resolution cinematics across all four faction campaigns, patches, and upcoming updates." },
+      { question: "Does Dawn of War 4 really require 32 GB of RAM?", answer: "Minimum RAM is 16 GB, which is sufficient to run the game. The 32 GB recommended specification provides headroom for large late-game RTS battles, 4v4 multiplayer matches, and background applications." },
+      { question: "Will Dawn of War 4 work on Windows 10?", answer: "Steam officially lists Windows 11 (64-bit) for both minimum and recommended tiers. While players have noted Windows 10 compatibility, Windows 11 is the officially supported target OS for troubleshooting and launch patches." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Official status, checked October 22:</strong> Steam still lists a 64-bit processor and operating system, with the OS marked “Coming soon.” It does not yet give CPU, GPU, RAM or storage specifications. <strong>Our planning estimate:</strong> i5-8600 / Ryzen 5 1600, GTX 1060 6GB / RX 580 8GB and 8 GB RAM at the lower end; i5-11600K / Ryzen 5 5600X, RTX 3060 Ti / RX 6700 XT and 16 GB RAM for more headroom. Confidence is medium-low. These are not tested performance targets.</div>
+<div class="official-notice-box"><strong>Updated November 25, 2026 — Official Specs Confirmed:</strong> Deep Silver and KING Art Games have published the official Steam PC system requirements ahead of the November 27 preload. The game targets <strong>Windows 11 (64-bit)</strong>, requires <strong>125 GB of storage</strong>, starts at <strong>16 GB RAM / GTX 1660</strong>, and recommends <strong>32 GB RAM / RTX 3060 Ti</strong>.</div>
 
-<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#estimated-specs">estimated specs</a> · <a href="#comparison-method">comparison games</a> · <a href="#pc-checklist">check your PC</a> · <a href="#storage-size">storage</a> · <a href="#upgrade-advice">upgrade advice</a> · <a href="#estimate-limits">uncertainty</a></nav>
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#official-specs">official specs table</a> · <a href="#key-takeaways">what stands out</a> · <a href="#upgrade-advice">can your PC run it</a> · <a href="#storage-size">125 GB storage &amp; preload</a> · <a href="#pc-checklist">pre-launch checklist</a></nav>
 
-<h2 id="estimated-specs">Estimated Dawn of War 4 PC requirements</h2>
-<p>This guide is for PC players deciding whether to wait, upgrade or investigate their existing hardware. The <a href="https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/">Steam requirements section</a> remains incomplete as of October 22. Keep the official-status column separate from our comparison-based estimates below. A closed-beta invitation or a successful run on someone else's PC is not a published minimum specification.</p>
+<h2 id="official-specs">Official Dawn of War 4 PC System Requirements</h2>
+<p>The table below reflects the official specifications listed on the <a href="https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/">Dawn of War IV Steam store page</a> as of November 25, 2026. If you bookmarked this page when it carried pre-launch editorial estimates, those placeholder rows have been fully replaced with the publisher-confirmed hardware tiers.</p>
 
 <table class="data-table">
   <thead>
     <tr>
       <th>Hardware Component</th>
-      <th>Official status</th>
-      <th>Our estimated minimum</th>
-      <th>Our safer 1080p target</th>
+      <th>Official Minimum</th>
+      <th>Official Recommended</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Operating System</strong></td>
-      <td>64-bit OS required</td>
-      <td>Exact Windows version unconfirmed</td>
-      <td>Check final supported OS before upgrading</td>
+      <td>Windows 11 (64-bit)</td>
+      <td>Windows 11 (64-bit)</td>
     </tr>
     <tr>
       <td><strong>Processor (CPU)</strong></td>
-      <td>64-bit processor required</td>
-      <td>Core i5-8600 / Ryzen 5 1600</td>
-      <td>Core i5-11600K / Ryzen 5 5600X</td>
+      <td>Intel Core i5-10600K / AMD Ryzen 5 2600X</td>
+      <td>Intel Core i7-12700 / AMD Ryzen 5 7600X</td>
     </tr>
     <tr>
       <td><strong>Memory (RAM)</strong></td>
-      <td>Not announced</td>
-      <td>8 GB</td>
-      <td>16 GB</td>
+      <td>16 GB RAM</td>
+      <td>32 GB RAM</td>
     </tr>
     <tr>
       <td><strong>Graphics Card (GPU)</strong></td>
-      <td>Not announced</td>
-      <td>GTX 1060 6GB / RX 580 8GB</td>
-      <td>RTX 3060 Ti / RX 6700 XT-class</td>
+      <td>NVIDIA GeForce GTX 1660 / AMD Radeon RX 5700</td>
+      <td>NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 9060 (8GB)</td>
+    </tr>
+    <tr>
+      <td><strong>DirectX / Shader Model</strong></td>
+      <td>Shader Model 6.0 (DirectX 12)</td>
+      <td>Shader Model 6.0 (DirectX 12)</td>
     </tr>
     <tr>
       <td><strong>Storage</strong></td>
-      <td>Not announced</td>
-      <td>60 GB available; SSD recommended</td>
-      <td>60–80 GB available on SSD</td>
+      <td>125 GB available space</td>
+      <td>125 GB available space (SSD recommended)</td>
     </tr>
   </tbody>
 </table>
 
-<p>The “minimum” column should be read as a plausible low-settings entry point, not a promise of 1080p/60 FPS. The safer target deliberately leaves headroom for large battles, effects, later campaign missions, and multiplayer maps.</p>
-
-<h2 id="comparison-method">How we produced the estimate</h2>
-<p>We used games that overlap with Dawn of War IV in developer history, genre, battlefield scale, or release period. None is a perfect benchmark, so the estimate weights the newer, more demanding reference more heavily.</p>
-<table class="data-table">
-  <thead><tr><th>Reference game</th><th>Why it is relevant</th><th>Minimum</th><th>Recommended</th></tr></thead>
-  <tbody>
-    <tr><td><strong>Iron Harvest</strong></td><td>Previous large-scale RTS from KING Art Games</td><td>i5-4460, GTX 960 4GB, 8 GB RAM</td><td>i7-8700K, RTX 2060, 16 GB RAM</td></tr>
-    <tr><td><strong>Company of Heroes 3</strong></td><td>Modern squad RTS with cover, destruction, and large tactical battles</td><td>6th-gen 4-core i5, GTX 950, 8 GB RAM</td><td>8th-gen 8-core i7, GTX 1660, 16 GB RAM</td></tr>
-    <tr><td><strong>Tempest Rising</strong></td><td>Recent cinematic base-building RTS with armies and modern effects</td><td>i5-8600, GTX 1060/RX 580, 8 GB RAM</td><td>i5-11600K, RTX 3060 Ti, 16 GB RAM</td></tr>
-  </tbody>
-</table>
-<p>Our estimate begins near Tempest Rising because Dawn of War IV launches in 2026 and advertises large armies, detailed Sync Kills, base construction, four asymmetric factions, and a campaign exceeding 70 missions. We do not assume identical engines or optimization; the comparison only provides a defensible planning band.</p>
-
-<h2 id="upgrade-advice">Can your PC probably run Dawn of War 4?</h2>
-<p>These tiers are an editorial comparison, not compatibility results. Laptop GPUs with similar names can have different power limits, and CPU, GPU and memory must be considered together.</p>
+<h2 id="key-takeaways">Three Big Takeaways From the Official Specs</h2>
+<p>Compared to our earlier October benchmark estimates (which assumed 8–16 GB RAM and 60–80 GB of disk space), the final Steam listing is noticeably heavier on memory, storage, and CPU threading:</p>
 <ul>
-  <li><strong>GTX 1060 / RX 580 with 8 GB RAM:</strong> likely in minimum territory. Expect compromises and wait for official targets before buying the game for this PC.</li>
-  <li><strong>GTX 1660 Super / RTX 2060 with 16 GB RAM:</strong> likely playable at 1080p with adjusted settings, but large-battle performance is uncertain.</li>
-  <li><strong>RTX 3060 Ti / RX 6700 XT with a Ryzen 5 5600X-class CPU:</strong> our current safer 1080p target.</li>
-  <li><strong>Integrated graphics:</strong> possible only if official optimization is unusually broad; do not plan around it yet.</li>
-  <li><strong>Steam Deck:</strong> no verified compatibility or performance target has been announced.</li>
+  <li><strong>125 GB Storage Footprint:</strong> This is significantly larger than older RTS titles. The allocation accounts for four distinct faction campaigns (70+ missions), high-resolution cinematics, Sync Kill animation assets, and Day-One patch headroom.</li>
+  <li><strong>32 GB Recommended RAM:</strong> While 16 GB meets the minimum floor, large-scale engagements featuring <a href="/factions/orks">Orks hordes</a>, <a href="/factions/necrons">Necrons late-game armies</a>, and multi-player skirmishes benefit heavily from 32 GB to prevent paging stutter.</li>
+  <li><strong>Windows 11 Official Target:</strong> Both minimum and recommended rows specify Windows 11 (64-bit). Although players have reported Windows 10 compatibility, official support and driver optimization focus on Windows 11.</li>
 </ul>
-<p>RTS performance can become CPU-limited when unit counts, pathfinding, AI, and simulation load increase. A newer six-core processor may matter as much as moving one GPU tier higher. An SSD and 16 GB RAM are relatively safe general upgrades; buying a high-end graphics card solely for this game is harder to justify before official testing.</p>
 
-<h2 id="pc-checklist">Check your PC before deciding on an upgrade</h2>
-<ol><li><strong>Record exact parts:</strong> note your full CPU model, GPU model, dedicated graphics memory and installed RAM. “Core i7” alone is not specific enough to compare generations.</li><li><strong>Record the machine type:</strong> distinguish a laptop GPU from a desktop card with a similar name.</li><li><strong>Choose your goal:</strong> write down resolution, graphics preferences and whether a stable lower frame rate is acceptable.</li><li><strong>Check free SSD space:</strong> leave room for your operating system and other applications as well as the game.</li><li><strong>Wait before buying parts solely for this title:</strong> compare the final official table with your notes, then look for repeatable tests at your intended settings.</li></ol>
+<h2 id="upgrade-advice">Can Your PC Run Dawn of War 4?</h2>
+<p>Keep in mind that laptop GPUs carry lower power limits than desktop cards with matching model numbers, and large RTS battles often hit CPU limits before GPU limits.</p>
+<ul>
+  <li><strong>GTX 1660 / RX 5700 with 16 GB RAM:</strong> Meets the official minimum floor. Plan for 1080p at Low-to-Medium settings, dialing back shadows and physics effects during large 3v3 or 4v4 battles.</li>
+  <li><strong>RTX 2060 / RTX 3060 with 16 GB RAM:</strong> Comfortably above minimum on the GPU side, though heavy late-game skirmishes may be memory- or CPU-bound if your processor is older than an i5-10600K.</li>
+  <li><strong>RTX 3060 Ti / RX 9060 (8GB) with 32 GB RAM &amp; i7-12700 / Ryzen 5 7600X:</strong> Matches the official recommended tier for smooth high-detail 1080p/1440p play across both campaign and multiplayer.</li>
+  <li><strong>Older 8 GB RAM or GTX 1060 Rigs:</strong> Below the official minimum specification. Upgrading system RAM to 16–32 GB and ensuring an SSD install are the highest-impact steps before launch.</li>
+  <li><strong>Steam Deck / Handheld PCs:</strong> No official Steam Deck Verified badge has been announced yet; the 125 GB footprint and CPU-heavy RTS simulation make desktop PC the primary target at launch.</li>
+</ul>
 
-<h2 id="storage-size">Download size and installed size are not the same</h2>
-<p>The 60–80 GB range above is our disk-space allowance, not a confirmed download. Compression and patch installation can make download size, installed size and temporary free-space needs differ. Do not delete files or purchase a drive solely to meet this estimate. Recheck the store and launcher when preload details are published.</p>
-<p>For access timing, see our <a href="/blog/dawn-of-war-4-release-date-editions-early-access">release and early-unlock guide</a>. For what the current test actually offers, read the <a href="/blog/dawn-of-war-4-multiplayer-modes-guide#beta-access">closed-beta section</a>. Neither article substitutes for a hardware benchmark.</p>
+<h2 id="storage-size">125 GB Storage &amp; November 27 Preload Preparation</h2>
+<p>Steam preload opens on <strong>November 27, 2026</strong>, giving both Commander Edition (November 30 advance access) and Standard Edition (December 3 global launch) buyers time to download before unlock. Leave at least <strong>135–150 GB free on an SSD</strong> so Steam has temporary unpacking headroom during preload decryption and the Day-One patch.</p>
+<p>For exact global unlock hours by time zone, check our updated <a href="/blog/dawn-of-war-4-release-date-editions-early-access">Dawn of War 4 release time, preload &amp; early access guide</a>. If you are still deciding which army to play first, see our <a href="/blog/dawn-of-war-4-factions-compared">four launch factions comparison</a>.</p>
 
-<h2 id="estimate-limits">What could make this estimate wrong?</h2>
-<p>The final engine, graphics presets, resolution targets, upscaling support, campaign scale, and optimization are unknown. Official “minimum” labels also vary: one publisher may target 720p/30 FPS while another expects 1080p. Our confidence is therefore <strong>medium-low</strong> for individual parts but <strong>medium</strong> for the broader conclusion that 16 GB RAM, an SSD, and an RTX 2060-to-3060-class GPU form a sensible pre-launch planning range.</p>
-<p>When Deep Silver publishes the real table, this article will replace estimated rows with official specifications while retaining the comparison for context.</p>
+<h2 id="pc-checklist">Pre-Launch PC Checklist (Before Nov 30 / Dec 3)</h2>
+<ol>
+  <li><strong>Clear 135+ GB on your fastest SSD:</strong> Avoid installing a 125 GB modern RTS on a mechanical HDD, which will severely slow campaign and multiplayer map loads.</li>
+  <li><strong>Update GPU drivers:</strong> Install the latest NVIDIA Game Ready or AMD Adrenalin drivers published ahead of the December 3 launch window.</li>
+  <li><strong>Verify RAM speed &amp; capacity:</strong> If you are on 16 GB RAM, close browsers and background overlays during 4v4 multiplayer or late-game Last Stand waves.</li>
+  <li><strong>Confirm DirectX 12 / Shader Model 6.0 support:</strong> Ensure Windows updates are current so required runtime libraries are already in place before preload decrypts.</li>
+</ol>
 `,
   },
   {
     slug: "dawn-of-war-4-release-date-editions-early-access",
-    title: "Dawn of War 4 Release Date Delayed to December 3",
-    seoTitle: "Dawn of War 4 Release Date: Dec 3 Delay",
-    shortTitle: "Dawn of War 4 Release Date & Editions",
-    excerpt: "Dawn of War 4 was delayed to December 3, 2026. See the new November 30 Commander unlock, why the date moved, editions, and roadmap impact.",
+    title: "Dawn of War 4 Release Time, Preload & Early Access Guide",
+    seoTitle: "Dawn of War 4 Release Time, Preload & Editions",
+    shortTitle: "Dawn of War 4 Release Time & Preload",
+    excerpt: "Dawn of War 4 Steam preload opens November 27 (125 GB), Commander Edition unlocks November 30, and global launch goes live December 3 at 16:00 GMT. See all time zones.",
     datePublished: "2026-08-01",
-    dateModified: "2026-08-29",
+    dateModified: "2026-11-25",
     author: "Kronus Archive Commercial Desk",
     category: "Pre-order & Editions",
     readTime: "9 min read",
-    keywords: ["Dawn of War 4 release date", "Dawn of War 4 Commander Edition", "Dawn of War 4 pre-order bonus"],
-    officialStatus: "Publisher Confirmed: December 3, 2026 Launch",
+    keywords: [
+      "Dawn of War 4 release time",
+      "Dawn of War 4 preload date",
+      "Dawn of War 4 early access time",
+      "Dawn of War 4 Commander Edition",
+    ],
+    officialStatus: "Preload Nov 27 · Early Access Nov 30 · Global Launch Dec 3 (16:00 GMT)",
     sources: [
       { label: "Release date update", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/release-date-update" },
       { label: "Editions and DLC plans", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed" },
       { label: "Dawn of War IV Steam listing", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
     ],
     faqs: [
-      { question: "When does Dawn of War 4 release?", answer: "Dawn of War IV now releases for Windows PC on December 3, 2026. Deep Silver delayed the game from its previous September 17 date." },
-      { question: "When does Commander Edition advance access begin?", answer: "The revised three-day advance-access date is November 30, 2026 for eligible Commander Edition purchases." },
-      { question: "How much is the Commander Edition?", answer: "The US Steam list price is $89.99, with a 10% pre-purchase price of $80.99 as checked on August 12, 2026. Regional prices can differ." },
-      { question: "What is included in the Commander Edition?", answer: "It includes the base game, Blood Ravens Story Prologue, Aftermath campaign expansion with a new faction, digital soundtrack, and the announced Year One expansion content." },
+      { question: "What time does Dawn of War 4 release globally?", answer: "Warhammer 40,000: Dawn of War IV unlocks globally on Steam on December 3, 2026 at 16:00 GMT (8:00 AM PT / 11:00 AM ET / 17:00 CET / 00:00 CST on December 4)." },
+      { question: "When does Dawn of War 4 Steam preload start?", answer: "Steam preload opens on November 27, 2026. Make sure you have at least 125 GB of available SSD space (ideally 135–150 GB free for unpacking)." },
+      { question: "When does Commander Edition early access begin?", answer: "Commander Edition buyers receive 3 days of advance access starting on November 30, 2026 ahead of the December 3 global release." },
+      { question: "What is included in the Commander Edition?", answer: "It includes the base game, 3-day advance access (November 30), the Blood Ravens Story Prologue, the Aftermath campaign expansion with a new faction, digital soundtrack, and announced Year One expansion content." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Updated August 29:</strong> Deep Silver delayed Dawn of War IV from September 17 to <strong>December 3, 2026</strong>. Commander Edition advance access now begins <strong>November 30</strong>. The publisher says the extra development time will be used for additional polish and optimization.</div>
-<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#release-timeline">release timeline</a> · <a href="#edition-comparison">edition comparison</a> · <a href="#unlock-questions">preload and unlock</a> · <a href="#buying-advice">buying advice</a></nav>
-<h2 id="release-timeline">1. Launch Timeline & Early Unlock Access</h2>
-<p>
-  Publisher Deep Silver has confirmed that <em>Warhammer 40,000: Dawn of War IV</em> now launches worldwide on <strong>December 3, 2026</strong> for Windows PC via Steam. Players who acquire the eligible digital <em>Commander Edition</em> retain a three-day advance-access benefit, now beginning <strong>November 30, 2026</strong>.
-</p>
-<p>The game was previously scheduled for September 17, with advance access on September 14. Those dates are no longer current. This page keeps the old dates only as historical context so players can distinguish outdated store copy, videos, and search snippets from the revised schedule.</p>
+<div class="official-notice-box"><strong>Launch Week Schedule (Updated November 25, 2026):</strong> Steam <strong>preload opens November 27</strong> (125 GB storage required). <strong>Commander Edition</strong> 3-day advance access starts <strong>November 30</strong>, followed by the <strong>global release on December 3 at 16:00 GMT</strong>.</div>
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#global-release-times">global release times</a> · <a href="#preload-guide">Nov 27 preload</a> · <a href="#edition-comparison">edition comparison</a> · <a href="#buying-advice">buying advice</a></nav>
 
-<h2>Why was Dawn of War 4 delayed?</h2>
-<p>Deep Silver says the additional development time gives KING Art Games an opportunity to further enhance the game and deliver the intended quality. The publisher specifically points to extra polish and optimization rather than announcing a change in platforms, factions, or campaign scope.</p>
-<p>That explanation is broad, so it should not be turned into an unsupported claim about a particular bug, performance target, or unfinished mode. The confirmed takeaway is simply that the release moved by eleven weeks and the team will use that time on quality improvements. New hardware requirements, beta dates, or feature cuts have not been announced with the delay.</p>
+<h2 id="global-release-times">1. Global Release Times by Time Zone (December 3, 2026)</h2>
+<p>
+  Publisher Deep Silver and KING Art Games are rolling out <em>Warhammer 40,000: Dawn of War IV</em> simultaneously worldwide on Steam on <strong>December 3, 2026 at 16:00 GMT</strong>. Because it is a simultaneous global unlock rather than a rolling midnight launch, check your local time below:
+</p>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Region / Time Zone</th>
+      <th>Global Launch Time</th>
+      <th>Local Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>US West Coast (PST · UTC-8)</strong></td>
+      <td>8:00 AM PST</td>
+      <td>Thursday, Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>US Mountain (MST · UTC-7)</strong></td>
+      <td>9:00 AM MST</td>
+      <td>Thursday, Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>US Central (CST · UTC-6)</strong></td>
+      <td>10:00 AM CST</td>
+      <td>Thursday, Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>US East Coast (EST · UTC-5)</strong></td>
+      <td>11:00 AM EST</td>
+      <td>Thursday, Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>United Kingdom (GMT · UTC+0)</strong></td>
+      <td>4:00 PM GMT (16:00)</td>
+      <td>Thursday, Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>Central Europe (CET · UTC+1)</strong></td>
+      <td>5:00 PM CET (17:00)</td>
+      <td>Thursday, Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>China / HK / Singapore (UTC+8)</strong></td>
+      <td>12:00 AM Midnight (00:00)</td>
+      <td>Friday, Dec 4, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>Japan / Korea (JST / KST · UTC+9)</strong></td>
+      <td>1:00 AM JST</td>
+      <td>Friday, Dec 4, 2026</td>
+    </tr>
+    <tr>
+      <td><strong>Australia East (AEDT · UTC+11)</strong></td>
+      <td>3:00 AM AEDT</td>
+      <td>Friday, Dec 4, 2026</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="preload-guide">2. November 27 Preload &amp; Launch Milestone Schedule</h2>
+<p>
+  With the official Steam requirement now confirmed at <strong>125 GB of available space</strong>, preloading ahead of unlock is strongly recommended—especially if you want to play right when Commander Edition advance access opens on November 30.
+</p>
 
 <table class="data-table">
   <thead>
     <tr>
       <th>Milestone Date</th>
-      <th>Edition Required</th>
-      <th>Unlocked Content &amp; Access</th>
+      <th>Who Gets Access</th>
+      <th>What Happens</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>30 NOV 2026</strong></td>
-      <td>Commander Edition ($89.99 US list price)</td>
-      <td>Revised three-day advance-access date</td>
+      <td><strong>27 NOV 2026</strong></td>
+      <td>All Steam Pre-orders</td>
+      <td><strong>Steam Preload Opens</strong> (prepare 125–150 GB free on SSD)</td>
     </tr>
     <tr>
-      <td><strong>03 DEC 2026</strong></td>
-      <td>Standard Edition ($59.99 US list price)</td>
-      <td>Revised worldwide Windows PC release</td>
+      <td><strong>30 NOV 2026</strong></td>
+      <td>Commander Edition ($89.99 US list)</td>
+      <td><strong>3-Day Advance Access</strong> opens for full release build</td>
+    </tr>
+    <tr>
+      <td><strong>03 DEC 2026 (16:00 GMT)</strong></td>
+      <td>Standard Edition ($59.99 US list)</td>
+      <td><strong>Global Windows PC Release</strong> on Steam</td>
     </tr>
     <tr>
       <td><strong>2027 · DATES TBA</strong></td>
-      <td>All Game Owners</td>
-      <td>Revised Year One rollout; individual content dates remain unannounced</td>
+      <td>All Game Owners / DLC Holders</td>
+      <td>Year One roadmap: free operations, Crusade mode &amp; <em>Aftermath</em> expansion</td>
     </tr>
   </tbody>
 </table>
 
-<h2 id="edition-comparison">2. Standard vs. Commander Edition Feature Comparison</h2>
+<p><em>Note on the earlier schedule:</em> Dawn of War IV was originally targeted for September 17, 2026 before Deep Silver moved the launch by eleven weeks to December 3 for additional polish and optimization. All current unlock timers reflect the final December 3 schedule.</p>
+
+<h2 id="edition-comparison">3. Standard vs. Commander Edition Feature Comparison</h2>
 <p>
-  The practical choice is between the base game and a larger Year One bundle. US prices below are Steam list prices checked on August 12, 2026; the 10% pre-purchase discount and regional pricing can change what you pay.
+  Both editions include the exact same base game: four launch factions (<a href="/factions/space-marines">Space Marines</a>, <a href="/factions/orks">Orks</a>, <a href="/factions/necrons">Necrons</a>, and <a href="/factions/adeptus-mechanicus">Adeptus Mechanicus</a>), 70+ campaign missions (solo or 2-player co-op), Skirmish, competitive multiplayer, and Last Stand. US list prices below are subject to regional pricing and pre-purchase discounts.
 </p>
 
 <table class="data-table">
@@ -223,9 +288,14 @@ export const blogPosts: BlogPost[] = [
       <td>✅ Included</td>
     </tr>
     <tr>
+      <td>Steam Preload (Nov 27)</td>
+      <td>✅ Included</td>
+      <td>✅ Included</td>
+    </tr>
+    <tr>
       <td>3-Day Advance Access (Nov 30)</td>
-      <td>❌ Standard Unlock (Dec 3)</td>
-      <td><strong>✅ Included (72h Early Unlock)</strong></td>
+      <td>❌ Unlocks Dec 3 (16:00 GMT)</td>
+      <td><strong>✅ Included (Nov 30)</strong></td>
     </tr>
     <tr>
       <td>Blood Ravens Story Prologue</td>
@@ -240,39 +310,15 @@ export const blogPosts: BlogPost[] = [
   </tbody>
 </table>
 
-<h2 id="unlock-questions">Preload, exact unlock time, and advance access</h2>
-<p>The publisher confirms the November 30 advance-access date and December 3 standard release date, but an exact global unlock hour and preload schedule are not included in the cited announcement. Players should treat countdowns from third-party stores as estimates until Steam displays a download or unlock timer.</p>
-<p>The three-day benefit is advance access to the release build, not a public beta and not Steam Early Access. That distinction matters: the game has a fixed full-release date, and the Commander Edition simply opens it earlier. Balance updates or technical fixes can still arrive during and after that window.</p>
-<table class="data-table">
-  <thead><tr><th>Question</th><th>Best current answer</th><th>Confidence</th></tr></thead>
-  <tbody>
-    <tr><td><strong>Will there be a preload?</strong></td><td>Likely for a major Steam release, but not officially listed</td><td>Medium-low</td></tr>
-    <tr><td><strong>When is the exact unlock hour?</strong></td><td>Not yet published; check the Steam countdown close to release</td><td>Officially unknown</td></tr>
-    <tr><td><strong>Is November 30 a beta?</strong></td><td>No; it is advance access to the purchased release edition</td><td>High</td></tr>
-    <tr><td><strong>Is a console version included?</strong></td><td>No; only Windows PC via Steam is currently confirmed</td><td>High</td></tr>
-  </tbody>
-</table>
-
-<h2>What the base game includes at launch</h2>
-<p>Both editions include the same base game: four mechanically distinct factions, four connected campaigns totaling more than 70 missions, competitive multiplayer, Skirmish, and the returning Last Stand mode. Campaign missions support solo play or two-player co-op. Paying for Commander Edition does not unlock a stronger launch army or exclusive competitive statistics.</p>
-<p>The four launch factions are Space Marines, Orks, Necrons, and Adeptus Mechanicus. Before choosing an edition for a preferred army, compare their confirmed systems in our <a href="/blog/dawn-of-war-4-factions-compared">Dawn of War 4 factions guide</a>.</p>
-
-<h2>What the Commander Edition adds</h2>
-<p>The higher-priced edition bundles the Blood Ravens Story Prologue, the Aftermath campaign expansion with an additional faction, the digital soundtrack, and announced Year One expansion content. The delay also shifts the post-launch calendar: the revised roadmap moves the Year One rollout into 2027, while individual content dates remain subject to later announcements.</p>
-<p>The price difference is $30 at US list prices. That premium should be evaluated as a content bundle, not only as payment for three early days. Players who want both campaign expansions are the clearest audience; players focused on the launch campaign or competitive multiplayer can begin with Standard without losing a confirmed launch faction.</p>
-
-<h2 id="buying-advice">3. Buyer Recommendation & Verdict</h2>
+<h2 id="buying-advice">4. Buyer Recommendation &amp; Preload Checklist</h2>
 <div class="recommendation-box">
   <h3>Which Edition Should You Buy?</h3>
   <ul>
-    <li><strong>Buy Standard Edition ($59.99) if:</strong> You plan to play solo campaign missions at your own pace and do not mind waiting until December 3.</li>
-    <li><strong>Buy Commander Edition ($89.99 US list price) if:</strong> You value the three-day early unlock, both announced premium DLCs, and the digital soundtrack enough to pay the higher price.</li>
+    <li><strong>Buy Standard Edition ($59.99) if:</strong> You are fine waiting until December 3 at 16:00 GMT and want to test launch performance before committing to 2027 DLC.</li>
+    <li><strong>Buy Commander Edition ($89.99 US list price) if:</strong> You want to jump in on November 30 and already plan to play both the <em>Blood Ravens Story Prologue</em> and the 2027 <em>Aftermath</em> expansion.</li>
   </ul>
 </div>
-<h2>Refund and purchase considerations</h2>
-<p>Steam's normal refund eligibility depends on purchase timing and recorded playtime, and advance-access play may count toward that playtime. Buyers should read the current Steam refund terms in their own region before using most of the three-day window. Kronus Archive does not treat a preorder discount as evidence that the game will run well on a particular PC.</p>
-<p>If hardware compatibility is the deciding factor, compare our clearly labeled <a href="/blog/dawn-of-war-4-system-requirements-speculations">estimated PC requirements</a> and wait for Deep Silver's official specification table. If post-launch content is the deciding factor, review the <a href="/blog/dawn-of-war-4-year-one-roadmap-dlc">Year One roadmap tracker</a>.</p>
-<p><strong>Bottom line:</strong> Standard is the lower-risk purchase for most players. Commander Edition makes sense when the two announced campaign additions and soundtrack already justify the $30 list-price difference; advance access alone is a weak reason to upgrade.</p>
+<p>Before downloading on November 27, verify your hardware against the newly published <a href="/blog/dawn-of-war-4-system-requirements-speculations">official Dawn of War 4 PC system requirements</a> (16 GB min / 32 GB recommended RAM, Windows 11 64-bit, 125 GB storage). You can also review our <a href="/blog/dawn-of-war-4-factions-compared">four launch factions guide</a> and <a href="/blog/dawn-of-war-4-year-one-roadmap-dlc">Year One roadmap tracker</a>.</p>
 `,
   },
   {

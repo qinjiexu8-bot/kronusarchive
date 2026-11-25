@@ -8,6 +8,7 @@ import { site } from "@/lib/site-data";
 import "./globals.css";
 
 const GA_MEASUREMENT_ID = "G-YXLNLVJ1E8";
+const ADSENSE_PUBLISHER_ID = "ca-pub-1642154997659311";
 
 const archivo = Archivo({
   variable: "--font-body",
@@ -68,6 +69,9 @@ export const metadata: Metadata = {
   authors: [{ name: "Kronus Archive Editorial Desk", url: "/about" }],
   creator: "Kronus Archive Editorial Desk",
   publisher: "Kronus Archive",
+  other: {
+    "google-adsense-account": ADSENSE_PUBLISHER_ID,
+  },
 };
 
 export const viewport: Viewport = {
@@ -99,6 +103,11 @@ gtag('consent', 'default', {
             }}
           />
         ) : null}
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_PUBLISHER_ID}`}
+          crossOrigin="anonymous"
+        />
       </head>
       <body className={`${archivo.variable} ${barlowCondensed.variable}`}>
         {children}
