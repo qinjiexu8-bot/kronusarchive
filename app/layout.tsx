@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Archivo, Barlow_Condensed } from "next/font/google";
 import {
@@ -116,6 +117,7 @@ gtag('consent', 'default', {
       </head>
       <body className={`${archivo.variable} ${barlowCondensed.variable}`}>
         {children}
+        <Analytics />
         {process.env.NODE_ENV === "production" ? (
           <>
             <GoogleAnalytics measurementId={GA_MEASUREMENT_ID} />
