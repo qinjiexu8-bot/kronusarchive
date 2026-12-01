@@ -15,7 +15,7 @@ export const site = {
 export const editorial = {
   name: "Kronus Archive Editorial Desk",
   published: "2026-08-01",
-  modified: "2026-11-25",
+  modified: "2026-12-01",
 } as const;
 
 export type Faction = {

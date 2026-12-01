@@ -2008,6 +2008,316 @@ export const blogPosts: BlogPost[] = [
 <p>The reliable answer is the official roster above: Dawn of War 4 combines returning franchise voices with a large new ensemble. This page will be updated if Deep Silver publishes additional actors or final credits before the December 3 release.</p>
 `,
   },
+  {
+    slug: "dawn-of-war-4-best-pc-settings-fps-stutter-fix",
+    title: "Dawn of War 4 Best PC Settings, Stutter & Crash Fix",
+    seoTitle: "Dawn of War 4 Best PC Settings & Stutter Fix",
+    shortTitle: "Best PC Settings, FPS & Stutter Fix",
+    excerpt: "Optimize Dawn of War 4 on PC: best graphics settings for 60+ FPS, camera panning stutter fixes, Last Stand post-match hitch workaround, and Steam Deck/Proton status.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    author: "Kronus Archive Tech Desk",
+    category: "System Specs",
+    readTime: "8 min read",
+    keywords: [
+      "Dawn of War 4 best settings",
+      "Dawn of War 4 FPS fix",
+      "Dawn of War 4 stuttering fix",
+      "Dawn of War 4 crash fix",
+    ],
+    officialStatus: "Early Access Technical Guide · Checked Dec 1, 2026",
+    sources: [
+      { label: "Dawn of War IV Steam Store & Technical Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+      { label: "Dawn of War IV Official Support & FAQ", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
+    ],
+    faqs: [
+      { question: "What are the best graphics settings for Dawn of War 4?", answer: "Use Exclusive Fullscreen, V-Sync Off (cap FPS externally), High Textures, Medium Shadows, Medium Effects/Particles, Medium Environment Clutter, and Low or Medium Post-Processing. Avoid the Extreme preset unless you have excess VRAM and a high-end CPU." },
+      { question: "How do I fix camera panning stutters in Dawn of War 4?", answer: "Cap your frame rate to your monitor's refresh rate using NVIDIA Control Panel, AMD Adrenalin, or RTSS; ensure the 125 GB install is on an SSD; and enable Hardware-Accelerated GPU Scheduling (HAGS) in Windows Graphics Settings." },
+      { question: "Why does Dawn of War 4 hitch on the Last Stand match-result screen?", answer: "Early Access testers have reported a brief memory/frame-rate hitch when match-result screens trigger in co-op modes like Last Stand. Give the screen a few seconds before alt-tabbing, and restart the client if memory stays elevated." },
+      { question: "Does Dawn of War 4 work on Steam Deck or Linux?", answer: "Valve currently lists Dawn of War IV as Unsupported on SteamOS out of the box. Linux players testing via Proton report that the game boots and runs, though minor shader-compilation hiccups occur during initial play." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Early Access Launch Tech Note (Dec 1, 2026):</strong> Commander Edition players jumping in ahead of the December 3 global launch report solid baseline frame rates on modern GPUs, but <strong>fast camera panning stutters</strong> and <strong>late-game CPU spikes</strong> are the two most common bottlenecks. Apply the settings table below before starting a 3v3/4v4 match.</div>
+
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#best-settings">best PC settings table</a> · <a href="#stutter-fix">fix camera stutter</a> · <a href="#crash-fixes">crash &amp; Last Stand fixes</a> · <a href="#steam-deck">Steam Deck &amp; Linux status</a></nav>
+
+<h2 id="best-settings">1. Best Optimized PC Graphics Settings (Quality vs. FPS)</h2>
+<p>In large-scale RTS engagements—especially when <a href="/blog/dawn-of-war-4-orks-faction-guide">Ork mobs</a> or <a href="/blog/dawn-of-war-4-necrons-faction-guide">Necron late-game waves</a> flood the screen—shadows, particle bursts, and ground clutter cause far sharper frame-time dips than texture resolution. Start with this balanced configuration instead of the heavy <em>Extreme</em> preset:</p>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Recommended Value</th>
+      <th>Performance Impact &amp; Why</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Display Mode</strong></td>
+      <td>Exclusive Fullscreen</td>
+      <td>Reduces input lag and avoids Windows desktop compositor overhead.</td>
+    </tr>
+    <tr>
+      <td><strong>Resolution</strong></td>
+      <td>Native (1080p for mid-range GPUs)</td>
+      <td>Drop to 1080p if your GPU sits near the GTX 1660 / RX 5700 minimum tier.</td>
+    </tr>
+    <tr>
+      <td><strong>V-Sync</strong></td>
+      <td>Off (Cap FPS externally)</td>
+      <td>Prevents mouse drag; pair with G-Sync/FreeSync or a driver frame cap.</td>
+    </tr>
+    <tr>
+      <td><strong>Overall Preset</strong></td>
+      <td>High or Custom</td>
+      <td>Avoid <em>Extreme</em>—it heavily taxes VRAM and pipeline state objects with minimal visual gain.</td>
+    </tr>
+    <tr>
+      <td><strong>Shadow Quality</strong></td>
+      <td>Medium or High</td>
+      <td>One of the biggest FPS wins during massive multi-faction battles.</td>
+    </tr>
+    <tr>
+      <td><strong>Effects / Particles</strong></td>
+      <td>Medium</td>
+      <td>Stops sudden frame drops when artillery, bolters, and explosions stack.</td>
+    </tr>
+    <tr>
+      <td><strong>Texture Quality</strong></td>
+      <td>High</td>
+      <td>Depends mainly on VRAM (8 GB+ handles High easily with almost zero FPS cost).</td>
+    </tr>
+    <tr>
+      <td><strong>Post-Processing</strong></td>
+      <td>Low or Medium</td>
+      <td>Removes heavy blur and chromatic aberration for cleaner tactical readability.</td>
+    </tr>
+    <tr>
+      <td><strong>Environment / Clutter</strong></td>
+      <td>Medium</td>
+      <td>Cuts ground debris overhead during rapid camera panning across Kronus maps.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="stutter-fix">2. How to Fix Camera Panning Stutters &amp; Micro-Freezes</h2>
+<p>Even on rigs meeting the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official 32 GB RAM / RTX 3060 Ti recommended specs</a>, uncapped frame rates can trigger uneven frame pacing when whipping the camera across the map:</p>
+<ol>
+  <li><strong>Lock Your Frame Rate Externally:</strong> Set a fixed FPS cap (60, 120, or 144 FPS to match your monitor) in NVIDIA Control Panel, AMD Software: Adrenalin Edition, or RivaTuner (RTSS).</li>
+  <li><strong>Confirm SSD Installation:</strong> Because the game requires <strong>125 GB</strong> of storage and streams unit models, voice lines, and Sync Kill animations dynamically, running it from a mechanical HDD causes severe streaming hitches.</li>
+  <li><strong>Enable Hardware-Accelerated GPU Scheduling (HAGS):</strong> Open Windows <em>Settings → System → Display → Graphics → Default graphics settings</em>, toggle <strong>Hardware-accelerated GPU scheduling</strong> On, and reboot.</li>
+  <li><strong>Close Heavy Background Tabs on 16 GB RAM PCs:</strong> The official minimum is 16 GB RAM, while recommended is 32 GB. Closing browsers and capture tools prevents Windows from paging memory mid-battle.</li>
+</ol>
+
+<h2 id="crash-fixes">3. Fixing Startup Crashes &amp; Early Access Known Bugs</h2>
+<p>If you hit a Crash to Desktop (CTD) or a freeze during the Early Access window (Nov 30 – Dec 3):</p>
+<ul>
+  <li><strong>Disable Overlays First:</strong> Turn off Discord Overlay, GeForce Experience/NVIDIA App Overlay, Xbox Game Bar, and Steam Overlay if you experience mid-mission crashes.</li>
+  <li><strong>Verify Steam Files:</strong> Right-click <em>Dawn of War IV</em> in Steam → <em>Properties → Installed Files → Verify integrity of game files</em>.</li>
+  <li><strong>Clean-Install Launch Drivers:</strong> Update to the latest NVIDIA Game Ready or AMD Adrenalin driver released for the December launch window.</li>
+  <li><strong>Last Stand Post-Match Hitch Workaround:</strong> Early Access players have flagged a sharp frame-rate drop/memory hitch when match-result screens trigger in <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a>. Avoid alt-tabbing during the end-of-match transition and restart the game if menus remain sluggish afterward.</li>
+</ul>
+
+<h2 id="steam-deck">4. Steam Deck &amp; Linux (Proton) Launch Status</h2>
+<p>Valve currently lists <em>Warhammer 40,000: Dawn of War IV</em> as <strong>Unsupported</strong> on SteamOS out of the box. Early Linux testers running the game through Proton report that it does boot and play, with minor shader-compilation stutters during early missions. Until official verification or a Steam Deck preset arrives, desktop Windows 11 PC remains the primary supported experience.</p>
+
+<div class="recommendation-box">
+  <h3>Quick 60-Second Optimization Checklist</h3>
+  <ul>
+    <li>Set <strong>Exclusive Fullscreen</strong>, <strong>Shadows: Medium</strong>, <strong>Particles: Medium</strong>, <strong>Post-Processing: Low</strong>.</li>
+    <li>Cap FPS at your monitor refresh rate in GPU drivers to eliminate camera pan stutter.</li>
+    <li>Keep the 125 GB install on an NVMe/SATA SSD and disable third-party overlays.</li>
+  </ul>
+</div>
+`,
+  },
+  {
+    slug: "dawn-of-war-4-beginners-guide-campaign-combat-tips",
+    title: "Dawn of War 4 Beginner's Guide: 12 Essential Launch Tips",
+    seoTitle: "Dawn of War 4 Beginner's Guide & Launch Tips",
+    shortTitle: "Beginner's Guide & Campaign Tips",
+    excerpt: "New to Dawn of War 4? Master control groups, cover discipline, Kronus branching campaign choices, Requisition economy, and which of the 4 launch factions to pick first.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    author: "Kronus Archive Tactical Desk",
+    category: "Campaign & Co-op",
+    readTime: "9 min read",
+    keywords: [
+      "Dawn of War 4 beginner guide",
+      "Dawn of War 4 tips and tricks",
+      "Dawn of War 4 campaign guide",
+      "how to play Dawn of War 4",
+    ],
+    officialStatus: "Launch Week Field Guide · Updated Dec 1, 2026",
+    sources: [
+      { label: "Dawn of War IV Official Game Overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
+      { label: "Dawn of War IV Steam Store Page", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+    ],
+    faqs: [
+      { question: "Which faction is best for beginners in Dawn of War 4?", answer: "Space Marines are the most forgiving starting army thanks to durable elite squads, straightforward base structures, and flexible tactical abilities. Orks are a strong second choice if you prefer aggressive swarm play." },
+      { question: "Does Dawn of War 4 play more like Dawn of War 1 or Dawn of War 2?", answer: "It blends both: you get classic base building, resource nodes, and large armies from Dawn of War 1 paired with squad preservation, cover mechanics, and hero commanders inspired by Dawn of War 2." },
+      { question: "Do choices on the Kronus campaign map matter?", answer: "Yes. Strategic map decisions can open certain missions while locking out mutually exclusive paths, so review territorial rewards before committing to your next mission." },
+      { question: "Can you play the Dawn of War 4 campaign in co-op?", answer: "Yes, the campaign supports both solo play and two-player online co-op." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Welcome Back to Kronus (Dec 1, 2026):</strong> Whether you are already playing Commander Edition Early Access or jumping in on December 3, <em>Dawn of War IV</em> combines classic <em>DoW 1</em> base building with <em>DoW 2</em> squad micro. Use these 12 core habits to avoid early campaign wipes and skirmish losses.</div>
+
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#combat-basics">combat fundamentals</a> · <a href="#campaign-tips">Kronus campaign strategy</a> · <a href="#first-faction">picking your first faction</a> · <a href="#launch-qol">Army Painter &amp; QOL tips</a></nav>
+
+<h2 id="combat-basics">1. Combat Fundamentals: Beat the "Blob" Habit Early</h2>
+<ol>
+  <li><strong>Split Your Army Into Control Groups:</strong> On Normal difficulty, selecting every unit and attack-moving ("bolter-blobbing") can brute-force early encounters—but it collapses fast against smarter AI, artillery, or human opponents. Assign frontline melee, ranged infantry, and anti-vehicle squads to separate hotkeys (<code>Ctrl+1</code>, <code>Ctrl+2</code>, <code>Ctrl+3</code>).</li>
+  <li><strong>Respect Cover and Suppression:</strong> Ranged squads standing in open terrain melt quickly and get pinned by heavy weapons. Park infantry behind craters, rubble, and barricades before engaging. Review our dedicated <a href="/blog/dawn-of-war-4-cover-retreat-reinforcement-guide">cover, retreat &amp; reinforcement guide</a> for positioning rules.</li>
+  <li><strong>Tie Up Shooters With Melee:</strong> Use durable melee units or commanders to lock down enemy heavy weapon teams so they stop firing while your ranged squads deal uncontested damage.</li>
+  <li><strong>Retreat Before a Squad Dies:</strong> Replacing a wiped veteran squad costs far more Requisition than pulling a battered squad back to reinforce.</li>
+</ol>
+
+<h2 id="campaign-tips">2. Kronus Campaign Strategy &amp; Economy</h2>
+<ol start="5">
+  <li><strong>Check Branching Map Rewards Before Picking Missions:</strong> The multi-faction campaign spans dozens of hours and features branching strategic decisions where choosing one mission can lock out another. Inspect territorial bonuses and unit unlocks before launching.</li>
+  <li><strong>Expect Sudden Objective Shifts:</strong> Campaign missions regularly pivot from methodical assaults into desperate base-defense waves (especially against Necron or Ork counterattacks) or gauntlet retreats. Never leave your home base completely undefended.</li>
+  <li><strong>Lock Down Requisition Points Early:</strong> Map control is economy. Capture strategic nodes in the first two minutes and fortify key choke points with listening posts and generators—starving the AI of resources is easier than cracking a fully teched fortress. See our <a href="/blog/dawn-of-war-4-resources-map-control-guide">resources &amp; map control guide</a>.</li>
+  <li><strong>Balance Teching vs. Army Count:</strong> Do not rush straight to high-tier vehicles while leaving your frontline empty. Build enough Tier 1 infantry to hold map nodes before spending heavy Power on tech structures.</li>
+</ol>
+
+<h2 id="first-faction">3. Which Launch Faction Should Beginners Pick First?</h2>
+<p>All four launch factions have dedicated campaigns and sharply different economies. Use this quick comparison to pick your starting army:</p>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Faction</th>
+      <th>Beginner Fit</th>
+      <th>Core Strength</th>
+      <th>Deep Guide</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Space Marines</strong></td>
+      <td>Best for Beginners</td>
+      <td>Durable elite squads, versatile commanders, forgiving micro</td>
+      <td><a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines Guide →</a></td>
+    </tr>
+    <tr>
+      <td><strong>Orks</strong></td>
+      <td>Beginner-to-Mid</td>
+      <td>Relentless numbers, armed buildings, escalating Waaagh! pressure</td>
+      <td><a href="/blog/dawn-of-war-4-orks-faction-guide">Orks Guide →</a></td>
+    </tr>
+    <tr>
+      <td><strong>Necrons</strong></td>
+      <td>Intermediate</td>
+      <td>Slow, relentless attrition, unit regeneration, oppressive late-game</td>
+      <td><a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons Guide →</a></td>
+    </tr>
+    <tr>
+      <td><strong>Adeptus Mechanicus</strong></td>
+      <td>Advanced</td>
+      <td>Linked Noosphere base layouts, specialized tech firepower</td>
+      <td><a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">AdMech Guide →</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="launch-qol">4. Launch Quality-of-Life Tips</h2>
+<ol start="9">
+  <li><strong>Customize Your Chapter in the Army Painter:</strong> Reviewers have singled out the Army Painter as one of the best tabletop-style customization tools in the genre—set up your custom Space Marine Chapter or Ork clan colors before queuing multiplayer.</li>
+  <li><strong>Don't Hesitate to Tune Difficulty:</strong> Certain campaign gauntlets spike sharply in intensity; stepping down difficulty to learn enemy hard counters is far faster than brute-forcing a brick wall.</li>
+  <li><strong>Use Skirmish &amp; Last Stand as Practice:</strong> Before jumping into ranked <a href="/blog/dawn-of-war-4-multiplayer-modes-guide">multiplayer modes</a>, test build orders against AI in Skirmish or level up hero micro in 3-player <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a>.</li>
+  <li><strong>Dial In PC Settings First:</strong> If you notice camera pan stutter during big fights, apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">Dawn of War 4 best PC settings &amp; stutter fix guide</a> before blaming your hardware.</li>
+</ol>
+`,
+  },
+  {
+    slug: "dawn-of-war-4-early-access-launch-guide-worth-buying",
+    title: "Dawn of War 4 Early Access: Launch State, Bugs & Verdict",
+    seoTitle: "Dawn of War 4 Early Access Review & Verdict",
+    shortTitle: "Early Access Launch State & Verdict",
+    excerpt: "Commander Edition Early Access is live ahead of the December 3 global launch. See early impressions, standout features, known bugs, and whether to buy now or wait.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    author: "Kronus Archive Commercial Desk",
+    category: "Pre-order & Editions",
+    readTime: "7 min read",
+    keywords: [
+      "Dawn of War 4 early access",
+      "is Dawn of War 4 worth buying",
+      "Dawn of War 4 review summary",
+      "Dawn of War 4 known bugs",
+    ],
+    officialStatus: "Early Access Live (Nov 30) · Global Launch Dec 3 (16:00 GMT)",
+    sources: [
+      { label: "Dawn of War IV Steam Store Page", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+      { label: "Editions & Year One Expansion Details", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed" },
+    ],
+    faqs: [
+      { question: "Is Dawn of War 4 Early Access a beta or the full game?", answer: "It is 3-day advance access to the full release build for Commander Edition owners (starting November 30), not a limited beta. Standard Edition unlocks globally on December 3 at 16:00 GMT." },
+      { question: "How is Dawn of War 4 being received during Early Access?", answer: "Early critical and player impressions are broadly positive, praising it as a strong return to classic Dawn of War 1 base building combined with Dawn of War 2 squad and hero depth, plus a standout Army Painter." },
+      { question: "What are the main known issues right now?", answer: "Players have noted smaller multiplayer matchmaking pools during the restricted advance-access window, occasional camera panning stutters, and a frame-rate/memory hitch on Last Stand match-result screens." },
+      { question: "Should I buy Commander Edition now or wait for December 3?", answer: "Wait 48 hours for the $59.99 Standard Edition unless you already want the 2027 Aftermath expansion, Blood Ravens Story Prologue, and soundtrack bundled in the $89.99 Commander Edition." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Launch Status (Dec 1, 2026):</strong> Commander Edition advance access is live now, with the global Standard Edition launch unlocking in 48 hours on <strong>December 3 at 16:00 GMT</strong>. Here is a clear, spoiler-free snapshot of what works well, what is still rough, and which edition makes sense today.</div>
+
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#whats-working">what players love</a> · <a href="#known-issues">known Early Access issues</a> · <a href="#buy-or-wait">Commander vs. wait for Dec 3</a></nav>
+
+<h2 id="whats-working">1. What Is Working Well in Early Access</h2>
+<p>Early reviews and hands-on impressions from the November 30 advance-access rollout frame <em>Dawn of War IV</em> as a genuine course correction for the franchise after the divisive <em>Dawn of War III</em>:</p>
+<ul>
+  <li><strong>True Classic RTS Return:</strong> Base building, territorial Requisition control, and large army clashes from <em>Dawn of War I</em> are back, blended cleanly with squad preservation and hero commander abilities inspired by <em>Dawn of War II</em>.</li>
+  <li><strong>Four Distinct Kronus Campaigns:</strong> All four launch armies—<a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines</a>, <a href="/blog/dawn-of-war-4-orks-faction-guide">Orks</a>, <a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons</a>, and the series-debut <a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus</a>—bring distinct economies and intertwined story perspectives.</li>
+  <li><strong>Standout Army Painter:</strong> Tabletop fans and reviewers have singled out the Army Painter as a highlight, making custom Chapter and warband color schemes effortless.</li>
+  <li><strong>Solid Baseline GPU Performance:</strong> On modern hardware meeting the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official PC specs</a>, High settings hold strong frame rates even in busy prologue battles.</li>
+</ul>
+
+<h2 id="known-issues">2. Known Early Access Rough Edges (Pre-Dec 3)</h2>
+<p>Before spending extra for the final 48 hours of advance access, factor in these early launch-week caveats:</p>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Area</th>
+      <th>Current Early Access State</th>
+      <th>Practical Impact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Online Matchmaking Pool</strong></td>
+      <td>Smaller population during Commander-only window</td>
+      <td>Queue times for PvP and <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a> will jump dramatically once Standard Edition unlocks Dec 3.</td>
+    </tr>
+    <tr>
+      <td><strong>Last Stand Result Screen</strong></td>
+      <td>Reported FPS drop / memory hitch on match end</td>
+      <td>Occasional client reload needed after long co-op sessions; hotfixes expected around global launch.</td>
+    </tr>
+    <tr>
+      <td><strong>Camera Panning Stutters</strong></td>
+      <td>Micro-stutters on uncapped FPS or Extreme preset</td>
+      <td>Fixable via driver FPS cap + Medium shadows/particles (<a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">full fix guide</a>).</td>
+    </tr>
+    <tr>
+      <td><strong>Steam Deck / SteamOS</strong></td>
+      <td>Listed as Unsupported out of the box</td>
+      <td>Desktop Windows 11 PC is the primary target; Linux Proton runs with minor shader hitches.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="buy-or-wait">3. Should You Buy Commander Edition Now or Wait Until Dec 3?</h2>
+<div class="recommendation-box">
+  <h3>48-Hour Launch Decision Verdict</h3>
+  <ul>
+    <li><strong>Wait for Standard Edition ($59.99 · Dec 3 at 16:00 GMT) if:</strong> You only want the base game (all 4 launch factions, full campaign, Skirmish, multiplayer, and Last Stand). Paying $30 extra purely for 48 remaining hours of advance access is poor value—and you will get a bigger multiplayer pool plus early hotfixes on December 3.</li>
+    <li><strong>Buy Commander Edition ($89.99) now if:</strong> You already know you want the <em>Blood Ravens Story Prologue</em>, the 2027 <em>Aftermath</em> campaign expansion (with a new faction), and the digital soundtrack, making immediate play today a nice bonus on top of the DLC bundle.</li>
+  </ul>
+</div>
+<p>Ready to plan your download and unlock hour? Check our <a href="/blog/dawn-of-war-4-release-date-editions-early-access">global release time &amp; preload schedule</a> or dive straight into our <a href="/blog/dawn-of-war-4-beginners-guide-campaign-combat-tips">Dawn of War 4 beginner&apos;s guide</a>.</p>
+`,
+  },
 ];
 
 export function getBlogPost(slug: string) {

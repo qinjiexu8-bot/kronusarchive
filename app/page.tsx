@@ -56,9 +56,9 @@ const releasePart = (type: Intl.DateTimeFormatPartTypes) =>
   releaseDateParts.find((part) => part.type === type)?.value ?? "";
 
 const featuredBriefingSlugs = [
-  "dawn-of-war-4-release-date-editions-early-access",
-  "dawn-of-war-4-system-requirements-speculations",
-  "dawn-of-war-4-multiplayer-modes-guide",
+  "dawn-of-war-4-best-pc-settings-fps-stutter-fix",
+  "dawn-of-war-4-beginners-guide-campaign-combat-tips",
+  "dawn-of-war-4-early-access-launch-guide-worth-buying",
 ];
 
 const featuredBriefings = featuredBriefingSlugs
@@ -129,7 +129,7 @@ export default function Home() {
             <div className="signal-line">
               <span className="live-dot" />
               COMMUNICATION LINK ONLINE
-              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>PRELOAD NOV 27 · LAUNCH DEC 3</span>
+              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>EARLY ACCESS LIVE · GLOBAL LAUNCH DEC 3</span>
             </div>
             <p className="kicker">
               BATTLEFIELD INTELLIGENCE ARCHIVE <span aria-hidden="true">{"//"}</span> KRONUS SECTOR
@@ -227,7 +227,7 @@ export default function Home() {
             </p>
             <h2 id="latest-briefings-title">What Changed &amp; What to Know.</h2>
             <p>
-              Start with global unlock times and the November 27 preload, official 125 GB PC system requirements, and confirmed multiplayer formats.
+              Early Access is live now ahead of the December 3 global launch. Start with PC performance fixes, essential beginner combat tips, and our launch-state verdict.
             </p>
           </div>
           <div className="faction-grid">
