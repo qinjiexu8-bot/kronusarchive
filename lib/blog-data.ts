@@ -49,7 +49,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Will Dawn of War 4 work on Windows 10?", answer: "Steam officially lists Windows 11 (64-bit) for both minimum and recommended tiers. While players have noted Windows 10 compatibility, Windows 11 is the officially supported target OS for troubleshooting and launch patches." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Updated November 25, 2026 — Official Specs Confirmed:</strong> Deep Silver and KING Art Games have published the official Steam PC system requirements ahead of the November 27 preload. The game targets <strong>Windows 11 (64-bit)</strong>, requires <strong>125 GB of storage</strong>, starts at <strong>16 GB RAM / GTX 1660</strong>, and recommends <strong>32 GB RAM / RTX 3060 Ti</strong>.</div>
+<div class="official-notice-box"><strong>Launch Specs Confirmed (Updated Dec 2, 2026):</strong> Steam preload and Commander Edition Early Access are live now ahead of the December 3 global launch. Deep Silver and KING Art Games target <strong>Windows 11 (64-bit)</strong>, require <strong>125 GB of storage</strong>, start at <strong>16 GB RAM / GTX 1660</strong>, and recommend <strong>32 GB RAM / RTX 3060 Ti</strong>.</div>
 
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#official-specs">official specs table</a> · <a href="#key-takeaways">what stands out</a> · <a href="#upgrade-advice">can your PC run it</a> · <a href="#storage-size">125 GB storage &amp; preload</a> · <a href="#pc-checklist">pre-launch checklist</a></nav>
 
@@ -134,9 +134,9 @@ export const blogPosts: BlogPost[] = [
     title: "Dawn of War 4 Release Time, Preload & Early Access Guide",
     seoTitle: "Dawn of War 4 Release Time, Preload & Editions",
     shortTitle: "Dawn of War 4 Release Time & Preload",
-    excerpt: "Dawn of War 4 Steam preload opens November 27 (125 GB), Commander Edition unlocks November 30, and global launch goes live December 3 at 16:00 GMT. See all time zones.",
+    excerpt: "Dawn of War 4 Steam preload and Commander Edition Early Access are live now, with global Standard Edition unlocking December 3 at 16:00 GMT. See all time zones.",
     datePublished: "2026-08-01",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-02",
     author: "Kronus Archive Commercial Desk",
     category: "Pre-order & Editions",
     readTime: "9 min read",
@@ -159,7 +159,7 @@ export const blogPosts: BlogPost[] = [
       { question: "What is included in the Commander Edition?", answer: "It includes the base game, 3-day advance access (November 30), the Blood Ravens Story Prologue, the Aftermath campaign expansion with a new faction, digital soundtrack, and announced Year One expansion content." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Launch Week Schedule (Updated November 25, 2026):</strong> Steam <strong>preload opens November 27</strong> (125 GB storage required). <strong>Commander Edition</strong> 3-day advance access starts <strong>November 30</strong>, followed by the <strong>global release on December 3 at 16:00 GMT</strong>.</div>
+<div class="official-notice-box"><strong>Launch Schedule (Updated Dec 2, 2026):</strong> Steam <strong>preload</strong> (125 GB storage) and <strong>Commander Edition Early Access</strong> are live now. The <strong>global Standard Edition release</strong> unlocks worldwide on <strong>December 3 at 16:00 GMT</strong>.</div>
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#global-release-times">global release times</a> · <a href="#preload-guide">Nov 27 preload</a> · <a href="#edition-comparison">edition comparison</a> · <a href="#buying-advice">buying advice</a></nav>
 
 <h2 id="global-release-times">1. Global Release Times by Time Zone (December 3, 2026)</h2>
@@ -318,7 +318,7 @@ export const blogPosts: BlogPost[] = [
     <li><strong>Buy Commander Edition ($89.99 US list price) if:</strong> You want to jump in on November 30 and already plan to play both the <em>Blood Ravens Story Prologue</em> and the 2027 <em>Aftermath</em> expansion.</li>
   </ul>
 </div>
-<p>Before downloading on November 27, verify your hardware against the newly published <a href="/blog/dawn-of-war-4-system-requirements-speculations">official Dawn of War 4 PC system requirements</a> (16 GB min / 32 GB recommended RAM, Windows 11 64-bit, 125 GB storage). You can also review our <a href="/blog/dawn-of-war-4-factions-compared">four launch factions guide</a> and <a href="/blog/dawn-of-war-4-year-one-roadmap-dlc">Year One roadmap tracker</a>.</p>
+<p>Before downloading the 125 GB Steam install, verify your hardware against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official Dawn of War 4 PC system requirements</a> (16 GB min / 32 GB recommended RAM, Windows 11 64-bit) and apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">best PC settings &amp; stutter fix guide</a>. You can also review our <a href="/blog/dawn-of-war-4-factions-compared">four launch factions guide</a> and <a href="/blog/dawn-of-war-4-year-one-roadmap-dlc">Year One roadmap tracker</a>.</p>
 `,
   },
   {
@@ -2259,7 +2259,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Should I buy Commander Edition now or wait for December 3?", answer: "Wait 48 hours for the $59.99 Standard Edition unless you already want the 2027 Aftermath expansion, Blood Ravens Story Prologue, and soundtrack bundled in the $89.99 Commander Edition." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Launch Status (Dec 1, 2026):</strong> Commander Edition advance access is live now, with the global Standard Edition launch unlocking in 48 hours on <strong>December 3 at 16:00 GMT</strong>. Here is a clear, spoiler-free snapshot of what works well, what is still rough, and which edition makes sense today.</div>
+<div class="official-notice-box"><strong>Launch Status (Updated Dec 2, 2026):</strong> Commander Edition advance access is live now ahead of the global Standard Edition release on <strong>December 3 at 16:00 GMT</strong>. Here is a clear, spoiler-free snapshot of what works well, what is still rough, and which edition makes sense for launch week.</div>
 
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#whats-working">what players love</a> · <a href="#known-issues">known Early Access issues</a> · <a href="#buy-or-wait">Commander vs. wait for Dec 3</a></nav>
 
@@ -2307,11 +2307,11 @@ export const blogPosts: BlogPost[] = [
   </tbody>
 </table>
 
-<h2 id="buy-or-wait">3. Should You Buy Commander Edition Now or Wait Until Dec 3?</h2>
+<h2 id="buy-or-wait">3. Should You Buy Commander Edition or Standard Edition?</h2>
 <div class="recommendation-box">
-  <h3>48-Hour Launch Decision Verdict</h3>
+  <h3>Launch Week Buying Verdict</h3>
   <ul>
-    <li><strong>Wait for Standard Edition ($59.99 · Dec 3 at 16:00 GMT) if:</strong> You only want the base game (all 4 launch factions, full campaign, Skirmish, multiplayer, and Last Stand). Paying $30 extra purely for 48 remaining hours of advance access is poor value—and you will get a bigger multiplayer pool plus early hotfixes on December 3.</li>
+    <li><strong>Pick Standard Edition ($59.99 · Dec 3 at 16:00 GMT) if:</strong> You only want the base game (all 4 launch factions, full campaign, Skirmish, multiplayer, and Last Stand). Paying $30 extra purely for advance access is poor value—and you get the full global multiplayer pool plus early hotfixes on December 3.</li>
     <li><strong>Buy Commander Edition ($89.99) now if:</strong> You already know you want the <em>Blood Ravens Story Prologue</em>, the 2027 <em>Aftermath</em> campaign expansion (with a new faction), and the digital soundtrack, making immediate play today a nice bonus on top of the DLC bundle.</li>
   </ul>
 </div>

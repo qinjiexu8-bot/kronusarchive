@@ -16,9 +16,9 @@ import {
 } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "Dawn of War 4 Guide, Official Specs, Release Time & Factions",
+  title: "Dawn of War 4 Guide, Best Settings, Release Time & Factions",
   description:
-    "Dawn of War 4 Steam preload opens November 27 (125 GB), early access starts November 30, and global launch is December 3 at 16:00 GMT. Explore official PC specs, four factions, and modes.",
+    "Dawn of War 4 is live in Early Access and launches globally December 3 at 16:00 GMT. Explore best PC settings, beginner tips, official 125 GB specs, and all four factions.",
   alternates: {
     canonical: "/",
   },
@@ -139,8 +139,8 @@ export default function Home() {
               <span>FIELD GUIDE &amp; MATRIX</span>
             </h1>
             <p className="hero-lede">
-              An independent, source-led intelligence field guide tracking the revised December 3 launch,
-              four confirmed factions, 70+ mission campaign, co-op tactics, and verified post-launch roadmaps.
+              An independent, source-led intelligence field guide for the December 3 global launch—covering
+              PC performance settings, beginner tactics, four playable factions, 70+ campaign missions, and Year One updates.
             </p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/#factions">
@@ -154,8 +154,8 @@ export default function Home() {
 
           <aside className="release-card" aria-label="Release briefing dashboard">
             <div className="release-card-top">
-              <span>Target Launch</span>
-              <span className="verified">Verified Source</span>
+              <span>Global Launch</span>
+              <span className="verified">Early Access Live</span>
             </div>
             <p className="release-date">
               <span>{releasePart("day")}</span>
@@ -203,7 +203,7 @@ export default function Home() {
             </p>
             <h2>Dawn of War IV Overview.</h2>
             <p>
-              Verified pre-launch intelligence collected directly from Warhammer Community, Deep Silver, and Steam announcements.
+              Verified launch intelligence compiled from Warhammer Community, Deep Silver, Steam, and Early Access testing.
             </p>
           </div>
           <dl className="fact-grid">
@@ -353,7 +353,7 @@ export default function Home() {
               Zero Fabricated Statistics.
             </h2>
             <p style={{ color: "var(--ink-muted)", fontSize: "16px", marginBottom: "24px" }}>
-              Pre-launch facts are strictly linked to primary sources. After launch, all unit stats and build orders will be verified against specific game versions and patch notes.
+              Every guide separates first-party facts from hands-on launch observations and patch-checked testing, with direct links to primary sources.
             </p>
             <Link href="/standards" className="button button-quiet" style={{ display: "inline-flex" }}>
               Review Editorial Standards →
@@ -380,7 +380,7 @@ export default function Home() {
         </section>
 
         <section className="cta shell">
-          <p className="kicker">Awaiting Transmission</p>
+          <p className="kicker">Active Frontline Archive</p>
           <h2>War Arrives on Kronus.</h2>
           <p>
             {releaseLabel} · Four Playable Armies · Dedicated Tactical Archive

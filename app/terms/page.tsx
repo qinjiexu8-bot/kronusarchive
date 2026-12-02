@@ -66,10 +66,10 @@ export default function TermsPage() {
             <article className="record-block">
               <p className="kicker">03 // Disclaimer of Warranties</p>
               <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", textTransform: "uppercase", margin: "8px 0 16px" }}>
-                Pre-Launch Information Accuracy
+                Game &amp; Patch Information Accuracy
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                While we strive for 100% verification against primary sources, pre-launch video game details, release dates, and mechanical specs are subject to change by game developers (KING Art Games) and publishers (Deep Silver). All information is provided &quot;as is&quot; without warranty of any kind.
+                While we strive for 100% verification against primary sources and live game builds, video game details, balance values, release schedules, and mechanical specs are subject to change through patches and expansions from KING Art Games and Deep Silver. All information is provided &quot;as is&quot; without warranty of any kind.
               </p>
             </article>
 

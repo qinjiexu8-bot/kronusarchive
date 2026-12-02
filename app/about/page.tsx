@@ -61,7 +61,7 @@ export default function AboutPage() {
             <article className="record-block blog-post-content">
               <p className="kicker">01 // Mission</p>
               <h2>Why this archive exists</h2>
-              <p>Pre-launch game information is often scattered across publisher posts, store listings, interviews, trailers, and previews. Kronus Archive turns those records into direct answers about release timing, factions, campaign co-op, multiplayer, hardware planning, and post-launch content.</p>
+              <p>Game information and patch changes are often scattered across publisher posts, store listings, patch notes, interviews, and community testing. Kronus Archive turns those records into direct answers about launch timing, PC performance, factions, campaign co-op, multiplayer, and Year One updates.</p>
               <p>Our goal is not to repeat announcements. Each guide explains what a confirmed fact means for a player, identifies what remains uncertain, and gives a defensible estimate when waiting for perfect information would leave the reader without a useful answer.</p>
             </article>
 
@@ -82,7 +82,7 @@ export default function AboutPage() {
             <article className="record-block blog-post-content">
               <p className="kicker">04 // Accountability</p>
               <h2>Corrections are part of the record</h2>
-              <p>Pre-launch information changes. When a publisher revises a date, feature, or roadmap, we update the affected pages and preserve necessary historical context so old search snippets are not mistaken for current facts.</p>
+              <p>Game details evolve across launch patches and expansions. When a publisher revises a date, balance rule, or roadmap, we update the affected pages and preserve necessary historical context so old search snippets are not mistaken for current facts.</p>
               <p>Read the <Link href="/standards">Editorial Standards</Link> for the evidence system or use <Link href="/contact">Contact &amp; Corrections</Link> to report a problem.</p>
             </article>
           </div>

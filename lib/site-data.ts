@@ -15,7 +15,7 @@ export const site = {
 export const editorial = {
   name: "Kronus Archive Editorial Desk",
   published: "2026-08-01",
-  modified: "2026-12-01",
+  modified: "2026-12-02",
 } as const;
 
 export type Faction = {
@@ -150,14 +150,14 @@ export const features = [
 
 export const roadmap = [
   {
-    date: "27 NOV 2026",
+    date: "LIVE · 27 NOV",
     label: "Steam Preload",
-    detail: "Preload opens ahead of launch (125 GB storage required).",
+    detail: "Preload is live now (125 GB storage required).",
   },
   {
-    date: "30 NOV 2026",
+    date: "LIVE · 30 NOV",
     label: "Commander Edition",
-    detail: "Three-day advance access begins.",
+    detail: "Three-day advance access is live now.",
   },
   {
     date: "03 DEC 2026",
@@ -173,8 +173,8 @@ export const roadmap = [
 
 export const facts = [
   ["Release date", "December 3, 2026 · 16:00 GMT"],
-  ["Steam preload", "November 27, 2026 · 125 GB storage"],
-  ["Early unlock", "November 30 · Commander Edition"],
+  ["Steam preload", "Live now · 125 GB storage"],
+  ["Early unlock", "Live now · Commander Edition"],
   ["Platform", "Windows 11 PC (64-bit) via Steam"],
   ["Launch factions", "Space Marines, Orks, Necrons, Adeptus Mechanicus"],
   ["Campaign", "70+ missions · solo or two-player co-op"],
@@ -186,7 +186,7 @@ export const faqs = [
   {
     question: "When is Dawn of War 4 coming out?",
     answer:
-      "Warhammer 40,000: Dawn of War IV launches globally on Steam on December 3, 2026 at 16:00 GMT. Steam preload begins November 27, and Commander Edition advance access opens November 30.",
+      "Warhammer 40,000: Dawn of War IV is live now in Commander Edition Early Access (with Steam preload open) and launches globally on December 3, 2026 at 16:00 GMT.",
   },
   {
     question: "What factions are in Dawn of War IV?",
@@ -206,7 +206,7 @@ export const faqs = [
   {
     question: "Is Dawn of War IV coming to PlayStation or Xbox?",
     answer:
-      "Only the Windows PC version via Steam has been officially confirmed. No PlayStation or Xbox release has been announced as of November 25, 2026.",
+      "Only the Windows PC version via Steam has been officially confirmed. No PlayStation or Xbox release has been announced as of December 2, 2026.",
   },
   {
     question: "What are the official Dawn of War 4 PC system requirements?",
