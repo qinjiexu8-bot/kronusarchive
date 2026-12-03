@@ -16,9 +16,9 @@ import {
 } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "Dawn of War 4 Launch Guide: Hotfix 1.0.3, Best Settings & Factions",
+  title: "Dawn of War 4 Guide: Day 1 Patch, Best Settings & Factions",
   description:
-    "Dawn of War 4 launches globally December 3 at 16:00 GMT with Hotfix 1.0.3 (Steam Cloud Saves) live. Explore best PC settings, beginner tips, official 125 GB specs, and all four factions.",
+    "Dawn of War 4 is out now globally on Steam with the Day 1 Patch and Hotfix 1.0.3 live. Explore full patch notes, best PC settings, beginner tips, official 125 GB specs, and all four factions.",
   alternates: {
     canonical: "/",
   },
@@ -129,7 +129,7 @@ export default function Home() {
             <div className="signal-line">
               <span className="live-dot" />
               COMMUNICATION LINK ONLINE
-              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>LAUNCH DAY LIVE · HOTFIX 1.0.3 OUT NOW</span>
+              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>OUT NOW GLOBALLY · DAY 1 PATCH LIVE</span>
             </div>
             <p className="kicker">
               BATTLEFIELD INTELLIGENCE ARCHIVE <span aria-hidden="true">{"//"}</span> KRONUS SECTOR
@@ -154,8 +154,8 @@ export default function Home() {
 
           <aside className="release-card" aria-label="Release briefing dashboard">
             <div className="release-card-top">
-              <span>Global Launch</span>
-              <span className="verified">Out Now · Dec 3</span>
+              <span>Global Release</span>
+              <span className="verified">Out Now · Live</span>
             </div>
             <p className="release-date">
               <span>{releasePart("day")}</span>
@@ -177,7 +177,7 @@ export default function Home() {
               </div>
               <div>
                 <dt>Latest Patch</dt>
-                <dd>Hotfix 1.0.3 · Cloud Saves</dd>
+                <dd>Day 1 Patch · Hotfix 1.0.3</dd>
               </div>
             </dl>
             <a href={site.steamUrl} target="_blank" rel="noreferrer">
@@ -227,7 +227,7 @@ export default function Home() {
             </p>
             <h2 id="latest-briefings-title">What Changed &amp; What to Know.</h2>
             <p>
-              Launch day is here with Hotfix 1.0.3 live on Steam. Start with the latest patch notes, PC performance fixes, and essential beginner combat tips.
+              Dawn of War IV is out now worldwide alongside the December 3 Day 1 Patch. Start with the full patch notes, PC performance fixes, and essential beginner combat tips.
             </p>
           </div>
           <div className="faction-grid">

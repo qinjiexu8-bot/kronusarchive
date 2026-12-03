@@ -49,7 +49,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Will Dawn of War 4 work on Windows 10?", answer: "Steam officially lists Windows 11 (64-bit) for both minimum and recommended tiers. While players have noted Windows 10 compatibility, Windows 11 is the officially supported target OS for troubleshooting and launch patches." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Launch Specs Confirmed (Updated Dec 2, 2026):</strong> Steam preload and Commander Edition Early Access are live now ahead of the December 3 global launch. Deep Silver and KING Art Games target <strong>Windows 11 (64-bit)</strong>, require <strong>125 GB of storage</strong>, start at <strong>16 GB RAM / GTX 1660</strong>, and recommend <strong>32 GB RAM / RTX 3060 Ti</strong>.</div>
+<div class="official-notice-box"><strong>Launch Specs Confirmed (Updated Dec 4, 2026):</strong> <em>Dawn of War IV</em> is out now globally on Steam alongside the Day 1 Patch. Deep Silver and KING Art Games target <strong>Windows 11 (64-bit)</strong>, require <strong>125 GB of storage</strong>, start at <strong>16 GB RAM / GTX 1660</strong>, and recommend <strong>32 GB RAM / RTX 3060 Ti</strong>.</div>
 
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#official-specs">official specs table</a> · <a href="#key-takeaways">what stands out</a> · <a href="#upgrade-advice">can your PC run it</a> · <a href="#storage-size">125 GB storage &amp; preload</a> · <a href="#pc-checklist">pre-launch checklist</a></nav>
 
@@ -2037,7 +2037,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Does Dawn of War 4 work on Steam Deck or Linux?", answer: "Valve currently lists Dawn of War IV as Unsupported on SteamOS out of the box. Linux players testing via Proton report that the game boots and runs, though minor shader-compilation hiccups occur during initial play." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Early Access Launch Tech Note (Dec 1, 2026):</strong> Commander Edition players jumping in ahead of the December 3 global launch report solid baseline frame rates on modern GPUs, but <strong>fast camera panning stutters</strong> and <strong>late-game CPU spikes</strong> are the two most common bottlenecks. Apply the settings table below before starting a 3v3/4v4 match.</div>
+<div class="official-notice-box"><strong>Launch Tech Note (Updated Dec 4, 2026):</strong> <em>Dawn of War IV</em> is out now globally with the Day 1 Patch live. While modern GPUs deliver solid baseline frame rates, <strong>fast camera panning stutters</strong> and <strong>late-game CPU spikes</strong> remain the two most common bottlenecks. Apply the settings table below before starting a 3v3/4v4 match.</div>
 
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#best-settings">best PC settings table</a> · <a href="#stutter-fix">fix camera stutter</a> · <a href="#crash-fixes">crash &amp; Last Stand fixes</a> · <a href="#steam-deck">Steam Deck &amp; Linux status</a></nav>
 
@@ -2320,39 +2320,77 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-patch-notes-hotfix-1-0-3",
-    title: "Dawn of War 4 Patch Notes: Hotfix 1.0.3 & Launch Updates",
-    seoTitle: "Dawn of War 4 Patch Notes: Hotfix 1.0.3 Live",
-    shortTitle: "Patch Notes: Hotfix 1.0.3 & Launch Tracker",
-    excerpt: "Dawn of War 4 Hotfix 1.0.3 patch notes (Dec 1, 2026): Steam Cloud Saves enabled, Last Stand stability, multiplayer lobby & server fixes, plus upcoming launch-day patches.",
+    title: "Dawn of War 4 Patch Notes: Day 1 Patch & Hotfix 1.0.3",
+    seoTitle: "Dawn of War 4 Patch Notes: Day 1 Patch & 1.0.3",
+    shortTitle: "Patch Notes: Day 1 Patch & Hotfix 1.0.3",
+    excerpt: "Full Dawn of War 4 Day 1 Patch (Dec 3) and Hotfix 1.0.3 notes: Army Painter pause toggle, 32:9 ultrawide support, Terminator/Meganobz HP fix, Last Stand fixes, and Steam Cloud Saves.",
     datePublished: "2026-12-03",
-    dateModified: "2026-12-03",
+    dateModified: "2026-12-04",
     author: "Kronus Archive Tech Desk",
     category: "System Specs",
-    readTime: "6 min read",
+    readTime: "7 min read",
     keywords: [
       "Dawn of War 4 patch notes",
+      "Dawn of War 4 Day 1 Patch",
       "Dawn of War 4 Hotfix 1.0.3",
       "Dawn of War 4 Steam Cloud Saves",
-      "Dawn of War 4 launch patch",
     ],
-    officialStatus: "Hotfix 1.0.3 Live · Tracking Dec 3 Global Launch Patch",
+    officialStatus: "Out Now Globally · Day 1 Patch (Dec 3) & Hotfix 1.0.3 Live",
     sources: [
       { label: "Dawn of War IV Steam News & Patch Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
       { label: "Dawn of War IV Official Support & Updates", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
     ],
     faqs: [
+      { question: "What is in the Dawn of War 4 Day 1 Patch (December 3, 2026)?", answer: "The December 3 Day 1 Patch adds an Army Painter animation pause toggle, experimental 32:9 ultrawide monitor support, a Master Volume slider above 100%, skirmish/multiplayer stability fixes, Last Stand loadout & Space Marine recruitment fixes, a fix for Terminators/Meganobz staying alive at 0 HP, and UI/offline menu fixes." },
       { question: "What did Dawn of War 4 Hotfix 1.0.3 change?", answer: "Released on December 1, 2026, Hotfix 1.0.3 enabled Steam Cloud Saves, improved Last Stand stability and connection handling, upgraded multiplayer lobby performance, and delivered general server stability fixes." },
-      { question: "Does Dawn of War 4 support Steam Cloud Saves?", answer: "Yes. Steam Cloud Saves were officially enabled in Hotfix 1.0.3 on December 1, 2026, allowing campaign progress and saves to sync across PCs." },
-      { question: "Is there another patch coming for the December 3 global launch?", answer: "KING Art Games confirmed additional fixes are in the pipeline around global launch, including improved widescreen display support and an option to pause idle animations in the Army Painter. This tracker will be updated as soon as any Dec 3 launch patch notes go live on Steam." },
-      { question: "Did Hotfix 1.0.3 fix Last Stand stability?", answer: "Yes, Hotfix 1.0.3 specifically targeted Last Stand stability and connection errors reported during the Commander Edition advance-access window." },
+      { question: "Does Dawn of War 4 support Steam Cloud Saves and 32:9 ultrawide?", answer: "Yes. Steam Cloud Saves were enabled in Hotfix 1.0.3 (Dec 1), and experimental 32:9 ultrawide monitor support was added in the December 3 Day 1 Patch." },
+      { question: "Did the Day 1 Patch fix Last Stand loadouts resetting?", answer: "Yes. The December 3 Day 1 Patch explicitly fixed the issue where character loadouts were unequipped after a Last Stand match." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Launch Day Patch Tracker (Dec 3, 2026):</strong> <strong>Hotfix 1.0.3</strong> is live on Steam ahead of today&apos;s 16:00 GMT global Standard Edition unlock, adding <strong>Steam Cloud Saves</strong> and key multiplayer/Last Stand stability fixes. We are actively monitoring Steam News for any additional Day-One launch patch notes.</div>
+<div class="official-notice-box"><strong>Updated Dec 4, 2026 — Out Now Globally + Day 1 Patch Live:</strong> <em>Warhammer 40,000: Dawn of War IV</em> is officially out worldwide on Steam alongside the <strong>December 3 Day 1 Patch</strong>, adding Army Painter animation pause, experimental 32:9 ultrawide support, Last Stand loadout fixes, and skirmish/MP stability patches on top of Hotfix 1.0.3.</div>
 
-<nav aria-label="Article contents"><strong>In this tracker:</strong> <a href="#hotfix-1-0-3">Hotfix 1.0.3 summary</a> · <a href="#steam-cloud">Steam Cloud Saves</a> · <a href="#upcoming-fixes">upcoming launch fixes</a> · <a href="#still-stuttering">troubleshooting tips</a></nav>
+<nav aria-label="Article contents"><strong>In this tracker:</strong> <a href="#day-1-patch">Day 1 Patch (Dec 3)</a> · <a href="#hotfix-1-0-3">Hotfix 1.0.3 (Dec 1)</a> · <a href="#steam-cloud">Steam Cloud Saves</a> · <a href="#still-stuttering">FPS &amp; stutter tips</a></nav>
 
-<h2 id="hotfix-1-0-3">1. Hotfix 1.0.3 Official Patch Notes (Dec 1, 2026)</h2>
-<p>Deployed by KING Art Games and Deep Silver during the Commander Edition advance-access window, Hotfix 1.0.3 addresses the most urgent quality-of-life and online stability issues before the global player base arrives on December 3:</p>
+<h2 id="day-1-patch">1. Official Day 1 Patch Notes (December 3, 2026)</h2>
+<p>Deployed alongside the global Standard Edition launch on December 3, the Day 1 Patch addresses top community feedback from the Commander Edition advance-access window:</p>
+
+<h3>Additions &amp; Quality of Life</h3>
+<ul>
+  <li><strong>Army Painter:</strong> Added the option to pause unit idle animations while editing a color scheme.</li>
+  <li><strong>Ultrawide Resolutions:</strong> Added experimental support for <strong>32:9 ultrawide monitors</strong>.</li>
+  <li><strong>Audio:</strong> Added the option to increase the Master Volume slider above 100.</li>
+</ul>
+
+<h3>Bugfixes</h3>
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Area</th>
+      <th>Confirmed Fix in Day 1 Patch (Dec 3)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Stability</strong></td>
+      <td>Fixed an issue where an unexpected error could occur during Skirmish or <a href="/blog/dawn-of-war-4-multiplayer-modes-guide">multiplayer matches</a>.</td>
+    </tr>
+    <tr>
+      <td><strong>The Last Stand</strong></td>
+      <td>Fixed character loadouts unequipping after a match; fixed additional Space Marine units incorrectly being recruited and deployed in <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a>.</td>
+    </tr>
+    <tr>
+      <td><strong>Units</strong></td>
+      <td>Fixed an issue where <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marine Terminators</a> or <a href="/blog/dawn-of-war-4-orks-faction-guide">Ork Meganobz</a> could remain alive for a few seconds after their HP bar reached 0.</td>
+    </tr>
+    <tr>
+      <td><strong>UI &amp; Offline Menu</strong></td>
+      <td>Fixed ground indicators stopping display, visual glitches in the main menu, and inconsistent main menu UI states when launching the game offline.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="hotfix-1-0-3">2. Hotfix 1.0.3 Official Patch Notes (Dec 1, 2026)</h2>
+<p>Deployed earlier during advance access, Hotfix 1.0.3 remains part of the global launch build:</p>
 
 <table class="data-table">
   <thead>
@@ -2371,34 +2409,26 @@ export const blogPosts: BlogPost[] = [
     <tr>
       <td><strong>Last Stand Stability</strong></td>
       <td>Targeted stability &amp; connection error fixes</td>
-      <td>Reduces mid-wave disconnects and instability in 3-player <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a> co-op runs.</td>
+      <td>Reduces mid-wave disconnects and instability in 3-player Last Stand co-op runs.</td>
     </tr>
     <tr>
       <td><strong>Multiplayer Lobbies</strong></td>
       <td>Lobby performance optimization</td>
-      <td>Smoother matchmaking and lobby navigation ahead of the Dec 3 global player surge.</td>
+      <td>Smoother matchmaking and lobby navigation for the global player base.</td>
     </tr>
     <tr>
       <td><strong>Backend Servers</strong></td>
       <td>General server performance &amp; stability upgrades</td>
-      <td>Improves online match reliability across <a href="/blog/dawn-of-war-4-multiplayer-modes-guide">competitive multiplayer</a> and co-op.</td>
+      <td>Improves online match reliability across competitive multiplayer and co-op.</td>
     </tr>
   </tbody>
 </table>
 
-<h2 id="steam-cloud">2. Steam Cloud Saves: What to Verify Before Playing</h2>
-<p>If you started playing during Commander Edition advance access before Hotfix 1.0.3 rolled out, confirm that Steam Cloud is toggled on for <em>Dawn of War IV</em> (right-click the game in Steam → <em>Properties → General → Keep games saves in the Steam Cloud</em>). Wait for Steam to finish syncing before closing your PC after a campaign session.</p>
-
-<h2 id="upcoming-fixes">3. Confirmed Upcoming Fixes (Launch Window)</h2>
-<p>Alongside Hotfix 1.0.3, KING Art Games confirmed that additional polish fixes are already in progress for the global launch window:</p>
-<ul>
-  <li><strong>Widescreen Display Support:</strong> Improvements for ultrawide and widescreen monitor aspect ratios.</li>
-  <li><strong>Army Painter Idle Animation Toggle:</strong> A requested option to pause unit idle animations inside the Army Painter so players can inspect and paint custom Chapter heraldry cleanly.</li>
-</ul>
-<p><em>Tracking note:</em> Because a global launch patch may drop alongside the 16:00 GMT Standard Edition unlock on December 3, we will update this page with full version numbers and balance changes as soon as official notes publish on Steam.</p>
+<h2 id="steam-cloud">3. Steam Cloud Saves: Quick Check</h2>
+<p>Confirm Steam Cloud is toggled on for <em>Dawn of War IV</em> (right-click the game in Steam → <em>Properties → General → Keep games saves in the Steam Cloud</em>) and let Steam finish syncing before closing your PC after a campaign session.</p>
 
 <h2 id="still-stuttering">4. Still Seeing Camera Stutters or FPS Drops?</h2>
-<p>Hotfix 1.0.3 focuses on cloud saves, lobbies, and server stability rather than graphics presets. If you still notice camera panning micro-stutters or late-game frame dips, apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">Dawn of War 4 best PC settings &amp; stutter fix guide</a> (external FPS cap + Medium shadows/particles) and double-check your rig against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official 125 GB PC system requirements</a>.</p>
+<p>If you still notice camera panning micro-stutters or late-game frame dips after installing the Day 1 Patch, apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">Dawn of War 4 best PC settings &amp; stutter fix guide</a> (external FPS cap + Medium shadows/particles) and check your rig against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official 125 GB PC system requirements</a>.</p>
 `,
   },
 ];

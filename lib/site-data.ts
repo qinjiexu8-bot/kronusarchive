@@ -15,7 +15,7 @@ export const site = {
 export const editorial = {
   name: "Kronus Archive Editorial Desk",
   published: "2026-08-01",
-  modified: "2026-12-03",
+  modified: "2026-12-04",
 } as const;
 
 export type Faction = {
@@ -150,14 +150,14 @@ export const features = [
 
 export const roadmap = [
   {
-    date: "LIVE · HOTFIX 1.0.3",
-    label: "Cloud Saves & Stability",
-    detail: "Steam Cloud Saves enabled, Last Stand & multiplayer lobby fixes live.",
+    date: "OUT NOW · 03 DEC",
+    label: "Global PC Launch & Day 1 Patch",
+    detail: "Out now worldwide on Steam with Army Painter pause, 32:9 ultrawide & Last Stand fixes.",
   },
   {
-    date: "03 DEC · 16:00 GMT",
-    label: "Global PC Launch",
-    detail: "Worldwide Standard Edition unlock on Steam (Commander Edition live now).",
+    date: "LIVE · HOTFIX 1.0.3",
+    label: "Cloud Saves & Stability",
+    detail: "Steam Cloud Saves enabled, Last Stand & multiplayer lobby performance upgrades.",
   },
   {
     date: "2027 · DATES TBA",
@@ -167,9 +167,9 @@ export const roadmap = [
 ] as const;
 
 export const facts = [
-  ["Global launch", "December 3, 2026 · 16:00 GMT"],
-  ["Latest patch", "Hotfix 1.0.3 (Steam Cloud Saves live)"],
-  ["Steam download", "Preload live · 125 GB storage"],
+  ["Release status", "Out now globally (Dec 3, 2026)"],
+  ["Latest patch", "Day 1 Patch + Hotfix 1.0.3"],
+  ["Steam download", "125 GB storage · Cloud Saves live"],
   ["Platform", "Windows 11 PC (64-bit) via Steam"],
   ["Launch factions", "Space Marines, Orks, Necrons, Adeptus Mechanicus"],
   ["Campaign", "70+ missions · solo or two-player co-op"],
@@ -179,9 +179,9 @@ export const facts = [
 
 export const faqs = [
   {
-    question: "When is Dawn of War 4 coming out?",
+    question: "Is Dawn of War 4 out now?",
     answer:
-      "Warhammer 40,000: Dawn of War IV launches globally on Steam on December 3, 2026 at 16:00 GMT (with Commander Edition advance access and Hotfix 1.0.3 already live).",
+      "Yes. Warhammer 40,000: Dawn of War IV launched globally on Steam on December 3, 2026 alongside the Day 1 Patch and Hotfix 1.0.3 (Steam Cloud Saves).",
   },
   {
     question: "What factions are in Dawn of War IV?",
@@ -201,7 +201,7 @@ export const faqs = [
   {
     question: "Is Dawn of War IV coming to PlayStation or Xbox?",
     answer:
-      "Only the Windows PC version via Steam has been officially confirmed. No PlayStation or Xbox release has been announced as of December 3, 2026.",
+      "Only the Windows PC version via Steam has been officially confirmed. No PlayStation or Xbox release has been announced as of December 4, 2026.",
   },
   {
     question: "What are the official Dawn of War 4 PC system requirements?",
