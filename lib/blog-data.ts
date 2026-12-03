@@ -2315,7 +2315,90 @@ export const blogPosts: BlogPost[] = [
     <li><strong>Buy Commander Edition ($89.99) now if:</strong> You already know you want the <em>Blood Ravens Story Prologue</em>, the 2027 <em>Aftermath</em> campaign expansion (with a new faction), and the digital soundtrack, making immediate play today a nice bonus on top of the DLC bundle.</li>
   </ul>
 </div>
-<p>Ready to plan your download and unlock hour? Check our <a href="/blog/dawn-of-war-4-release-date-editions-early-access">global release time &amp; preload schedule</a> or dive straight into our <a href="/blog/dawn-of-war-4-beginners-guide-campaign-combat-tips">Dawn of War 4 beginner&apos;s guide</a>.</p>
+<p>Ready to plan your download and unlock hour? Check our <a href="/blog/dawn-of-war-4-release-date-editions-early-access">global release time &amp; preload schedule</a>, review the <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">Hotfix 1.0.3 patch notes</a>, or dive straight into our <a href="/blog/dawn-of-war-4-beginners-guide-campaign-combat-tips">Dawn of War 4 beginner&apos;s guide</a>.</p>
+`,
+  },
+  {
+    slug: "dawn-of-war-4-patch-notes-hotfix-1-0-3",
+    title: "Dawn of War 4 Patch Notes: Hotfix 1.0.3 & Launch Updates",
+    seoTitle: "Dawn of War 4 Patch Notes: Hotfix 1.0.3 Live",
+    shortTitle: "Patch Notes: Hotfix 1.0.3 & Launch Tracker",
+    excerpt: "Dawn of War 4 Hotfix 1.0.3 patch notes (Dec 1, 2026): Steam Cloud Saves enabled, Last Stand stability, multiplayer lobby & server fixes, plus upcoming launch-day patches.",
+    datePublished: "2026-12-03",
+    dateModified: "2026-12-03",
+    author: "Kronus Archive Tech Desk",
+    category: "System Specs",
+    readTime: "6 min read",
+    keywords: [
+      "Dawn of War 4 patch notes",
+      "Dawn of War 4 Hotfix 1.0.3",
+      "Dawn of War 4 Steam Cloud Saves",
+      "Dawn of War 4 launch patch",
+    ],
+    officialStatus: "Hotfix 1.0.3 Live · Tracking Dec 3 Global Launch Patch",
+    sources: [
+      { label: "Dawn of War IV Steam News & Patch Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+      { label: "Dawn of War IV Official Support & Updates", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
+    ],
+    faqs: [
+      { question: "What did Dawn of War 4 Hotfix 1.0.3 change?", answer: "Released on December 1, 2026, Hotfix 1.0.3 enabled Steam Cloud Saves, improved Last Stand stability and connection handling, upgraded multiplayer lobby performance, and delivered general server stability fixes." },
+      { question: "Does Dawn of War 4 support Steam Cloud Saves?", answer: "Yes. Steam Cloud Saves were officially enabled in Hotfix 1.0.3 on December 1, 2026, allowing campaign progress and saves to sync across PCs." },
+      { question: "Is there another patch coming for the December 3 global launch?", answer: "KING Art Games confirmed additional fixes are in the pipeline around global launch, including improved widescreen display support and an option to pause idle animations in the Army Painter. This tracker will be updated as soon as any Dec 3 launch patch notes go live on Steam." },
+      { question: "Did Hotfix 1.0.3 fix Last Stand stability?", answer: "Yes, Hotfix 1.0.3 specifically targeted Last Stand stability and connection errors reported during the Commander Edition advance-access window." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Launch Day Patch Tracker (Dec 3, 2026):</strong> <strong>Hotfix 1.0.3</strong> is live on Steam ahead of today&apos;s 16:00 GMT global Standard Edition unlock, adding <strong>Steam Cloud Saves</strong> and key multiplayer/Last Stand stability fixes. We are actively monitoring Steam News for any additional Day-One launch patch notes.</div>
+
+<nav aria-label="Article contents"><strong>In this tracker:</strong> <a href="#hotfix-1-0-3">Hotfix 1.0.3 summary</a> · <a href="#steam-cloud">Steam Cloud Saves</a> · <a href="#upcoming-fixes">upcoming launch fixes</a> · <a href="#still-stuttering">troubleshooting tips</a></nav>
+
+<h2 id="hotfix-1-0-3">1. Hotfix 1.0.3 Official Patch Notes (Dec 1, 2026)</h2>
+<p>Deployed by KING Art Games and Deep Silver during the Commander Edition advance-access window, Hotfix 1.0.3 addresses the most urgent quality-of-life and online stability issues before the global player base arrives on December 3:</p>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Update Area</th>
+      <th>Confirmed Change in Hotfix 1.0.3</th>
+      <th>Player Impact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Steam Cloud Saves</strong></td>
+      <td>Cloud save syncing enabled on Steam</td>
+      <td>Campaign progress and custom settings now back up and sync automatically across PCs.</td>
+    </tr>
+    <tr>
+      <td><strong>Last Stand Stability</strong></td>
+      <td>Targeted stability &amp; connection error fixes</td>
+      <td>Reduces mid-wave disconnects and instability in 3-player <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a> co-op runs.</td>
+    </tr>
+    <tr>
+      <td><strong>Multiplayer Lobbies</strong></td>
+      <td>Lobby performance optimization</td>
+      <td>Smoother matchmaking and lobby navigation ahead of the Dec 3 global player surge.</td>
+    </tr>
+    <tr>
+      <td><strong>Backend Servers</strong></td>
+      <td>General server performance &amp; stability upgrades</td>
+      <td>Improves online match reliability across <a href="/blog/dawn-of-war-4-multiplayer-modes-guide">competitive multiplayer</a> and co-op.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="steam-cloud">2. Steam Cloud Saves: What to Verify Before Playing</h2>
+<p>If you started playing during Commander Edition advance access before Hotfix 1.0.3 rolled out, confirm that Steam Cloud is toggled on for <em>Dawn of War IV</em> (right-click the game in Steam → <em>Properties → General → Keep games saves in the Steam Cloud</em>). Wait for Steam to finish syncing before closing your PC after a campaign session.</p>
+
+<h2 id="upcoming-fixes">3. Confirmed Upcoming Fixes (Launch Window)</h2>
+<p>Alongside Hotfix 1.0.3, KING Art Games confirmed that additional polish fixes are already in progress for the global launch window:</p>
+<ul>
+  <li><strong>Widescreen Display Support:</strong> Improvements for ultrawide and widescreen monitor aspect ratios.</li>
+  <li><strong>Army Painter Idle Animation Toggle:</strong> A requested option to pause unit idle animations inside the Army Painter so players can inspect and paint custom Chapter heraldry cleanly.</li>
+</ul>
+<p><em>Tracking note:</em> Because a global launch patch may drop alongside the 16:00 GMT Standard Edition unlock on December 3, we will update this page with full version numbers and balance changes as soon as official notes publish on Steam.</p>
+
+<h2 id="still-stuttering">4. Still Seeing Camera Stutters or FPS Drops?</h2>
+<p>Hotfix 1.0.3 focuses on cloud saves, lobbies, and server stability rather than graphics presets. If you still notice camera panning micro-stutters or late-game frame dips, apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">Dawn of War 4 best PC settings &amp; stutter fix guide</a> (external FPS cap + Medium shadows/particles) and double-check your rig against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official 125 GB PC system requirements</a>.</p>
 `,
   },
 ];

@@ -15,13 +15,14 @@ export const metadata: Metadata = {
 };
 
 const priorityOrder = new Map([
-  ["dawn-of-war-4-best-pc-settings-fps-stutter-fix", 0],
-  ["dawn-of-war-4-beginners-guide-campaign-combat-tips", 1],
-  ["dawn-of-war-4-early-access-launch-guide-worth-buying", 2],
+  ["dawn-of-war-4-patch-notes-hotfix-1-0-3", 0],
+  ["dawn-of-war-4-best-pc-settings-fps-stutter-fix", 1],
+  ["dawn-of-war-4-beginners-guide-campaign-combat-tips", 2],
   ["dawn-of-war-4-release-date-editions-early-access", 3],
-  ["dawn-of-war-4-system-requirements-speculations", 4],
-  ["dawn-of-war-4-multiplayer-modes-guide", 5],
-  ["dawn-of-war-4-co-op-campaign-guide", 6],
+  ["dawn-of-war-4-early-access-launch-guide-worth-buying", 4],
+  ["dawn-of-war-4-system-requirements-speculations", 5],
+  ["dawn-of-war-4-multiplayer-modes-guide", 6],
+  ["dawn-of-war-4-co-op-campaign-guide", 7],
 ]);
 
 export default function BlogIndexPage() {

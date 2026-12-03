@@ -16,9 +16,9 @@ import {
 } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "Dawn of War 4 Guide, Best Settings, Release Time & Factions",
+  title: "Dawn of War 4 Launch Guide: Hotfix 1.0.3, Best Settings & Factions",
   description:
-    "Dawn of War 4 is live in Early Access and launches globally December 3 at 16:00 GMT. Explore best PC settings, beginner tips, official 125 GB specs, and all four factions.",
+    "Dawn of War 4 launches globally December 3 at 16:00 GMT with Hotfix 1.0.3 (Steam Cloud Saves) live. Explore best PC settings, beginner tips, official 125 GB specs, and all four factions.",
   alternates: {
     canonical: "/",
   },
@@ -56,9 +56,9 @@ const releasePart = (type: Intl.DateTimeFormatPartTypes) =>
   releaseDateParts.find((part) => part.type === type)?.value ?? "";
 
 const featuredBriefingSlugs = [
+  "dawn-of-war-4-patch-notes-hotfix-1-0-3",
   "dawn-of-war-4-best-pc-settings-fps-stutter-fix",
   "dawn-of-war-4-beginners-guide-campaign-combat-tips",
-  "dawn-of-war-4-early-access-launch-guide-worth-buying",
 ];
 
 const featuredBriefings = featuredBriefingSlugs
@@ -129,7 +129,7 @@ export default function Home() {
             <div className="signal-line">
               <span className="live-dot" />
               COMMUNICATION LINK ONLINE
-              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>EARLY ACCESS LIVE · GLOBAL LAUNCH DEC 3</span>
+              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>LAUNCH DAY LIVE · HOTFIX 1.0.3 OUT NOW</span>
             </div>
             <p className="kicker">
               BATTLEFIELD INTELLIGENCE ARCHIVE <span aria-hidden="true">{"//"}</span> KRONUS SECTOR
@@ -155,7 +155,7 @@ export default function Home() {
           <aside className="release-card" aria-label="Release briefing dashboard">
             <div className="release-card-top">
               <span>Global Launch</span>
-              <span className="verified">Early Access Live</span>
+              <span className="verified">Out Now · Dec 3</span>
             </div>
             <p className="release-date">
               <span>{releasePart("day")}</span>
@@ -176,8 +176,8 @@ export default function Home() {
                 <dd>Deep Silver</dd>
               </div>
               <div>
-                <dt>Early Access</dt>
-                <dd>30 Nov · Commander</dd>
+                <dt>Latest Patch</dt>
+                <dd>Hotfix 1.0.3 · Cloud Saves</dd>
               </div>
             </dl>
             <a href={site.steamUrl} target="_blank" rel="noreferrer">
@@ -227,7 +227,7 @@ export default function Home() {
             </p>
             <h2 id="latest-briefings-title">What Changed &amp; What to Know.</h2>
             <p>
-              Early Access is live now ahead of the December 3 global launch. Start with PC performance fixes, essential beginner combat tips, and our launch-state verdict.
+              Launch day is here with Hotfix 1.0.3 live on Steam. Start with the latest patch notes, PC performance fixes, and essential beginner combat tips.
             </p>
           </div>
           <div className="faction-grid">
