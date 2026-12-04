@@ -254,6 +254,44 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section shell" id="tools" aria-labelledby="tools-section-title">
+          <div className="section-heading">
+            <p className="kicker">
+              Interactive Utilities <span aria-hidden="true">{"//"}</span> Instant Planning
+            </p>
+            <h2 id="tools-section-title">Tactical Launch Tools.</h2>
+            <p>
+              Test your PC against the official 125 GB Steam requirements or match your RTS playstyle to one of the four launch armies.
+            </p>
+          </div>
+          <div className="faction-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}>
+            <Link
+              href="/tools/pc-spec-checker"
+              className="faction-card"
+              style={{ "--faction": "#69c7a0" } as React.CSSProperties}
+            >
+              <span className="card-index">UTILITY 01 · HARDWARE</span>
+              <h3 style={{ marginTop: "16px" }}>PC Spec Checker &amp; Settings Generator</h3>
+              <p style={{ textTransform: "none", letterSpacing: "normal", fontWeight: 400 }}>
+                Check your CPU, GPU, RAM (16 GB / 32 GB), SSD, and resolution to get a tailored Dawn of War IV graphics preset.
+              </p>
+              <span className="open-record">Launch PC Checker ↗</span>
+            </Link>
+            <Link
+              href="/tools/faction-finder"
+              className="faction-card"
+              style={{ "--faction": "var(--accent-gold)" } as React.CSSProperties}
+            >
+              <span className="card-index">UTILITY 02 · STRATEGY</span>
+              <h3 style={{ marginTop: "16px" }}>4-Faction Doctrine Finder Quiz</h3>
+              <p style={{ textTransform: "none", letterSpacing: "normal", fontWeight: 400 }}>
+                Answer 4 quick RTS playstyle questions to find your highest-match launch army and opening playbook.
+              </p>
+              <span className="open-record">Start Faction Quiz ↗</span>
+            </Link>
+          </div>
+        </section>
+
         <section className="section shell" id="factions">
           <div className="section-heading">
             <p className="kicker">

@@ -17,7 +17,8 @@ export function SiteHeader() {
         <Link href="/#overview">Overview</Link>
         <Link href="/#factions">Factions</Link>
         <Link href="/blog">Intel Briefings</Link>
-        <Link href="/#faq">Intel Search</Link>
+        <Link href="/tools/pc-spec-checker">PC Checker</Link>
+        <Link href="/tools/faction-finder">Faction Quiz</Link>
         <Link href="/standards">Standards</Link>
       </nav>
       <a
