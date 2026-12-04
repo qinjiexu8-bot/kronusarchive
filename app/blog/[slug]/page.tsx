@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BlogVisual } from "@/components/blog-visuals";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { blogPosts, getBlogPost } from "@/lib/blog-data";
@@ -224,6 +225,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </aside>
 
           <div>
+            <BlogVisual slug={post.slug} />
             <article className="record-block blog-post-content" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
 
             {post.faqs?.length ? (

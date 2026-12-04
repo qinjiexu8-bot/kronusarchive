@@ -146,7 +146,7 @@ export const blogPosts: BlogPost[] = [
       "Dawn of War 4 early access time",
       "Dawn of War 4 Commander Edition",
     ],
-    officialStatus: "Preload Nov 27 · Early Access Nov 30 · Global Launch Dec 3 (16:00 GMT)",
+    officialStatus: "Out Now Globally (Dec 3) · Editions & Unlock Guide",
     sources: [
       { label: "Release date update", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/release-date-update" },
       { label: "Editions and DLC plans", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed" },
@@ -944,7 +944,7 @@ export const blogPosts: BlogPost[] = [
     category: "Campaign & Co-op",
     readTime: "9 min read",
     keywords: ["Dawn of War 4 co-op campaign", "Dawn of War 4 co-op", "Dawn of War 4 campaign multiplayer"],
-    officialStatus: "Campaign co-op confirmed; detailed rules pending",
+    officialStatus: "2-Player Co-op Live · Campaign Field Guide",
     sources: [
       { label: "October overview: Last Stand player count", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer" },
       { label: "Dawn of War IV official overview and FAQ", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
@@ -2025,7 +2025,7 @@ export const blogPosts: BlogPost[] = [
       "Dawn of War 4 stuttering fix",
       "Dawn of War 4 crash fix",
     ],
-    officialStatus: "Early Access Technical Guide · Checked Dec 1, 2026",
+    officialStatus: "Launch Technical Guide · Day 1 Patch Checked (Dec 4)",
     sources: [
       { label: "Dawn of War IV Steam Store & Technical Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
       { label: "Dawn of War IV Official Support & FAQ", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
@@ -2149,7 +2149,7 @@ export const blogPosts: BlogPost[] = [
       "Dawn of War 4 campaign guide",
       "how to play Dawn of War 4",
     ],
-    officialStatus: "Launch Week Field Guide · Updated Dec 1, 2026",
+    officialStatus: "Launch Field Guide · Updated Dec 4, 2026",
     sources: [
       { label: "Dawn of War IV Official Game Overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
       { label: "Dawn of War IV Steam Store Page", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
@@ -2247,7 +2247,7 @@ export const blogPosts: BlogPost[] = [
       "Dawn of War 4 review summary",
       "Dawn of War 4 known bugs",
     ],
-    officialStatus: "Early Access Live (Nov 30) · Global Launch Dec 3 (16:00 GMT)",
+    officialStatus: "Out Now Globally (Dec 3) · Launch State & Buying Verdict",
     sources: [
       { label: "Dawn of War IV Steam Store Page", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
       { label: "Editions & Year One Expansion Details", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed" },
