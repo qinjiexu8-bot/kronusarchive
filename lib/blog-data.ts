@@ -21,11 +21,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dawn-of-war-4-system-requirements-speculations",
     title: "Dawn of War 4 System Requirements: Official PC Specs & 125 GB Storage",
-    seoTitle: "Dawn of War 4 System Requirements: Official PC Specs",
+    seoTitle: "Dawn of War 4 PC Specs: 125 GB Size, Min & Recommended",
     shortTitle: "Dawn of War 4 Official PC System Requirements",
-    excerpt: "Official Dawn of War 4 PC system requirements checked November 25: Windows 11 64-bit, 16 GB minimum / 32 GB recommended RAM, GTX 1660 to RTX 3060 Ti, and 125 GB storage.",
+    excerpt: "Official Dawn of War 4 PC system requirements & 125 GB file size: Windows 11 64-bit, 16 GB min / 32 GB recommended RAM, GTX 1660 to RTX 3060 Ti + free PC Spec Checker.",
     datePublished: "2026-08-01",
-    dateModified: "2026-11-25",
+    dateModified: "2026-12-09",
     author: "Kronus Archive Tech Desk",
     category: "System Specs",
     readTime: "8 min read",
@@ -49,7 +49,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Will Dawn of War 4 work on Windows 10?", answer: "Steam officially lists Windows 11 (64-bit) for both minimum and recommended tiers. While players have noted Windows 10 compatibility, Windows 11 is the officially supported target OS for troubleshooting and launch patches." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Launch Specs Confirmed (Updated Dec 4, 2026):</strong> <em>Dawn of War IV</em> is out now globally on Steam alongside the Day 1 Patch. Deep Silver and KING Art Games target <strong>Windows 11 (64-bit)</strong>, require <strong>125 GB of storage</strong>, start at <strong>16 GB RAM / GTX 1660</strong>, and recommend <strong>32 GB RAM / RTX 3060 Ti</strong>.</div>
+<div class="official-notice-box"><strong>Official PC Specs &amp; 125 GB File Size (Checked Dec 9, 2026):</strong> <em>Dawn of War IV</em> is out now on Steam. It targets <strong>Windows 11 (64-bit)</strong>, requires <strong>125 GB of storage</strong>, starts at <strong>16 GB RAM / GTX 1660</strong>, and recommends <strong>32 GB RAM / RTX 3060 Ti</strong>. Want an instant verdict for your rig? Use our <a href="/tools/pc-spec-checker">interactive Dawn of War 4 PC Spec Checker →</a></div>
 
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#official-specs">official specs table</a> · <a href="#key-takeaways">what stands out</a> · <a href="#upgrade-advice">can your PC run it</a> · <a href="#storage-size">125 GB storage &amp; preload</a> · <a href="#pc-checklist">pre-launch checklist</a></nav>
 
@@ -131,12 +131,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-release-date-editions-early-access",
-    title: "Dawn of War 4 Release Time, Preload & Early Access Guide",
-    seoTitle: "Dawn of War 4 Release Time, Preload & Editions",
-    shortTitle: "Dawn of War 4 Release Time & Preload",
-    excerpt: "Dawn of War 4 Steam preload and Commander Edition Early Access are live now, with global Standard Edition unlocking December 3 at 16:00 GMT. See all time zones.",
+    title: "Dawn of War 4 Editions Compared: Standard vs. Commander",
+    seoTitle: "Dawn of War 4 Editions: Standard ($59.99) vs Commander",
+    shortTitle: "Standard vs. Commander Edition Guide",
+    excerpt: "Dawn of War 4 is out now on Steam. Compare Standard ($59.99) vs Commander Edition ($89.99), Blood Ravens Story Prologue, 2027 Aftermath DLC, and which to buy.",
     datePublished: "2026-08-01",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-09",
     author: "Kronus Archive Commercial Desk",
     category: "Pre-order & Editions",
     readTime: "9 min read",
@@ -584,17 +584,17 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-necrons-faction-guide",
-    title: "Dawn of War 4 Necrons Guide: Power Matrix & Strategy",
-    seoTitle: "Dawn of War 4 Necrons Faction Guide",
-    shortTitle: "Necrons Faction Guide",
-    excerpt: "Learn how Dawn of War 4 Necrons use the Tomb Citadel, Power Matrix, Dominion, Resurrection Galleries, teleportation, and two confirmed Commanders.",
+    title: "Dawn of War 4 Necrons Guide: Build Order, Units & Power Matrix",
+    seoTitle: "Dawn of War 4 Necrons Guide: Build Order & Power Matrix",
+    shortTitle: "Necrons Build Order & Strategy Guide",
+    excerpt: "Complete Dawn of War 4 Necrons guide: Canoptek Scarab opening build order, Power Matrix & Dominion economy, Resurrection Galleries, and late-game units.",
     datePublished: "2026-08-02",
-    dateModified: "2026-08-12",
+    dateModified: "2026-12-09",
     author: "Kronus Archive Tactical Desk",
     category: "Faction Mechanics",
     readTime: "10 min read",
-    keywords: ["Dawn of War 4 Necrons guide", "Dawn of War 4 Necrons", "Necron Power Matrix Dawn of War 4"],
-    officialStatus: "Updated from the July 29 official faction deep dive",
+    keywords: ["Dawn of War 4 Necrons guide", "Dawn of War 4 Necron build order", "Necron Power Matrix Dawn of War 4"],
+    officialStatus: "Live Launch Playbook · Power Matrix & Build Order (Dec 9)",
     sources: [
       { label: "Dawn of War IV official faction overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/gb/games/dawn-of-war-iv" },
       { label: "Necron CGI trailer", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/necron-cgi-trailer" },
@@ -816,17 +816,17 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-multiplayer-modes-guide",
-    title: "Dawn of War 4 Multiplayer Modes Explained",
-    seoTitle: "Dawn of War 4 Multiplayer: Modes & Player Counts",
-    shortTitle: "Dawn of War 4 Multiplayer Modes Explained",
-    excerpt: "Compare Dawn of War 4 multiplayer, campaign co-op and Last Stand player counts. See confirmed 2v2, Skirmish AI limits and the October beta's scope.",
+    title: "Dawn of War 4 Multiplayer Modes: 1v1–4v4, Co-op & Last Stand",
+    seoTitle: "Dawn of War 4 Multiplayer Modes: 1v1–4v4 & Last Stand",
+    shortTitle: "Dawn of War 4 Multiplayer Modes Guide",
+    excerpt: "Complete Dawn of War 4 multiplayer guide: Annihilation, Domination, Maelstrom, 2-player campaign co-op, Skirmish AI limits, and 3-player Last Stand.",
     datePublished: "2026-08-01",
-    dateModified: "2026-10-22",
+    dateModified: "2026-12-09",
     author: "Kronus Archive Tactical Desk",
     category: "Campaign & Co-op",
     readTime: "10 min read",
     keywords: ["Dawn of War 4 multiplayer modes", "Dawn of War 4 Last Stand mode", "Dawn of War 4 co-op campaign"],
-    officialStatus: "October overview and official 2v2 reports checked",
+    officialStatus: "Live Launch Guide · Updated Dec 9, 2026",
     sources: [
       { label: "Official game overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer" },
       { label: "October 21 overview: Skirmish capacity", publisher: "PLAION", href: "https://press.plaion.com/en-EN/NEW-TRAILER-DAWN-OF-WAR-IV-DEPLOYS-MASSIVE-GAME-OVERVIEW" },
@@ -1283,17 +1283,17 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-orks-faction-guide",
-    title: "Dawn of War 4 Orks Guide: Waaagh!, Units & Commanders",
-    seoTitle: "Dawn of War 4 Orks Faction Guide",
-    shortTitle: "Orks Faction Guide",
-    excerpt: "Choose your Ork playstyle with confirmed Waaagh! mechanics, October campaign previews, unit roles, and practical advice for your first Dawn of War 4 army.",
+    title: "Dawn of War 4 Orks Guide: Units, Build Order & Waaagh!",
+    seoTitle: "Dawn of War 4 Orks Guide: Units, Build Order & Waaagh!",
+    shortTitle: "Orks Units & Build Order Guide",
+    excerpt: "Master Dawn of War 4 Orks: unit roles, Gretchin-to-Burna opening build order, Waaagh! energy mechanics, and Gorgutz tips for campaign and multiplayer.",
     datePublished: "2026-08-02",
-    dateModified: "2026-10-25",
+    dateModified: "2026-12-09",
     author: "Kronus Archive Tactical Desk",
     category: "Faction Mechanics",
-    readTime: "7 min read",
-    keywords: ["Dawn of War 4 Orks guide", "Dawn of War 4 Waaagh mechanic", "Dawn of War 4 Gorgutz"],
-    officialStatus: "Official mechanics + October preview analysis",
+    readTime: "8 min read",
+    keywords: ["Dawn of War 4 Orks guide", "Dawn of War 4 Ork units", "Dawn of War 4 Ork build order", "Dawn of War 4 Waaagh mechanic"],
+    officialStatus: "Live Launch Playbook · Units & Opening Build Order (Dec 9)",
     sources: [
       { label: "Faction Deep Dive — Orks", publisher: "Deep Silver", href: "https://www.deepsilver.com/gb/games/dawn-of-war-iv/news/faction-deep-dive-orks" },
       { label: "Multiplayer developer AMA", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer" },
@@ -2010,12 +2010,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-best-pc-settings-fps-stutter-fix",
-    title: "Dawn of War 4 Best PC Settings, Stutter & Crash Fix",
-    seoTitle: "Dawn of War 4 Best PC Settings & Stutter Fix",
+    title: "Dawn of War 4 Best PC Settings, Optimization & Stutter Fix",
+    seoTitle: "Dawn of War 4 Best Settings, Optimization & Stutter Fix",
     shortTitle: "Best PC Settings, FPS & Stutter Fix",
-    excerpt: "Optimize Dawn of War 4 on PC: best graphics settings for 60+ FPS, camera panning stutter fixes, Last Stand post-match hitch workaround, and Steam Deck/Proton status.",
+    excerpt: "Optimize Dawn of War 4 on PC: best graphics settings for 60+ FPS, camera panning stutter fixes, Day 1 Patch notes, and free PC Spec Checker tool.",
     datePublished: "2026-12-01",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-09",
     author: "Kronus Archive Tech Desk",
     category: "System Specs",
     readTime: "8 min read",
@@ -2429,6 +2429,113 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="still-stuttering">4. Still Seeing Camera Stutters or FPS Drops?</h2>
 <p>If you still notice camera panning micro-stutters or late-game frame dips after installing the Day 1 Patch, apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">Dawn of War 4 best PC settings &amp; stutter fix guide</a> (external FPS cap + Medium shadows/particles) and check your rig against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official 125 GB PC system requirements</a>.</p>
+`,
+  },
+  {
+    slug: "dawn-of-war-4-build-orders-all-factions",
+    title: "Dawn of War 4 Build Orders: Best Openings for All 4 Factions",
+    seoTitle: "Dawn of War 4 Build Orders: Space Marines, Orks, Necrons",
+    shortTitle: "Best Build Orders for All 4 Factions",
+    excerpt: "Proven Dawn of War 4 opening build orders for Space Marines, Orks, Necrons, and Adeptus Mechanicus—step-by-step first 5 minutes for Skirmish and multiplayer.",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    author: "Kronus Archive Tactical Desk",
+    category: "Faction Mechanics",
+    readTime: "9 min read",
+    keywords: [
+      "Dawn of War 4 build order",
+      "Dawn of War 4 build orders",
+      "Dawn of War 4 Space Marine build order",
+      "Dawn of War 4 Necron build order",
+      "Dawn of War 4 Ork build order",
+    ],
+    officialStatus: "Live Launch Meta · Opening Build Orders (Dec 9, 2026)",
+    sources: [
+      { label: "Dawn of War IV Official Faction Overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
+      { label: "Dawn of War IV Steam Community Guides", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+    ],
+    faqs: [
+      { question: "What is the best Space Marine build order in Dawn of War 4?", answer: "Start with a Chapel Barracks immediately, deploy Infiltrators or Intercessors to capture your first Requisition point, drop an Auspex Shrine on the node, secure an early Power node (your main bottleneck), and follow up with your Commander and Strategium." },
+      { question: "What is the best Necron opening build order?", answer: "Spawn Canoptek Scarabs immediately (~0:20) to scout and harass early points, expand your Power Matrix Node to claim Dominion territory, follow with Necron Warriors to stabilize your frontline, then tech into Plasma Core / Assembly Constructor for Immortals." },
+      { question: "What is the best Ork opening build order?", answer: "Queue early Gretchin workers to speed up structure spam, deploy Burna or Slugga squads to contest map nodes, sprawl Waaagh! Towers and generators to build Waaagh! momentum, and transition into Boyz Hutch and Pigdok's Lab." },
+      { question: "What makes Adeptus Mechanicus build orders different?", answer: "Adeptus Mechanicus must place a Noosphere Terminal early and keep structures linked inside the Noosphere chain so Skitarii Rangers/Vanguard and Forge Shrines receive continuous cost-reduction and turret bonuses." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Launch Meta Build Orders (Updated Dec 9, 2026):</strong> Clean opening macro wins more Skirmish and multiplayer matches than late-game micro. Below are the baseline first-five-minute openings for all four launch armies. Still choosing a main army? Try our <a href="/tools/faction-finder">4-Faction Doctrine Finder Quiz →</a></div>
+
+<nav aria-label="Article contents"><strong>Jump to faction:</strong> <a href="#space-marines-bo">Space Marines</a> · <a href="#orks-bo">Orks</a> · <a href="#necrons-bo">Necrons</a> · <a href="#admech-bo">Adeptus Mechanicus</a> · <a href="#quick-compare">Quick Reference Table</a></nav>
+
+<h2 id="space-marines-bo">1. Space Marines Opening Build Order (Zero-Builder Curve)</h2>
+<p>Space Marines start with <strong>400 Requisition and 10 Power</strong> and operate without traditional builder squads, making early Power control your primary bottleneck. Focus on preserving expensive elite units from minute one.</p>
+<table class="data-table">
+  <thead>
+    <tr><th>Step</th><th>Action / Queue</th><th>Goal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>01</strong></td><td>Place <strong>Chapel Barracks</strong> immediately</td><td>Start Tier 1 squad production without delay.</td></tr>
+    <tr><td><strong>02</strong></td><td>Deploy <strong>Infiltrators / Intercessors</strong></td><td>Contest early Requisition points (Double Infiltrator for fast map control or Intercessor pressure).</td></tr>
+    <tr><td><strong>03</strong></td><td>Build <strong>Auspex Shrine</strong> on first captured point</td><td>Lock down passive Requisition income and early detection.</td></tr>
+    <tr><td><strong>04</strong></td><td>Secure an early <strong>Power Node</strong></td><td>Prevents mid-game tech stall on upgrades and vehicles.</td></tr>
+    <tr><td><strong>05</strong></td><td>Deploy <strong>Commander + Strategium</strong></td><td>Unlock Vanguard/Armor attachments and transition cleanly into mid-game.</td></tr>
+  </tbody>
+</table>
+<p>Dive deeper into unit roles and Chapter relics in our <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines Faction Guide</a>.</p>
+
+<h2 id="orks-bo">2. Orks Opening Build Order (Waaagh! Swarm Pressure)</h2>
+<p>Orks win by accelerating map sprawl and stacking Waaagh! energy faster than elite factions can reinforce.</p>
+<table class="data-table">
+  <thead>
+    <tr><th>Step</th><th>Action / Queue</th><th>Goal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>01</strong></td><td>Train early <strong>Gretchin</strong> workers</td><td>Accelerate structure construction and rapid node capture.</td></tr>
+    <tr><td><strong>02</strong></td><td>Pump <strong>Slugga / Burna Squads</strong></td><td>Pressure enemy capture points early and punish isolated ranged squads.</td></tr>
+    <tr><td><strong>03</strong></td><td>Sprawl <strong>Waaagh! Towers &amp; Generators</strong></td><td>Expand armed territory and climb Waaagh! thresholds.</td></tr>
+    <tr><td><strong>04</strong></td><td>Tech into <strong>Boyz Hutch / Pigdok&apos;s Lab</strong></td><td>Scale mid-game vehicle and elite pressure while keeping reinforcement waves rolling.</td></tr>
+  </tbody>
+</table>
+<p>See full unit roles and Gorgutz strategy in our <a href="/blog/dawn-of-war-4-orks-faction-guide">Dawn of War 4 Orks Guide</a>.</p>
+
+<h2 id="necrons-bo">3. Necrons Opening Build Order (Power Matrix &amp; Dominion)</h2>
+<p>Necrons rely on expanding their <strong>Power Matrix</strong> and <strong>Dominion</strong> network while using early Scarabs to buy time for resilient infantry and late-game war engines.</p>
+<table class="data-table">
+  <thead>
+    <tr><th>Step</th><th>Action / Queue</th><th>Goal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>01</strong></td><td>Spawn <strong>Canoptek Scarabs (~0:20)</strong></td><td>Scout map lanes immediately and harass enemy capping squads.</td></tr>
+    <tr><td><strong>02</strong></td><td>Expand <strong>Power Matrix Node</strong></td><td>Extend Dominion territory to fuel production and defensive reach.</td></tr>
+    <tr><td><strong>03</strong></td><td>Deploy <strong>Necron Warriors</strong></td><td>Stabilize frontline holding with durable, reanimating infantry.</td></tr>
+    <tr><td><strong>04</strong></td><td>Build <strong>Plasma Core / Assembly Constructor</strong></td><td>Transition into Immortals and heavy anti-armor platforms once economy stabilizes.</td></tr>
+  </tbody>
+</table>
+<p>Read the full Power Matrix &amp; Resurrection Gallery breakdown in our <a href="/blog/dawn-of-war-4-necrons-faction-guide">Dawn of War 4 Necrons Guide</a>.</p>
+
+<h2 id="admech-bo">4. Adeptus Mechanicus Opening Build Order (Noosphere Chain)</h2>
+<p>AdMech is an intermediate-to-advanced opener: never break your <strong>Noosphere Network</strong> chain, or you lose the unit cost discounts and turret bonuses that define the army.</p>
+<table class="data-table">
+  <thead>
+    <tr><th>Step</th><th>Action / Queue</th><th>Goal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>01</strong></td><td>Deploy <strong>Cybernetica Datasmith / Tech-Priest</strong></td><td>Establish initial field presence and construction anchor.</td></tr>
+    <tr><td><strong>02</strong></td><td>Build <strong>Noosphere Terminal</strong> early</td><td>Initialize the linked grid before placing production structures.</td></tr>
+    <tr><td><strong>03</strong></td><td>Train <strong>Skitarii Rangers / Vanguard</strong></td><td>Lock down sightlines (equip Transuranic Arquebus upgrades against armored targets).</td></tr>
+    <tr><td><strong>04</strong></td><td>Chain <strong>Logi / Forge Shrine</strong> outward</td><td>Unlock heavy mechanical units while keeping every structure connected to the Noosphere.</td></tr>
+  </tbody>
+</table>
+<p>See our visual Noosphere schematic and unit breakdown in the <a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus Guide</a>.</p>
+
+<h2 id="quick-compare">5. Quick Opening Bottleneck Cheat Sheet</h2>
+<div class="recommendation-box">
+  <h3>#1 Mistake to Avoid for Each Army</h3>
+  <ul>
+    <li><strong>Space Marines:</strong> Floating Requisition while starved for Power—capture a Power Node before your Strategium.</li>
+    <li><strong>Orks:</strong> Playing passively—if you let Necrons or AdMech tech freely for 6 minutes, you give up your strongest window.</li>
+    <li><strong>Necrons:</strong> Skipping early Scarab scouting—letting enemies freely cap every node chokes your Dominion expansion.</li>
+    <li><strong>Adeptus Mechanicus:</strong> Placing production structures outside Noosphere range and losing the cost-reduction chain.</li>
+  </ul>
+</div>
 `,
   },
 ];

@@ -56,9 +56,9 @@ const releasePart = (type: Intl.DateTimeFormatPartTypes) =>
   releaseDateParts.find((part) => part.type === type)?.value ?? "";
 
 const featuredBriefingSlugs = [
-  "dawn-of-war-4-patch-notes-hotfix-1-0-3",
+  "dawn-of-war-4-build-orders-all-factions",
   "dawn-of-war-4-best-pc-settings-fps-stutter-fix",
-  "dawn-of-war-4-beginners-guide-campaign-combat-tips",
+  "dawn-of-war-4-patch-notes-hotfix-1-0-3",
 ];
 
 const featuredBriefings = featuredBriefingSlugs
