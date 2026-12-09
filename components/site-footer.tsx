@@ -17,6 +17,7 @@ export function SiteFooter() {
       <div className="footer-links">
         <strong style={{ color: "var(--ink)", marginBottom: "4px" }}>Protocol &amp; Directives</strong>
         <Link href="/blog">Intel Briefings (Blog)</Link>
+        <Link href="/tools/unit-database">Unit &amp; Counter Database</Link>
         <Link href="/tools/pc-spec-checker">PC Spec Checker Tool</Link>
         <Link href="/tools/faction-finder">Faction Finder Quiz</Link>
         <Link href="/about">About the Archive</Link>

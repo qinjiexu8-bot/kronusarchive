@@ -56,9 +56,9 @@ const releasePart = (type: Intl.DateTimeFormatPartTypes) =>
   releaseDateParts.find((part) => part.type === type)?.value ?? "";
 
 const featuredBriefingSlugs = [
+  "dawn-of-war-4-tier-list-factions-units",
   "dawn-of-war-4-build-orders-all-factions",
-  "dawn-of-war-4-best-pc-settings-fps-stutter-fix",
-  "dawn-of-war-4-patch-notes-hotfix-1-0-3",
+  "dawn-of-war-4-campaign-order-missions-guide",
 ];
 
 const featuredBriefings = featuredBriefingSlugs
@@ -288,6 +288,18 @@ export default function Home() {
                 Answer 4 quick RTS playstyle questions to find your highest-match launch army and opening playbook.
               </p>
               <span className="open-record">Start Faction Quiz ↗</span>
+            </Link>
+            <Link
+              href="/tools/unit-database"
+              className="faction-card"
+              style={{ "--faction": "#b21f2d" } as React.CSSProperties}
+            >
+              <span className="card-index">UTILITY 03 · ROSTER</span>
+              <h3 style={{ marginTop: "16px" }}>Unit &amp; Counter Database</h3>
+              <p style={{ textTransform: "none", letterSpacing: "normal", fontWeight: 400 }}>
+                Filter standout Patch 1.0 units across all 4 factions by battlefield role to check strengths and hard counters.
+              </p>
+              <span className="open-record">Browse Units DB ↗</span>
             </Link>
           </div>
         </section>

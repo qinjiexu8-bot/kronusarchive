@@ -2538,6 +2538,214 @@ export const blogPosts: BlogPost[] = [
 </div>
 `,
   },
+  {
+    slug: "dawn-of-war-4-tier-list-factions-units",
+    title: "Dawn of War 4 Tier List: Best Factions & Units (Patch 1.0)",
+    seoTitle: "Dawn of War 4 Tier List: Best Factions & Units (1.0)",
+    shortTitle: "Patch 1.0 Faction & Unit Tier List",
+    excerpt: "Dawn of War 4 Patch 1.0 tier list: S-Tier Space Marines, A-Tier Orks & Adeptus Mechanicus, B-Tier Necrons, plus the strongest units per faction.",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    author: "Kronus Archive Tactical Desk",
+    category: "Faction Mechanics",
+    readTime: "8 min read",
+    keywords: [
+      "Dawn of War 4 tier list",
+      "Dawn of War 4 best faction",
+      "Dawn of War 4 best units",
+      "Dawn of War 4 Patch 1.0 meta",
+    ],
+    officialStatus: "Patch 1.0 / Hotfix 1.0.3 Competitive Meta Snapshot (Dec 9)",
+    sources: [
+      { label: "Dawn of War IV Official Faction Overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
+      { label: "Dawn of War IV Steam Community & Patch Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+    ],
+    faqs: [
+      { question: "What is the strongest faction in Dawn of War 4 Patch 1.0?", answer: "Space Marines sit at the top (S-Tier) in early 1v1 Patch 1.0 skirmish and multiplayer meta thanks to fast Infiltrator map control, Armour of Contempt durability, and dominant late-game units like Terminator Squads and the Repulsor Executioner." },
+      { question: "Are Necrons weak in Dawn of War 4?", answer: "Necrons place B-Tier in fast 1v1 openings due to slower early mobility, but they scale into one of the most oppressive late-game armies in 2v2–4v4 matches once Power Matrix grids, Canoptek Doomstalkers, and Monoliths come online." },
+      { question: "What are the strongest late-game units in Dawn of War 4?", answer: "Standout Patch 1.0 powerhouses include the Space Marine Terminator Squad and Repulsor Executioner, Ork Gorkanaut, Adeptus Mechanicus Onager Dunecrawler, and Necron Canoptek Doomstalker and Monolith." },
+      { question: "Will this tier list change after balance patches?", answer: "Yes. Early competitive meta snapshots reflect Patch 1.0 / Day 1 Patch builds and will be updated as KING Art Games releases multiplayer balance patches." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Patch 1.0 Meta Snapshot (Dec 9, 2026):</strong> Rankings below reflect early 1v1 Skirmish and multiplayer performance across the launch build (Hotfix 1.0.3 + Day 1 Patch). Team games (2v2–4v4) favor late-scaling armies like Necrons and AdMech more heavily than 1v1. Search every standout unit in our <a href="/tools/unit-database">interactive Unit &amp; Counter Database →</a></div>
+
+<nav aria-label="Article contents"><strong>In this tier list:</strong> <a href="#faction-tiers">Patch 1.0 Faction Tier List</a> · <a href="#best-units">Strongest Units by Faction</a> · <a href="#team-vs-1v1">1v1 vs. 2v2–4v4 Meta</a></nav>
+
+<h2 id="faction-tiers">1. Dawn of War 4 Faction Tier List (Patch 1.0 · 1v1)</h2>
+<table class="data-table">
+  <thead>
+    <tr><th>Tier</th><th>Faction</th><th>Why They Rank Here in Patch 1.0</th><th>Playbook</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>S-Tier</strong></td>
+      <td><strong>Space Marines</strong></td>
+      <td>Fast Double Infiltrator map control, versatile Intercessors, Armour of Contempt sustain, and unmatched late-game Terminator + Repulsor Executioner scaling.</td>
+      <td><a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines Guide →</a></td>
+    </tr>
+    <tr>
+      <td><strong>A-Tier</strong></td>
+      <td><strong>Orks</strong></td>
+      <td>Relentless early Gretchin + Slugga/Burna aggression, fast veterancy, Waaagh! tempo spikes, and the super-heavy Gorkanaut late-game anchor.</td>
+      <td><a href="/blog/dawn-of-war-4-orks-faction-guide">Orks Guide →</a></td>
+    </tr>
+    <tr>
+      <td><strong>A-Tier</strong></td>
+      <td><strong>Adeptus Mechanicus</strong></td>
+      <td>Noosphere Network provides crucial +15% ranged damage buffs and unit production discounts; devastating ranged lines anchored by Onager Dunecrawlers.</td>
+      <td><a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">AdMech Guide →</a></td>
+    </tr>
+    <tr>
+      <td><strong>B-Tier</strong></td>
+      <td><strong>Necrons</strong></td>
+      <td>Slower early node contest in fast 1v1 matches, but scales into top-tier attrition with Resurrection Galleries, Canoptek Doomstalkers, and Monoliths.</td>
+      <td><a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons Guide →</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="best-units">2. Strongest Units in Dawn of War 4 (Per Faction)</h2>
+<table class="data-table">
+  <thead>
+    <tr><th>Faction</th><th>Standout Infantry / Heavy</th><th>Standout Vehicle / Walker</th><th>Key Power Note</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Space Marines</strong></td>
+      <td>Terminator Squad</td>
+      <td>Repulsor Executioner</td>
+      <td>Primarch <strong>Lion El&apos;Jonson</strong> also headlines Supreme Commanders with a 17,500 HP pool.</td>
+    </tr>
+    <tr>
+      <td><strong>Orks</strong></td>
+      <td>Meganobz / Burna Boyz</td>
+      <td>Gorkanaut</td>
+      <td>Gorkanaut absorbs massive punishment while breaking fortified lines.</td>
+    </tr>
+    <tr>
+      <td><strong>Adeptus Mechanicus</strong></td>
+      <td>Skitarii Rangers (Arquebus)</td>
+      <td>Onager Dunecrawler</td>
+      <td>Keep Noosphere relays intact to maintain +15% damage and cost discounts.</td>
+    </tr>
+    <tr>
+      <td><strong>Necrons</strong></td>
+      <td>Necron Immortals / Monolith</td>
+      <td>Canoptek Doomstalker</td>
+      <td>Doomstalker excels at long-range anti-armor tracking against enemy tanks.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="team-vs-1v1">3. Important Note: 1v1 vs. Team Games (2v2–4v4)</h2>
+<div class="recommendation-box">
+  <h3>How Team Size Shifts the Meta</h3>
+  <ul>
+    <li><strong>In 1v1 Ranked / Skirmish:</strong> Early map control and fast opening build orders dominate—favoring <strong>Space Marines</strong> and <strong>Orks</strong>. Check our <a href="/blog/dawn-of-war-4-build-orders-all-factions">4-Faction Build Orders Guide</a>.</li>
+    <li><strong>In 2v2, 3v3 &amp; 4v4 Team Matches:</strong> Teammates cover early flanks, letting <strong>Necrons</strong> and <strong>Adeptus Mechanicus</strong> reach full Power Matrix / Noosphere late-game power—moving both cleanly into A+/S-Tier territory.</li>
+  </ul>
+</div>
+`,
+  },
+  {
+    slug: "dawn-of-war-4-campaign-order-missions-guide",
+    title: "Dawn of War 4 Campaign Order: Best Faction Order & 76 Missions",
+    seoTitle: "Dawn of War 4 Campaign Order: Best Order & 76 Missions",
+    shortTitle: "Best Campaign Play Order & 76 Missions",
+    excerpt: "Best spoiler-free chronological order to play all 76 Dawn of War 4 campaign missions: Prologue (2), Orks (21), AdMech (23), Necrons (16), and Space Marines (14).",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    author: "Kronus Archive Campaign Desk",
+    category: "Campaign & Co-op",
+    readTime: "7 min read",
+    keywords: [
+      "Dawn of War 4 campaign order",
+      "which campaign to play first Dawn of War 4",
+      "Dawn of War 4 mission count",
+      "Dawn of War 4 campaign walkthrough",
+    ],
+    officialStatus: "Live Campaign Guide · Spoiler-Free Play Order (Dec 9)",
+    sources: [
+      { label: "Dawn of War IV Official Campaign Overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
+      { label: "Dawn of War IV Steam Store Page", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+    ],
+    faqs: [
+      { question: "What is the best order to play the Dawn of War 4 campaigns?", answer: "To experience the story chronologically without spoilers, play: 1. Prologue (The Shield of Humanity, 2 missions) → 2. Orks (Da Biggest Boss, 21 missions) → 3. Adeptus Mechanicus (Cursed Knowledge, 23 missions) → 4. Necrons (Annihilation Awakens, 16 missions) → 5. Space Marines (The Passing of Ravens, 14 missions)." },
+      { question: "How many missions are in Dawn of War 4?", answer: "Across the Prologue and all four faction campaigns, Dawn of War IV features 76 missions in total, including branching strategic paths where certain missions are mutually exclusive." },
+      { question: "When do campaign branches split?", answer: "Both the Ork and Adeptus Mechanicus campaigns split into distinct commander routes after Mission 3, and several strategic map nodes offer binary choices that lock out the alternative mission. Create a manual save before major map branches." },
+      { question: "What is Space Marines' Armour of Contempt in the campaign?", answer: "Armour of Contempt builds up as Space Marine squads kill enemies, take casualties, or gain veterancy, granting an extra damage-absorption buffer before squad health drops." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Spoiler-Free Quick Answer:</strong> Even though you can pick any faction campaign after the Prologue, playing <strong>Orks → Adeptus Mechanicus → Necrons → Space Marines</strong> follows the cleanest chronological narrative and avoids spoiling the AdMech/Necron tomb twists.</div>
+
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#play-order">Recommended Play Order (76 Missions)</a> · <a href="#branching-saves">Mission 3 Branching Warning</a> · <a href="#faction-secrets">Secret Campaign Mechanics</a></nav>
+
+<h2 id="play-order">1. Recommended Chronological Campaign Order (All 76 Missions)</h2>
+<p><em>Warhammer 40,000: Dawn of War IV</em> weaves four faction arcs into one overarching war on Kronus. Follow this order for the smoothest difficulty curve and zero story spoilers:</p>
+
+<table class="data-table">
+  <thead>
+    <tr><th>Order</th><th>Campaign Title</th><th>Faction / Leads</th><th>Missions</th><th>Why Play Here</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>01</strong></td>
+      <td><em>The Shield of Humanity</em> (Prologue)</td>
+      <td>Astra Militarum &amp; Blood Ravens (Dansk &amp; Cyrus)</td>
+      <td>2 Missions</td>
+      <td>Sets up the Kronus crisis and teaches core RTS controls.</td>
+    </tr>
+    <tr>
+      <td><strong>02</strong></td>
+      <td><em>Da Biggest Boss</em></td>
+      <td><a href="/blog/dawn-of-war-4-orks-faction-guide">Orks</a> (Guzcutta / Gorgutz)</td>
+      <td>21 Missions</td>
+      <td>Kicks off the wider planetary conflict with early commander branching.</td>
+    </tr>
+    <tr>
+      <td><strong>03</strong></td>
+      <td><em>Cursed Knowledge</em></td>
+      <td><a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus</a></td>
+      <td>23 Missions</td>
+      <td>Uncovers the buried Necron complex beneath Kronus before the Necron arc.</td>
+    </tr>
+    <tr>
+      <td><strong>04</strong></td>
+      <td><em>Annihilation Awakens</em></td>
+      <td><a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons</a> (Thothmek &amp; Skorpekh Lord)</td>
+      <td>16 Missions</td>
+      <td>Continues directly out of the AdMech tomb discoveries.</td>
+    </tr>
+    <tr>
+      <td><strong>05</strong></td>
+      <td><em>The Passing of Ravens</em></td>
+      <td><a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines</a> (Blood Ravens &amp; Dark Angels)</td>
+      <td>14 Missions</td>
+      <td>Delivers the climactic finale closing out the Kronus storyline.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="branching-saves">2. Branching Paths &amp; Mission 3 Save Warning</h2>
+<p>Both the <strong>Ork</strong> and <strong>Adeptus Mechanicus</strong> campaigns split into distinct commander paths after <strong>Mission 3</strong>, and multiple world-map nodes present binary mission choices where completing one permanently locks out the other for that playthrough. Drop a manual save right before Mission 3 and before major strategic map forks so you can replay alternate missions without restarting the entire campaign.</p>
+
+<h2 id="faction-secrets">3. Four Campaign-Winning Faction Mechanics</h2>
+<ul>
+  <li><strong>Space Marines — Armour of Contempt:</strong> Builds as squads score kills, lose models, or level veterancy, acting as an extra shield layer before HP drops. Pair this with mid-battle wargear swaps when enemy armor appears.</li>
+  <li><strong>Orks — Waaagh! Free Unit Drops:</strong> Orks gain veterancy faster than other armies, and maxing the Waaagh! meter unleashes massive free unit reinforcements (such as 24 Boyz) to break stubborn boss waves.</li>
+  <li><strong>Adeptus Mechanicus — Data-Spires &amp; Noosphere:</strong> Prioritize securing Data-Spires to expand your Noosphere footprint for repair, buff, and turret overcharge coverage.</li>
+  <li><strong>Necrons — Power Matrix Teleportation:</strong> Protect your monolith/matrix nodes and use grid teleportation to redeploy slow heavy squads instantly across defensive choke points.</li>
+</ul>
+
+<div class="recommendation-box">
+  <h3>Stuck on a Hard Campaign Boss or Gauntlet?</h3>
+  <ul>
+    <li>All 76 missions support <strong>2-player online co-op</strong>—bring a friend via our <a href="/blog/dawn-of-war-4-co-op-campaign-guide">2-Player Co-op Campaign Guide</a>.</li>
+    <li>You can step down to <em>Story</em> or <em>Easy</em> difficulty anytime to scale down incoming damage and speed up resource income on punishing defense gauntlets.</li>
+  </ul>
+</div>
+`,
+  },
 ];
 
 export function getBlogPost(slug: string) {
