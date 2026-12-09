@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BlogVisual } from "@/components/blog-visuals";
+import { ARTICLE_SCREENSHOTS, BlogVisual } from "@/components/blog-visuals";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { blogPosts, getBlogPost } from "@/lib/blog-data";
@@ -25,6 +25,8 @@ export async function generateMetadata({
     return {};
   }
 
+  const ogImage = ARTICLE_SCREENSHOTS[post.slug]?.src ?? "/og.png";
+
   return {
     title: post.seoTitle ?? post.title,
     description: post.excerpt,
@@ -46,9 +48,9 @@ export async function generateMetadata({
       authors: [post.author],
       images: [
         {
-          url: `${site.url}/og.png`,
-          width: 1200,
-          height: 630,
+          url: `${site.url}${ogImage}`,
+          width: ogImage === "/og.png" ? 1200 : 1920,
+          height: ogImage === "/og.png" ? 630 : 1080,
           alt: post.title,
         },
       ],
@@ -64,12 +66,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     notFound();
   }
 
+  const articleImage = `${site.url}${ARTICLE_SCREENSHOTS[post.slug]?.src ?? "/og.png"}`;
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
     description: post.excerpt,
-    image: [`${site.url}/og.png`],
+    image: [articleImage],
     datePublished: post.datePublished,
     dateModified: post.dateModified,
     author: {

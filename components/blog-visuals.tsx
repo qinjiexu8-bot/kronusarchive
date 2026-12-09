@@ -235,32 +235,122 @@ const VISUALS: Record<string, VisualConfig> = {
   },
 };
 
+type ScreenshotConfig = {
+  src: string;
+  alt: string;
+  caption: string;
+};
+
+export const ARTICLE_SCREENSHOTS: Record<string, ScreenshotConfig> = {
+  "dawn-of-war-4-space-marines-faction-guide": {
+    src: "/images/dow4/screen-1.jpg",
+    alt: "Blood Ravens Space Marines advancing with an Invictor Tactical Warsuit and Repulsor Executioner tanks in Dawn of War IV",
+    caption: "Blood Ravens Intercessors, Invictor Tactical Warsuit, and Repulsor Executioner armor advancing on Kronus. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-orks-faction-guide": {
+    src: "/images/dow4/screen-2.jpg",
+    alt: "Ork Gorkanaut super-heavy walker, Deff Dread, and Boyz charging in Dawn of War IV",
+    caption: "Ork Gorkanaut, Deff Dread, and Boyz pushing out of a fortified Ork outpost. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-build-orders-all-factions": {
+    src: "/images/dow4/screen-3.jpg",
+    alt: "Top-down RTS battlefield in Dawn of War IV showing Space Marines Repulsors engaging Necron Canoptek Doomstalkers and Power Matrix structures",
+    caption: "Live top-down RTS clash: Space Marine Repulsors and Dreadnought pressing Necron Doomstalkers and Power Matrix pylons. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-necrons-faction-guide": {
+    src: "/images/dow4/screen-4.jpg",
+    alt: "Necron Chronomancer Thothmek, Lychguard, Power Matrix pylon, and Monolith in Dawn of War IV",
+    caption: "Chronomancer Thothmek, Necron Lychguard, Power Matrix pylon, and towering Monolith on Kronus. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-beginners-guide-campaign-combat-tips": {
+    src: "/images/dow4/screen-5.jpg",
+    alt: "Dawn of War IV in-game Army Painter interface customizing a Space Marine Bladeguard Veteran",
+    caption: "In-game Army Painter interface displaying Campaign, Crusade, Skirmish, Last Stand, Multiplayer, and custom Bladeguard Veteran heraldry. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-base-building-guide": {
+    src: "/images/dow4/screen-6.jpg",
+    alt: "Space Marine Drop Pods deploying Blood Ravens into melee combat against Ork Boyz in Dawn of War IV",
+    caption: "Blood Ravens Drop Pods reinforcing frontline squads against charging Ork Boyz and Squig riders. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-tier-list-factions-units": {
+    src: "/images/dow4/screen-1.jpg",
+    alt: "S-Tier Space Marines army featuring Invictor Warsuit and Repulsor Executioner in Dawn of War IV Patch 1.0",
+    caption: "Patch 1.0 S-Tier Space Marines core: Invictor Warsuit and Repulsor Executioner tanks backed by Intercessors. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-multiplayer-modes-guide": {
+    src: "/images/dow4/screen-3.jpg",
+    alt: "Large-scale Dawn of War IV multiplayer skirmish between Space Marines and Necrons",
+    caption: "Large-scale multiplayer engagement on Kronus featuring armored vehicles, walkers, and line infantry. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+  "dawn-of-war-4-campaign-order-missions-guide": {
+    src: "/images/dow4/screen-6.jpg",
+    alt: "Dawn of War IV Kronus campaign battle between Blood Ravens and Orks",
+    caption: "Blood Ravens clashing with Ork warbands during the Kronus planetary campaign. Image credit: KING Art Games / Deep Silver (Steam).",
+  },
+};
+
 export function BlogVisual({ slug }: { slug: string }) {
   const visual = VISUALS[slug];
-  if (!visual) {
+  const screenshot = ARTICLE_SCREENSHOTS[slug];
+  if (!visual && !screenshot) {
     return null;
   }
 
   return (
-    <figure
-      className="record-block"
-      aria-label={visual.ariaLabel}
-      style={{ margin: "0 0 28px", padding: "24px" }}
-    >
-      <p className="kicker" style={{ marginBottom: "14px" }}>
-        {visual.kicker}
-      </p>
-      <div style={{ width: "100%", overflowX: "auto" }}>{visual.svg}</div>
-      <figcaption
-        style={{
-          marginTop: "12px",
-          fontSize: "13px",
-          color: "var(--ink-muted)",
-          lineHeight: 1.5,
-        }}
-      >
-        {visual.caption}
-      </figcaption>
-    </figure>
+    <>
+      {screenshot && (
+        <figure
+          className="record-block"
+          style={{ margin: "0 0 28px", padding: "18px" }}
+        >
+          <img
+            src={screenshot.src}
+            alt={screenshot.alt}
+            width={1920}
+            height={1080}
+            loading="eager"
+            style={{
+              width: "100%",
+              height: "auto",
+              borderRadius: "6px",
+              display: "block",
+              border: "1px solid var(--border-dim)",
+            }}
+          />
+          <figcaption
+            style={{
+              marginTop: "10px",
+              fontSize: "13px",
+              color: "var(--ink-muted)",
+              lineHeight: 1.5,
+            }}
+          >
+            {screenshot.caption}
+          </figcaption>
+        </figure>
+      )}
+      {visual && (
+        <figure
+          className="record-block"
+          aria-label={visual.ariaLabel}
+          style={{ margin: "0 0 28px", padding: "24px" }}
+        >
+          <p className="kicker" style={{ marginBottom: "14px" }}>
+            {visual.kicker}
+          </p>
+          <div style={{ width: "100%", overflowX: "auto" }}>{visual.svg}</div>
+          <figcaption
+            style={{
+              marginTop: "12px",
+              fontSize: "13px",
+              color: "var(--ink-muted)",
+              lineHeight: 1.5,
+            }}
+          >
+            {visual.caption}
+          </figcaption>
+        </figure>
+      )}
+    </>
   );
 }

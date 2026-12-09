@@ -11,11 +11,20 @@ type FactionFilter =
   | "Adeptus Mechanicus";
 
 type RoleFilter = "All" | "Infantry" | "Vehicle" | "Heavy" | "Commander";
+type TechTierFilter = "All" | "T1" | "T2" | "T3" | "Supreme";
+type SpecialtyFilter =
+  | "All"
+  | "Anti-Infantry"
+  | "Anti-Armor"
+  | "Siege"
+  | "Support";
 
 type UnitEntry = {
   name: string;
   faction: Exclude<FactionFilter, "All">;
   role: Exclude<RoleFilter, "All">;
+  techTier: Exclude<TechTierFilter, "All">;
+  specialty: Exclude<SpecialtyFilter, "All">;
   tier: "S" | "A" | "B";
   accent: string;
   strengths: string;
@@ -28,6 +37,8 @@ const UNITS: UnitEntry[] = [
     name: "Infiltrator Squad",
     faction: "Space Marines",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Support",
     tier: "S",
     accent: "#b21f2d",
     strengths: "Fast early map capping, scouting, and Double Infiltrator opener pressure.",
@@ -38,9 +49,11 @@ const UNITS: UnitEntry[] = [
     name: "Intercessor Squad",
     faction: "Space Marines",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Anti-Infantry",
     tier: "A",
     accent: "#b21f2d",
-    strengths: "Versatile core line infantry benefiting heavily from Armour of Contempt and wargear swaps.",
+    strengths: "Versatile core line infantry benefiting heavily from Armour of Contempt and mid-battle wargear swaps.",
     counters: "Needs anti-armor support against heavy walkers and late-game tanks.",
     guideHref: "/blog/dawn-of-war-4-space-marines-faction-guide",
   },
@@ -48,6 +61,8 @@ const UNITS: UnitEntry[] = [
     name: "Assault Intercessor Squad",
     faction: "Space Marines",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Anti-Infantry",
     tier: "A",
     accent: "#b21f2d",
     strengths: "Locks down enemy ranged squads and disrupts heavy weapons teams in close combat.",
@@ -55,9 +70,35 @@ const UNITS: UnitEntry[] = [
     guideHref: "/blog/dawn-of-war-4-space-marines-faction-guide",
   },
   {
+    name: "Bladeguard Veterans",
+    faction: "Space Marines",
+    role: "Heavy",
+    techTier: "T2",
+    specialty: "Anti-Infantry",
+    tier: "A",
+    accent: "#b21f2d",
+    strengths: "Shielded melee elites that anchor mid-game choke points and shred infantry pushes.",
+    counters: "Kite with ranged anti-heavy firepower or suppress with artillery.",
+    guideHref: "/blog/dawn-of-war-4-space-marines-faction-guide",
+  },
+  {
+    name: "Invictor Tactical Warsuit",
+    faction: "Space Marines",
+    role: "Vehicle",
+    techTier: "T2",
+    specialty: "Anti-Armor",
+    tier: "S",
+    accent: "#b21f2d",
+    strengths: "Fast mid-game walker power spike popular in aggressive Chapel-to-Warsuit build orders.",
+    counters: "Focus down with early anti-tank lances, Skitarii Arquebuses, or Doomstalkers.",
+    guideHref: "/blog/dawn-of-war-4-build-orders-all-factions",
+  },
+  {
     name: "Terminator Squad",
     faction: "Space Marines",
     role: "Heavy",
+    techTier: "T3",
+    specialty: "Siege",
     tier: "S",
     accent: "#b21f2d",
     strengths: "Top-tier Patch 1.0 elite infantry with massive armor, melee punch, and heavy shooting.",
@@ -68,6 +109,8 @@ const UNITS: UnitEntry[] = [
     name: "Repulsor Executioner",
     faction: "Space Marines",
     role: "Vehicle",
+    techTier: "T3",
+    specialty: "Anti-Armor",
     tier: "S",
     accent: "#b21f2d",
     strengths: "Dominant late-game anti-armor main battle tank that wins direct vehicle duels.",
@@ -78,6 +121,8 @@ const UNITS: UnitEntry[] = [
     name: "Lion El'Jonson (Primarch)",
     faction: "Space Marines",
     role: "Commander",
+    techTier: "Supreme",
+    specialty: "Siege",
     tier: "S",
     accent: "#b21f2d",
     strengths: "Supreme Commander featuring a massive 17,500 HP pool and game-turning frontline presence.",
@@ -88,6 +133,8 @@ const UNITS: UnitEntry[] = [
     name: "Gretchin Squad",
     faction: "Orks",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Support",
     tier: "A",
     accent: "#8c9b3d",
     strengths: "Essential early worker unit enabling rapid Waaagh! Tower sprawl and node capture.",
@@ -98,6 +145,8 @@ const UNITS: UnitEntry[] = [
     name: "Slugga / Boyz Mob",
     faction: "Orks",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Anti-Infantry",
     tier: "A",
     accent: "#8c9b3d",
     strengths: "Cheap mass melee pressure that scales rapidly with Waaagh! thresholds and fast veterancy.",
@@ -108,6 +157,8 @@ const UNITS: UnitEntry[] = [
     name: "Burna Boyz",
     faction: "Orks",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Anti-Infantry",
     tier: "A",
     accent: "#8c9b3d",
     strengths: "Flamethrower infantry that melts entrenched cover squads and early garrisoned nodes.",
@@ -115,9 +166,35 @@ const UNITS: UnitEntry[] = [
     guideHref: "/blog/dawn-of-war-4-orks-faction-guide",
   },
   {
+    name: "Lootas",
+    faction: "Orks",
+    role: "Infantry",
+    techTier: "T2",
+    specialty: "Anti-Armor",
+    tier: "A",
+    accent: "#8c9b3d",
+    strengths: "High-volume heavy ranged firepower that shreds light vehicles and exposed squads.",
+    counters: "Disrupt with Drop Pods, Assault Intercessors, or melee flankers.",
+    guideHref: "/blog/dawn-of-war-4-orks-faction-guide",
+  },
+  {
+    name: "Deff Dread",
+    faction: "Orks",
+    role: "Vehicle",
+    techTier: "T2",
+    specialty: "Siege",
+    tier: "A",
+    accent: "#8c9b3d",
+    strengths: "Mid-game ramshackle walker that smashes through defensive turrets and frontline cover.",
+    counters: "Slow moving; kite with long-range anti-armor vehicles.",
+    guideHref: "/blog/dawn-of-war-4-orks-faction-guide",
+  },
+  {
     name: "Meganobz",
     faction: "Orks",
     role: "Heavy",
+    techTier: "T3",
+    specialty: "Siege",
     tier: "A",
     accent: "#8c9b3d",
     strengths: "Heavily armored shock infantry built to smash fortified lines and rival elites.",
@@ -128,6 +205,8 @@ const UNITS: UnitEntry[] = [
     name: "Gorkanaut",
     faction: "Orks",
     role: "Vehicle",
+    techTier: "Supreme",
+    specialty: "Siege",
     tier: "S",
     accent: "#8c9b3d",
     strengths: "Standout Ork super-heavy walker combining huge durability with devastating assault firepower.",
@@ -138,6 +217,8 @@ const UNITS: UnitEntry[] = [
     name: "Warboss Gorgutz / Beastboss Guzcutta",
     faction: "Orks",
     role: "Commander",
+    techTier: "T2",
+    specialty: "Anti-Infantry",
     tier: "A",
     accent: "#8c9b3d",
     strengths: "Frontline bruisers that anchor Waaagh! pushes and shred enemy infantry lines.",
@@ -148,6 +229,8 @@ const UNITS: UnitEntry[] = [
     name: "Canoptek Scarabs",
     faction: "Necrons",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Support",
     tier: "A",
     accent: "#69c7a0",
     strengths: "Fast 0:20 opener unit for early scouting, point harassment, and buying Power Matrix time.",
@@ -158,6 +241,8 @@ const UNITS: UnitEntry[] = [
     name: "Necron Warriors",
     faction: "Necrons",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Anti-Infantry",
     tier: "A",
     accent: "#69c7a0",
     strengths: "Relentless core line infantry backed by Reanimation protocols and Resurrection Galleries.",
@@ -165,9 +250,23 @@ const UNITS: UnitEntry[] = [
     guideHref: "/blog/dawn-of-war-4-necrons-faction-guide",
   },
   {
+    name: "Skorpekh Destroyers",
+    faction: "Necrons",
+    role: "Heavy",
+    techTier: "T2",
+    specialty: "Anti-Infantry",
+    tier: "A",
+    accent: "#69c7a0",
+    strengths: "Brutal mid-game melee blenders that punish overextended infantry and heavy weapon teams.",
+    counters: "Focus with ranged anti-heavy weapons before they close the gap.",
+    guideHref: "/blog/dawn-of-war-4-necrons-faction-guide",
+  },
+  {
     name: "Necron Immortals",
     faction: "Necrons",
     role: "Heavy",
+    techTier: "T2",
+    specialty: "Anti-Armor",
     tier: "A",
     accent: "#69c7a0",
     strengths: "Upgraded mid-game firepower core that punches through armored infantry and light vehicles.",
@@ -178,6 +277,8 @@ const UNITS: UnitEntry[] = [
     name: "Canoptek Doomstalker",
     faction: "Necrons",
     role: "Vehicle",
+    techTier: "T3",
+    specialty: "Anti-Armor",
     tier: "S",
     accent: "#69c7a0",
     strengths: "Standout long-range anti-armor walker that punishes enemy tanks and heavy elites from afar.",
@@ -188,6 +289,8 @@ const UNITS: UnitEntry[] = [
     name: "Monolith",
     faction: "Necrons",
     role: "Heavy",
+    techTier: "Supreme",
+    specialty: "Siege",
     tier: "S",
     accent: "#69c7a0",
     strengths: "Floating late-game fortress anchoring Necron pushes with teleportation and heavy firepower.",
@@ -198,6 +301,8 @@ const UNITS: UnitEntry[] = [
     name: "Chronomancer Thothmek / Skorpekh Lord",
     faction: "Necrons",
     role: "Commander",
+    techTier: "T2",
+    specialty: "Support",
     tier: "A",
     accent: "#69c7a0",
     strengths: "High-impact utility and melee disruption commanders supporting slow Necron advances.",
@@ -208,6 +313,8 @@ const UNITS: UnitEntry[] = [
     name: "Skitarii Rangers / Vanguard",
     faction: "Adeptus Mechanicus",
     role: "Infantry",
+    techTier: "T1",
+    specialty: "Anti-Infantry",
     tier: "A",
     accent: "#d45a42",
     strengths: "Long-range firepower (Transuranic Arquebus upgrades) boosted by +15% Noosphere buffs.",
@@ -215,9 +322,35 @@ const UNITS: UnitEntry[] = [
     guideHref: "/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide",
   },
   {
+    name: "Kataphron Breachers",
+    faction: "Adeptus Mechanicus",
+    role: "Heavy",
+    techTier: "T2",
+    specialty: "Anti-Armor",
+    tier: "A",
+    accent: "#d45a42",
+    strengths: "Durable tracked heavy infantry that hold choke points and punch through enemy armor.",
+    counters: "Slow repositioning—plan Noosphere relay coverage ahead of pushes.",
+    guideHref: "/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide",
+  },
+  {
+    name: "Kastelan Robots",
+    faction: "Adeptus Mechanicus",
+    role: "Heavy",
+    techTier: "T3",
+    specialty: "Siege",
+    tier: "A",
+    accent: "#d45a42",
+    strengths: "Heavy mechanical shock constructs backed by Datasmith protocols and Noosphere overcharges.",
+    counters: "Vulnerable if enemy breaks nearby Noosphere nodes or isolates them with anti-tank.",
+    guideHref: "/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide",
+  },
+  {
     name: "Onager Dunecrawler",
     faction: "Adeptus Mechanicus",
     role: "Vehicle",
+    techTier: "T3",
+    specialty: "Anti-Armor",
     tier: "S",
     accent: "#d45a42",
     strengths: "Premier AdMech vehicle/artillery platform anchoring Noosphere firing lines.",
@@ -228,6 +361,8 @@ const UNITS: UnitEntry[] = [
     name: "Cybernetica Datasmith / Tech-Priest",
     faction: "Adeptus Mechanicus",
     role: "Commander",
+    techTier: "T1",
+    specialty: "Support",
     tier: "A",
     accent: "#d45a42",
     strengths: "Core opening anchor that initializes Noosphere Terminals and sustains mechanical lines.",
@@ -245,10 +380,20 @@ const FACTIONS: FactionFilter[] = [
 ];
 
 const ROLES: RoleFilter[] = ["All", "Infantry", "Vehicle", "Heavy", "Commander"];
+const TECH_TIERS: TechTierFilter[] = ["All", "T1", "T2", "T3", "Supreme"];
+const SPECIALTIES: SpecialtyFilter[] = [
+  "All",
+  "Anti-Infantry",
+  "Anti-Armor",
+  "Siege",
+  "Support",
+];
 
 export function UnitDatabase() {
   const [faction, setFaction] = useState<FactionFilter>("All");
   const [role, setRole] = useState<RoleFilter>("All");
+  const [techTier, setTechTier] = useState<TechTierFilter>("All");
+  const [specialty, setSpecialty] = useState<SpecialtyFilter>("All");
   const [query, setQuery] = useState("");
 
   const filtered = useMemo(() => {
@@ -256,9 +401,11 @@ export function UnitDatabase() {
     return UNITS.filter((u) => {
       if (faction !== "All" && u.faction !== faction) return false;
       if (role !== "All" && u.role !== role) return false;
+      if (techTier !== "All" && u.techTier !== techTier) return false;
+      if (specialty !== "All" && u.specialty !== specialty) return false;
       if (
         q &&
-        !`${u.name} ${u.faction} ${u.role} ${u.strengths} ${u.counters}`
+        !`${u.name} ${u.faction} ${u.role} ${u.techTier} ${u.specialty} ${u.strengths} ${u.counters}`
           .toLowerCase()
           .includes(q)
       ) {
@@ -266,16 +413,16 @@ export function UnitDatabase() {
       }
       return true;
     });
-  }, [faction, role, query]);
+  }, [faction, role, techTier, specialty, query]);
 
   return (
     <div style={{ display: "grid", gap: "24px" }}>
-      <div className="record-block" style={{ display: "grid", gap: "18px" }}>
+      <div className="record-block" style={{ display: "grid", gap: "16px" }}>
         <input
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search units, counters, or mechanics (e.g. Terminator, Gorkanaut, Doomstalker, anti-armor)..."
+          placeholder="Search units, counters, or mechanics (e.g. Terminator, Gorkanaut, Warsuit, Anti-Armor)..."
           aria-label="Search Dawn of War 4 units"
           style={{
             width: "100%",
@@ -303,7 +450,34 @@ export function UnitDatabase() {
         </div>
 
         <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
-          <span className="kicker" style={{ marginRight: "8px" }}>Role:</span>
+          <span className="kicker" style={{ marginRight: "6px" }}>Tech:</span>
+          {TECH_TIERS.map((t) => (
+            <button
+              key={t}
+              type="button"
+              onClick={() => setTechTier(t)}
+              className={techTier === t ? "button button-primary" : "button button-quiet"}
+              style={{ padding: "6px 12px", fontSize: "12px" }}
+            >
+              {t}
+            </button>
+          ))}
+          <span className="kicker" style={{ marginLeft: "12px", marginRight: "6px" }}>Counter Role:</span>
+          {SPECIALTIES.map((s) => (
+            <button
+              key={s}
+              type="button"
+              onClick={() => setSpecialty(s)}
+              className={specialty === s ? "button button-primary" : "button button-quiet"}
+              style={{ padding: "6px 12px", fontSize: "12px" }}
+            >
+              {s}
+            </button>
+          ))}
+        </div>
+
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
+          <span className="kicker" style={{ marginRight: "6px" }}>Class:</span>
           {ROLES.map((r) => (
             <button
               key={r}
@@ -316,7 +490,7 @@ export function UnitDatabase() {
             </button>
           ))}
           <span style={{ marginLeft: "auto", fontSize: "13px", color: "var(--ink-muted)" }}>
-            Showing <strong>{filtered.length}</strong> units
+            Showing <strong>{filtered.length}</strong> / {UNITS.length} units
           </span>
         </div>
       </div>
@@ -331,8 +505,8 @@ export function UnitDatabase() {
             className="faction-card"
             style={{ "--faction": unit.accent } as React.CSSProperties}
           >
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px" }}>
-              <span className="card-index">{unit.faction} · {unit.role}</span>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
+              <span className="card-index">{unit.faction} · {unit.techTier} {unit.role}</span>
               <span
                 style={{
                   padding: "2px 8px",
@@ -344,7 +518,7 @@ export function UnitDatabase() {
                   border: "1px solid var(--border-dim)",
                 }}
               >
-                {unit.tier}-TIER
+                {unit.tier}-TIER · {unit.specialty}
               </span>
             </div>
             <h2
