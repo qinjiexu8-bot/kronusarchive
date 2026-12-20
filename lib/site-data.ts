@@ -15,7 +15,7 @@ export const site = {
 export const editorial = {
   name: "Kronus Archive Editorial Desk",
   published: "2026-08-01",
-  modified: "2026-12-09",
+  modified: "2026-12-20",
 } as const;
 
 export type Faction = {
@@ -150,14 +150,14 @@ export const features = [
 
 export const roadmap = [
   {
-    date: "OUT NOW · 03 DEC",
-    label: "Global PC Launch & Day 1 Patch",
-    detail: "Out now worldwide on Steam with Army Painter pause, 32:9 ultrawide & Last Stand fixes.",
+    date: "LIVE · PATCH 2 (DEC 18)",
+    label: "Ork & Walker Rebalance",
+    detail: "Ork & Walker balance pass, stability fixes, and new Space Marine Army Painter decals.",
   },
   {
-    date: "LIVE · HOTFIX 1.0.3",
-    label: "Cloud Saves & Stability",
-    detail: "Steam Cloud Saves enabled, Last Stand & multiplayer lobby performance upgrades.",
+    date: "LIVE · PATCH 1 (DEC 10)",
+    label: "Input & Multiplayer Balance",
+    detail: "Improved RTS input responsiveness, faster matchmaking, and first multiplayer balance pass.",
   },
   {
     date: "2027 · DATES TBA",
@@ -168,7 +168,7 @@ export const roadmap = [
 
 export const facts = [
   ["Release status", "Out now globally (Dec 3, 2026)"],
-  ["Latest patch", "Day 1 Patch + Hotfix 1.0.3"],
+  ["Latest patch", "Patch 2 (Dec 18) · Patch 1 · Hotfix 1.0.5"],
   ["Steam download", "125 GB storage · Cloud Saves live"],
   ["Platform", "Windows 11 PC (64-bit) via Steam"],
   ["Launch factions", "Space Marines, Orks, Necrons, Adeptus Mechanicus"],

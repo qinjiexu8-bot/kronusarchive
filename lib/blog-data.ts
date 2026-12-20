@@ -2320,115 +2320,89 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-patch-notes-hotfix-1-0-3",
-    title: "Dawn of War 4 Patch Notes: Day 1 Patch & Hotfix 1.0.3",
-    seoTitle: "Dawn of War 4 Patch Notes: Day 1 Patch & 1.0.3",
-    shortTitle: "Patch Notes: Day 1 Patch & Hotfix 1.0.3",
-    excerpt: "Full Dawn of War 4 Day 1 Patch (Dec 3) and Hotfix 1.0.3 notes: Army Painter pause toggle, 32:9 ultrawide support, Terminator/Meganobz HP fix, Last Stand fixes, and Steam Cloud Saves.",
+    title: "Dawn of War 4 Patch Notes: Patch 2, Patch 1 & Hotfix History",
+    seoTitle: "Dawn of War 4 Patch Notes: Patch 2, Patch 1 & 1.0.5",
+    shortTitle: "Patch Notes: Patch 2, Patch 1 & Hotfixes",
+    excerpt: "Full Dawn of War 4 Steam patch history through December 2026: Patch 2 (Ork & Walker rebalance, new Space Marine decals), Patch 1 (input & matchmaking), Hotfix 1.0.5, and Day 1 Patch.",
     datePublished: "2026-12-03",
-    dateModified: "2026-12-04",
+    dateModified: "2026-12-20",
     author: "Kronus Archive Tech Desk",
     category: "System Specs",
-    readTime: "7 min read",
+    readTime: "8 min read",
     keywords: [
       "Dawn of War 4 patch notes",
-      "Dawn of War 4 Day 1 Patch",
+      "Dawn of War 4 Patch 2",
+      "Dawn of War 4 Patch 1",
+      "Dawn of War 4 Hotfix 1.0.5",
       "Dawn of War 4 Hotfix 1.0.3",
-      "Dawn of War 4 Steam Cloud Saves",
     ],
-    officialStatus: "Out Now Globally · Day 1 Patch (Dec 3) & Hotfix 1.0.3 Live",
+    officialStatus: "Updated Dec 20, 2026 · Patch 2 Live on Steam",
     sources: [
       { label: "Dawn of War IV Steam News & Patch Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
       { label: "Dawn of War IV Official Support & Updates", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
     ],
     faqs: [
-      { question: "What is in the Dawn of War 4 Day 1 Patch (December 3, 2026)?", answer: "The December 3 Day 1 Patch adds an Army Painter animation pause toggle, experimental 32:9 ultrawide monitor support, a Master Volume slider above 100%, skirmish/multiplayer stability fixes, Last Stand loadout & Space Marine recruitment fixes, a fix for Terminators/Meganobz staying alive at 0 HP, and UI/offline menu fixes." },
-      { question: "What did Dawn of War 4 Hotfix 1.0.3 change?", answer: "Released on December 1, 2026, Hotfix 1.0.3 enabled Steam Cloud Saves, improved Last Stand stability and connection handling, upgraded multiplayer lobby performance, and delivered general server stability fixes." },
-      { question: "Does Dawn of War 4 support Steam Cloud Saves and 32:9 ultrawide?", answer: "Yes. Steam Cloud Saves were enabled in Hotfix 1.0.3 (Dec 1), and experimental 32:9 ultrawide monitor support was added in the December 3 Day 1 Patch." },
-      { question: "Did the Day 1 Patch fix Last Stand loadouts resetting?", answer: "Yes. The December 3 Day 1 Patch explicitly fixed the issue where character loadouts were unequipped after a Last Stand match." },
+      { question: "What changed in Dawn of War 4 Patch 2 (December 17–18, 2026)?", answer: "Patch 2 focused on Ork and Walker unit rebalancing, general stability fixes, and expanding the Army Painter with new Space Marine decals." },
+      { question: "What did Dawn of War 4 Patch 1 (December 10) improve?", answer: "Patch 1 was the first major post-launch update, targeting RTS input responsiveness, faster online matchmaking, and broad multiplayer balance adjustments." },
+      { question: "What was in Hotfix 1.0.5 (December 4)?", answer: "Hotfix 1.0.5 delivered initial faction balance tweaks—particularly for Adeptus Mechanicus and Space Marines—alongside multiplayer lobby and Army Painter fixes." },
+      { question: "Is there an official Patch 1.0.4 on Steam?", answer: "No. KING Art Games moved from Hotfix 1.0.3 (Dec 1) and the Day 1 Patch (Dec 3) to Hotfix 1.0.5 (Dec 4), Patch 1 (Dec 10), and Patch 2 (Dec 17–18). References to 1.0.4 usually refer to community Nexus Mods releases." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Updated Dec 4, 2026 — Out Now Globally + Day 1 Patch Live:</strong> <em>Warhammer 40,000: Dawn of War IV</em> is officially out worldwide on Steam alongside the <strong>December 3 Day 1 Patch</strong>, adding Army Painter animation pause, experimental 32:9 ultrawide support, Last Stand loadout fixes, and skirmish/MP stability patches on top of Hotfix 1.0.3.</div>
+<div class="official-notice-box"><strong>Updated Dec 20, 2026 — Patch 2 Live on Steam:</strong> KING Art Games has now shipped five sequential launch-month updates—<strong>Patch 2 (Dec 17–18)</strong>, <strong>Patch 1 (Dec 10)</strong>, <strong>Hotfix 1.0.5 (Dec 4)</strong>, the <strong>Day 1 Patch (Dec 3)</strong>, and <strong>Hotfix 1.0.3 (Dec 1)</strong>. See every major balance, stability, and Army Painter change below.</div>
 
-<nav aria-label="Article contents"><strong>In this tracker:</strong> <a href="#day-1-patch">Day 1 Patch (Dec 3)</a> · <a href="#hotfix-1-0-3">Hotfix 1.0.3 (Dec 1)</a> · <a href="#steam-cloud">Steam Cloud Saves</a> · <a href="#still-stuttering">FPS &amp; stutter tips</a></nav>
+<nav aria-label="Article contents"><strong>Jump to update:</strong> <a href="#patch-2">Patch 2 (Dec 17–18)</a> · <a href="#patch-1">Patch 1 (Dec 10)</a> · <a href="#hotfix-1-0-5">Hotfix 1.0.5 (Dec 4)</a> · <a href="#day-1-patch">Day 1 Patch (Dec 3)</a> · <a href="#hotfix-1-0-3">Hotfix 1.0.3 (Dec 1)</a></nav>
 
-<h2 id="day-1-patch">1. Official Day 1 Patch Notes (December 3, 2026)</h2>
-<p>Deployed alongside the global Standard Edition launch on December 3, the Day 1 Patch addresses top community feedback from the Commander Edition advance-access window:</p>
-
-<h3>Additions &amp; Quality of Life</h3>
+<h2 id="patch-2">1. Patch 2 Highlights (December 17–18, 2026)</h2>
+<p>The second major post-launch update zeroes in on mid-to-late-game armored walkers, Ork balance, stability, and tabletop customization:</p>
 <ul>
-  <li><strong>Army Painter:</strong> Added the option to pause unit idle animations while editing a color scheme.</li>
-  <li><strong>Ultrawide Resolutions:</strong> Added experimental support for <strong>32:9 ultrawide monitors</strong>.</li>
-  <li><strong>Audio:</strong> Added the option to increase the Master Volume slider above 100.</li>
+  <li><strong>Ork &amp; Walker Rebalancing:</strong> Adjusted combat pacing for <a href="/blog/dawn-of-war-4-orks-faction-guide">Ork forces</a> and heavy Walker units across factions (see updated rankings in our <a href="/blog/dawn-of-war-4-tier-list-factions-units">Patch 2 Tier List</a>).</li>
+  <li><strong>Stability Fixes:</strong> Additional crash and match-stability improvements for campaign and multiplayer sessions.</li>
+  <li><strong>Army Painter Expansion:</strong> Added new Space Marine Chapter decals to the in-game Army Painter.</li>
 </ul>
 
-<h3>Bugfixes</h3>
+<h2 id="patch-1">2. Patch 1 Highlights (December 10, 2026)</h2>
+<p>Dawn of War IV&apos;s first major post-launch patch tackled core RTS feel and online queues:</p>
+<ul>
+  <li><strong>Input Responsiveness:</strong> Improved unit command responsiveness during heavy micro and large-scale army engagements.</li>
+  <li><strong>Matchmaking Speeds:</strong> Faster queue matching for <a href="/blog/dawn-of-war-4-multiplayer-modes-guide">multiplayer modes</a> and Skirmish/co-op lobbies.</li>
+  <li><strong>Multiplayer Balancing:</strong> First broad competitive balance pass across all four launch armies.</li>
+</ul>
+
+<h2 id="hotfix-1-0-5">3. Hotfix 1.0.5 (December 4, 2026)</h2>
+<p>Deployed 24 hours after global launch, Hotfix 1.0.5 focused on early balance outliers and UI polish:</p>
+<ul>
+  <li><strong>Initial Faction Balance:</strong> Early tuning adjustments for <a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus</a> and <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines</a>.</li>
+  <li><strong>Lobby &amp; Army Painter Fixes:</strong> Resolved early multiplayer lobby hiccups and Army Painter edge cases.</li>
+</ul>
+
+<h2 id="day-1-patch">4. Official Day 1 Patch (December 3, 2026)</h2>
 <table class="data-table">
   <thead>
     <tr>
       <th>Area</th>
-      <th>Confirmed Fix in Day 1 Patch (Dec 3)</th>
+      <th>Confirmed Change in Day 1 Patch (Dec 3)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Stability</strong></td>
-      <td>Fixed an issue where an unexpected error could occur during Skirmish or <a href="/blog/dawn-of-war-4-multiplayer-modes-guide">multiplayer matches</a>.</td>
+      <td><strong>Additions &amp; QOL</strong></td>
+      <td>Added Army Painter idle animation pause toggle, experimental <strong>32:9 ultrawide</strong> support, and Master Volume above 100.</td>
     </tr>
     <tr>
-      <td><strong>The Last Stand</strong></td>
-      <td>Fixed character loadouts unequipping after a match; fixed additional Space Marine units incorrectly being recruited and deployed in <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a>.</td>
+      <td><strong>Stability &amp; Last Stand</strong></td>
+      <td>Fixed unexpected Skirmish/MP match errors, <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a> loadout resets, and incorrect extra Space Marine deployments.</td>
     </tr>
     <tr>
-      <td><strong>Units</strong></td>
-      <td>Fixed an issue where <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marine Terminators</a> or <a href="/blog/dawn-of-war-4-orks-faction-guide">Ork Meganobz</a> could remain alive for a few seconds after their HP bar reached 0.</td>
-    </tr>
-    <tr>
-      <td><strong>UI &amp; Offline Menu</strong></td>
-      <td>Fixed ground indicators stopping display, visual glitches in the main menu, and inconsistent main menu UI states when launching the game offline.</td>
+      <td><strong>Units &amp; UI</strong></td>
+      <td>Fixed Terminators/Meganobz briefly surviving at 0 HP, ground indicator dropouts, and offline main menu UI glitches.</td>
     </tr>
   </tbody>
 </table>
 
-<h2 id="hotfix-1-0-3">2. Hotfix 1.0.3 Official Patch Notes (Dec 1, 2026)</h2>
-<p>Deployed earlier during advance access, Hotfix 1.0.3 remains part of the global launch build:</p>
+<h2 id="hotfix-1-0-3">5. Hotfix 1.0.3 (December 1, 2026)</h2>
+<p>Enabled <strong>Steam Cloud Saves</strong>, improved Last Stand stability, upgraded multiplayer lobby performance, and delivered general backend server stability improvements.</p>
 
-<table class="data-table">
-  <thead>
-    <tr>
-      <th>Update Area</th>
-      <th>Confirmed Change in Hotfix 1.0.3</th>
-      <th>Player Impact</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Steam Cloud Saves</strong></td>
-      <td>Cloud save syncing enabled on Steam</td>
-      <td>Campaign progress and custom settings now back up and sync automatically across PCs.</td>
-    </tr>
-    <tr>
-      <td><strong>Last Stand Stability</strong></td>
-      <td>Targeted stability &amp; connection error fixes</td>
-      <td>Reduces mid-wave disconnects and instability in 3-player Last Stand co-op runs.</td>
-    </tr>
-    <tr>
-      <td><strong>Multiplayer Lobbies</strong></td>
-      <td>Lobby performance optimization</td>
-      <td>Smoother matchmaking and lobby navigation for the global player base.</td>
-    </tr>
-    <tr>
-      <td><strong>Backend Servers</strong></td>
-      <td>General server performance &amp; stability upgrades</td>
-      <td>Improves online match reliability across competitive multiplayer and co-op.</td>
-    </tr>
-  </tbody>
-</table>
-
-<h2 id="steam-cloud">3. Steam Cloud Saves: Quick Check</h2>
-<p>Confirm Steam Cloud is toggled on for <em>Dawn of War IV</em> (right-click the game in Steam → <em>Properties → General → Keep games saves in the Steam Cloud</em>) and let Steam finish syncing before closing your PC after a campaign session.</p>
-
-<h2 id="still-stuttering">4. Still Seeing Camera Stutters or FPS Drops?</h2>
-<p>If you still notice camera panning micro-stutters or late-game frame dips after installing the Day 1 Patch, apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">Dawn of War 4 best PC settings &amp; stutter fix guide</a> (external FPS cap + Medium shadows/particles) and check your rig against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official 125 GB PC system requirements</a>.</p>
+<p>Still tuning frame rates after Patch 2? Check our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">best PC settings &amp; stutter fix guide</a> or test your rig in our <a href="/tools/pc-spec-checker">interactive PC Spec Checker</a>.</p>
 `,
   },
   {
@@ -2540,22 +2514,23 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-tier-list-factions-units",
-    title: "Dawn of War 4 Tier List: Best Factions & Units (Patch 1.0)",
-    seoTitle: "Dawn of War 4 Tier List: Best Factions & Units (1.0)",
-    shortTitle: "Patch 1.0 Faction & Unit Tier List",
-    excerpt: "Dawn of War 4 Patch 1.0 tier list: S-Tier Space Marines, A-Tier Orks & Adeptus Mechanicus, B-Tier Necrons, plus the strongest units per faction.",
+    title: "Dawn of War 4 Tier List: Best Factions & Units (Patch 2)",
+    seoTitle: "Dawn of War 4 Tier List: Best Factions & Units (Patch 2)",
+    shortTitle: "Patch 2 Faction & Unit Tier List",
+    excerpt: "Updated Dawn of War 4 Patch 2 tier list (Dec 2026): Space Marines, Orks, Adeptus Mechanicus, and Necrons rankings after Patch 1 & Patch 2 Ork/Walker rebalancing.",
     datePublished: "2026-12-09",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-20",
     author: "Kronus Archive Tactical Desk",
     category: "Faction Mechanics",
     readTime: "8 min read",
     keywords: [
       "Dawn of War 4 tier list",
+      "Dawn of War 4 Patch 2 tier list",
       "Dawn of War 4 best faction",
+      "Dawn of War 4 strongest faction",
       "Dawn of War 4 best units",
-      "Dawn of War 4 Patch 1.0 meta",
     ],
-    officialStatus: "Patch 1.0 / Hotfix 1.0.3 Competitive Meta Snapshot (Dec 9)",
+    officialStatus: "Updated for Patch 2 (Dec 18, 2026) · Competitive Meta Snapshot",
     sources: [
       { label: "Dawn of War IV Official Faction Overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
       { label: "Dawn of War IV Steam Community & Patch Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
@@ -2567,7 +2542,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Will this tier list change after balance patches?", answer: "Yes. Early competitive meta snapshots reflect Patch 1.0 / Day 1 Patch builds and will be updated as KING Art Games releases multiplayer balance patches." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Patch 1.0 Meta Snapshot (Dec 9, 2026):</strong> Rankings below reflect early 1v1 Skirmish and multiplayer performance across the launch build (Hotfix 1.0.3 + Day 1 Patch). Team games (2v2–4v4) favor late-scaling armies like Necrons and AdMech more heavily than 1v1. Search every standout unit in our <a href="/tools/unit-database">interactive Unit &amp; Counter Database →</a></div>
+<div class="official-notice-box"><strong>Updated Dec 20, 2026 (Patch 2 Meta):</strong> Rankings below incorporate Hotfix 1.0.5 (Space Marine &amp; AdMech tuning), Patch 1 (multiplayer balance &amp; input responsiveness), and <strong>Patch 2 (Dec 17–18 Ork &amp; Walker rebalancing)</strong>. See full changelog details in our <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">Patch 2 Notes Tracker</a> or search counters in our <a href="/tools/unit-database">interactive Unit &amp; Counter Database →</a></div>
 
 <nav aria-label="Article contents"><strong>In this tier list:</strong> <a href="#faction-tiers">Patch 1.0 Faction Tier List</a> · <a href="#best-units">Strongest Units by Faction</a> · <a href="#team-vs-1v1">1v1 vs. 2v2–4v4 Meta</a></nav>
 

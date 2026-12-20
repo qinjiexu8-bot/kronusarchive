@@ -16,9 +16,9 @@ import {
 } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "Dawn of War 4 Guide: Day 1 Patch, Best Settings & Factions",
+  title: "Dawn of War 4 Guide: Patch 2 Tier List, Build Orders & Specs",
   description:
-    "Dawn of War 4 is out now globally on Steam with the Day 1 Patch and Hotfix 1.0.3 live. Explore full patch notes, best PC settings, beginner tips, official 125 GB specs, and all four factions.",
+    "Dawn of War 4 Patch 2 is live on Steam. Explore our updated Patch 2 Tier List, 4-faction build orders, interactive Unit Database, PC Spec Checker, and 76-mission campaign order.",
   alternates: {
     canonical: "/",
   },
@@ -129,7 +129,7 @@ export default function Home() {
             <div className="signal-line">
               <span className="live-dot" />
               COMMUNICATION LINK ONLINE
-              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>OUT NOW GLOBALLY · DAY 1 PATCH LIVE</span>
+              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>OUT NOW · PATCH 2 LIVE (DEC 18)</span>
             </div>
             <p className="kicker">
               BATTLEFIELD INTELLIGENCE ARCHIVE <span aria-hidden="true">{"//"}</span> KRONUS SECTOR
@@ -177,7 +177,7 @@ export default function Home() {
               </div>
               <div>
                 <dt>Latest Patch</dt>
-                <dd>Day 1 Patch · Hotfix 1.0.3</dd>
+                <dd>Patch 2 (Dec 18) · Cloud Saves</dd>
               </div>
             </dl>
             <a href={site.steamUrl} target="_blank" rel="noreferrer">

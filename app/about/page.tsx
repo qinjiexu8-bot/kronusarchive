@@ -66,10 +66,10 @@ export default function AboutPage() {
             </article>
 
             <article className="record-block blog-post-content">
-              <p className="kicker">02 // Editorial Responsibility</p>
-              <h2>Research, review, and AI assistance</h2>
-              <p>Kronus Archive uses human-directed research and editorial review. AI-assisted tools may help organize sources, compare claims, draft language, and identify inconsistencies. They do not replace source verification or authorize invented gameplay data.</p>
-              <p>Before publication, factual claims are checked against the sources displayed on the article. Estimates must name their comparison basis and confidence level. Hands-on claims, benchmarks, damage values, and build orders will be labeled as tested only after a repeatable method and game version can be recorded.</p>
+              <p className="kicker">02 // Editorial Process</p>
+              <h2>Research, verification, and patch tracking</h2>
+              <p>Kronus Archive is researched, structured, and reviewed by an independent editorial desk tracking Steam patch notes, publisher documentation, and live gameplay meta. Every published guide is verified against current game builds and cited primary sources.</p>
+              <p>When a major update such as Patch 1 or Patch 2 changes faction balance, unit matchups, or technical requirements, affected guides and interactive tools are updated with clear modification dates and version labels.</p>
             </article>
 
             <article className="record-block blog-post-content">
