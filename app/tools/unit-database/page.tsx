@@ -43,6 +43,39 @@ export default function UnitDatabasePage() {
     ],
   };
 
+  const faqs = [
+    {
+      question: "Which Dawn of War 4 units are S-Tier in Patch 2?",
+      answer:
+        "Standout S-Tier units include the Space Marine Terminator Squad, Invictor Tactical Warsuit, Repulsor Executioner, Ork Gorkanaut, Adeptus Mechanicus Onager Dunecrawler, and Necron Canoptek Doomstalker and Monolith.",
+    },
+    {
+      question: "What counters heavy vehicles and walkers in Dawn of War 4?",
+      answer:
+        "Use the Anti-Armor filter above: Space Marine Repulsor Executioners and Invictor Warsuits, Necron Canoptek Doomstalkers and Immortals, Adeptus Mechanicus Onager Dunecrawlers and Kataphron Breachers, and Ork Lootas are primary vehicle counters.",
+    },
+    {
+      question: "What are the best early-game Ork units?",
+      answer:
+        "Open with Gretchin for rapid Waaagh! Tower sprawl, followed by Slugga/Boyz Mobs and Burna Boyz to melt entrenched cover squads and snowball early map control.",
+    },
+    {
+      question: "Did Patch 2 rebalance Ork and Walker units?",
+      answer:
+        "Yes. Released December 17–18, 2026, Patch 2 specifically rebalanced Ork forces and armored Walkers across factions alongside stability improvements and new Space Marine Army Painter decals.",
+    },
+  ];
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+
   return (
     <>
       <script
@@ -52,6 +85,10 @@ export default function UnitDatabasePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <SiteHeader />
       <main className="subpage">
@@ -86,6 +123,16 @@ export default function UnitDatabasePage() {
 
         <section className="shell" style={{ paddingBlock: "48px 100px" }}>
           <UnitDatabase />
+          <article className="record-block blog-post-content" style={{ marginTop: "36px" }}>
+            <p className="kicker">Quick Answers</p>
+            <h2>Dawn of War 4 Unit &amp; Counter FAQ</h2>
+            {faqs.map((faq) => (
+              <section key={faq.question}>
+                <h3>{faq.question}</h3>
+                <p>{faq.answer}</p>
+              </section>
+            ))}
+          </article>
         </section>
       </main>
       <SiteFooter />

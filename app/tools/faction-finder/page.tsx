@@ -43,6 +43,34 @@ export default function FactionFinderPage() {
     ],
   };
 
+  const faqs = [
+    {
+      question: "Which Dawn of War 4 faction is best for beginners?",
+      answer:
+        "Space Marines are the most beginner-friendly launch army thanks to durable elite squads, Armour of Contempt damage absorption, and straightforward base building with no builder-unit micro.",
+    },
+    {
+      question: "Which faction is strongest in Dawn of War 4 Patch 2?",
+      answer:
+        "Space Marines remain top-tier in fast 1v1 openings, while Orks and Adeptus Mechanicus hold strong A-Tier spots and Necrons shine heavily in 2v2–4v4 late-game team matches.",
+    },
+    {
+      question: "Which faction is hardest to learn in Dawn of War 4?",
+      answer:
+        "Adeptus Mechanicus has the highest base-planning skill ceiling because maintaining an unbroken Noosphere Network chain is critical for unit cost discounts and +15% ranged damage buffs.",
+    },
+  ];
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+
   return (
     <>
       <script
@@ -52,6 +80,10 @@ export default function FactionFinderPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <SiteHeader />
       <main className="subpage">
@@ -86,6 +118,16 @@ export default function FactionFinderPage() {
 
         <section className="shell" style={{ paddingBlock: "48px 100px" }}>
           <FactionFinder />
+          <article className="record-block blog-post-content" style={{ marginTop: "36px" }}>
+            <p className="kicker">Quick Answers</p>
+            <h2>Choosing Your First Dawn of War 4 Faction</h2>
+            {faqs.map((faq) => (
+              <section key={faq.question}>
+                <h3>{faq.question}</h3>
+                <p>{faq.answer}</p>
+              </section>
+            ))}
+          </article>
         </section>
       </main>
       <SiteFooter />

@@ -43,6 +43,39 @@ export default function PcSpecCheckerPage() {
     ],
   };
 
+  const faqs = [
+    {
+      question: "Can my PC run Dawn of War 4 with 16 GB RAM?",
+      answer:
+        "Yes. 16 GB RAM meets the official Steam minimum requirement. For heavy 3v3/4v4 skirmishes or late-game Last Stand waves, closing background browsers and overlays helps avoid memory paging—while 32 GB RAM is the official recommended target.",
+    },
+    {
+      question: "How much SSD space does Dawn of War 4 need?",
+      answer:
+        "Steam officially requires 125 GB of available storage. Keep 135–150 GB free on an NVMe or SATA SSD to leave room for patches like Patch 1 and Patch 2.",
+    },
+    {
+      question: "Does Dawn of War 4 work on Windows 10 or Steam Deck?",
+      answer:
+        "Windows 11 (64-bit) is the official Steam target for both tiers, though players report Windows 10 compatibility with current DirectX 12 drivers. Valve currently lists SteamOS as Unsupported out of the box, while Linux Proton runs with minor shader-compilation hitches.",
+    },
+    {
+      question: "Which graphics setting gives the biggest FPS boost in Dawn of War 4?",
+      answer:
+        "Lowering Shadow Quality and Effects/Particles to Medium plus capping frame rate externally in NVIDIA Control Panel or AMD Adrenalin recovers the most FPS and eliminates camera panning micro-stutters.",
+    },
+  ];
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+
   return (
     <>
       <script
@@ -52,6 +85,10 @@ export default function PcSpecCheckerPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <SiteHeader />
       <main className="subpage">
@@ -86,6 +123,16 @@ export default function PcSpecCheckerPage() {
 
         <section className="shell" style={{ paddingBlock: "48px 100px" }}>
           <PcSpecChecker />
+          <article className="record-block blog-post-content" style={{ marginTop: "36px" }}>
+            <p className="kicker">Quick Answers</p>
+            <h2>Dawn of War 4 PC Compatibility FAQ</h2>
+            {faqs.map((faq) => (
+              <section key={faq.question}>
+                <h3>{faq.question}</h3>
+                <p>{faq.answer}</p>
+              </section>
+            ))}
+          </article>
         </section>
       </main>
       <SiteFooter />
