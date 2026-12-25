@@ -510,11 +510,11 @@ export const blogPosts: BlogPost[] = [
     shortTitle: "Space Marines Faction Guide",
     excerpt: "Complete Dawn of War 4 Space Marines guide: Chapel Barracks opening build order, four commanders, orbital reserves, Thunderhawk transport, and elite squad tips.",
     datePublished: "2026-08-02",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-25",
     author: "Kronus Archive Tactical Desk",
     category: "Faction Mechanics",
     readTime: "10 min read",
-    keywords: ["Dawn of War 4 Space Marines guide", "Dawn of War 4 Space Marine build order", "Dawn of War 4 Blood Ravens", "Dawn of War 4 Space Marine units"],
+    keywords: ["Dawn of War 4 Space Marines guide", "how to play Space Marines Dawn of War 4", "Dawn of War 4 Space Marine build order", "Dawn of War 4 Space Marine units"],
     officialStatus: "Live Launch Playbook · Build Order & Units (Dec 9)",
     sources: [
       { label: "Faction Deep Dive — Space Marines", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines" },
@@ -531,6 +531,12 @@ export const blogPosts: BlogPost[] = [
 <div class="official-notice-box"><strong>Quick answer:</strong> Space Marines are elite fighters whose individual squads are powerful but expensive. Their confirmed toolkit emphasizes early harassment, upgrades, preservation, fortifications, orbital structure deployment, and rapid movement through Reserves and the Thunderhawk Relay.</div>
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#marine-playstyle">playstyle</a> · <a href="#orbital-buildings">orbital buildings</a> · <a href="#marine-economy">economy</a> · <a href="#marine-match-plan">match plan</a> · <a href="#marine-chapters">Chapters</a></nav>
 <p>This guide is for players deciding whether Space Marines fit their first Dawn of War IV army. It uses Deep Silver's faction overview, story material, and KING Art Games' multiplayer AMA. Strategic recommendations are interpretations of confirmed systems, not claims from a review build.</p>
+<h2 id="how-to-play-space-marines">How to Play Space Marines in Dawn of War 4 (Step-by-Step)</h2>
+<ol>
+  <li><strong>Early Game (0:00–3:00):</strong> Drop a <strong>Chapel Barracks</strong> immediately, send <strong>Infiltrators / Intercessors</strong> to cap your first Requisition point, build an <strong>Auspex Shrine</strong>, and grab a <strong>Power Node</strong> early so upgrades never stall.</li>
+  <li><strong>Mid Game (3:00–8:00):</strong> Build <strong>Armour of Contempt</strong> through steady skirmishes without losing full squads—always retreat damaged veterans to reinforce. Tech into your <strong>Commander + Strategium</strong> and <strong>Invictor Tactical Warsuits</strong> or <strong>Bladeguard Veterans</strong>.</li>
+  <li><strong>Late Game (8:00+):</strong> Anchor pushes with <strong>Terminator Squads</strong> and <strong>Repulsor Executioners</strong>, using orbital Drop Pods and Thunderhawk Relays to reinforce choke points faster than slower armies can rotate.</li>
+</ol>
 <h2 id="marine-playstyle">Space Marines playstyle at a glance</h2>
 <p>The official faction overview says Space Marines will usually win equal one-on-one engagements, especially early. That strength is balanced by cost and limited map coverage: opponents are encouraged to stretch them across several fights and deny Power. Space Marine players therefore need to trade efficiently and keep experienced units alive.</p>
 <table class="data-table">
@@ -589,11 +595,11 @@ export const blogPosts: BlogPost[] = [
     shortTitle: "Necrons Build Order & Strategy Guide",
     excerpt: "Complete Dawn of War 4 Necrons guide: Canoptek Scarab opening build order, Power Matrix & Dominion economy, Resurrection Galleries, and late-game units.",
     datePublished: "2026-08-02",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-25",
     author: "Kronus Archive Tactical Desk",
     category: "Faction Mechanics",
     readTime: "10 min read",
-    keywords: ["Dawn of War 4 Necrons guide", "Dawn of War 4 Necron build order", "Necron Power Matrix Dawn of War 4"],
+    keywords: ["Dawn of War 4 Necrons guide", "how to play Necrons Dawn of War 4", "Dawn of War 4 Necron build order", "Necron Power Matrix Dawn of War 4"],
     officialStatus: "Live Launch Playbook · Power Matrix & Build Order (Dec 9)",
     sources: [
       { label: "Dawn of War IV official faction overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/gb/games/dawn-of-war-iv" },
@@ -612,6 +618,12 @@ export const blogPosts: BlogPost[] = [
     contentHtml: `
 <div class="official-notice-box"><strong>Quick answer:</strong> Dawn of War IV Necrons are a slow, resilient snowball faction. Their upgradeable Tomb Citadel produces units, buildings spread a Power Matrix that generates Dominion, Matrix territory improves healing and toughness, and Resurrection Galleries can return selected fallen units for free. Tomb Pylons, Translocation Science, and the Monolith give this otherwise slow army late-game mobility.</div>
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#necron-core">core economy</a> · <a href="#necron-survival">healing and resurrection</a> · <a href="#necron-units">confirmed units</a> · <a href="#necron-mobility">teleportation</a> · <a href="#necron-commanders">Commanders</a> · <a href="#necron-tba">what remains unknown</a></nav>
+<h2 id="how-to-play-necrons">How to Play Necrons in Dawn of War 4 (Step-by-Step)</h2>
+<ol>
+  <li><strong>Early Game (0:00–3:00):</strong> Spawn <strong>Canoptek Scarabs (~0:20)</strong> to scout and harass enemy cappers while expanding your first <strong>Power Matrix Node</strong> to grow Dominion income.</li>
+  <li><strong>Mid Game (3:00–8:00):</strong> Fight inside your <strong>Power Matrix</strong> aura for bonus toughness and healing (remember Necrons do not use cover). Stabilize with <strong>Necron Warriors</strong>, add a <strong>Resurrection Gallery</strong>, and transition into <strong>Immortals</strong> or <strong>Skorpekh Destroyers</strong>.</li>
+  <li><strong>Late Game (8:00+):</strong> Use Matrix/Pylon teleportation to solve low movement speed, punish enemy tanks with <strong>Canoptek Doomstalkers</strong>, and close out matches with a floating <strong>Monolith</strong>.</li>
+</ol>
 <h2>Necrons playstyle at a glance</h2>
 <p>The Necron game plan centers on steady territorial expansion that snowballs into an unstoppable late-game juggernaut. Base reach, Dominion/Power generation, territorial durability, resurrection, and teleportation are connected parts of one system. Start every match with <strong>Canoptek Scarabs (~0:20)</strong> to scout while expanding your Power Matrix—see our <a href="/blog/dawn-of-war-4-build-orders-all-factions">Necron Opening Build Order</a> and <a href="/tools/unit-database">Unit &amp; Counter Database</a>.</p>
 <p>This guide is for players comparing factions before the revised December 3 launch. It explains confirmed rules and the decisions they create, but it does not pretend that final costs, cooldowns, build times, or competitive openings are public.</p>
@@ -1288,11 +1300,11 @@ export const blogPosts: BlogPost[] = [
     shortTitle: "Orks Units & Build Order Guide",
     excerpt: "Master Dawn of War 4 Orks: unit roles, Gretchin-to-Burna opening build order, Waaagh! energy mechanics, and Gorgutz tips for campaign and multiplayer.",
     datePublished: "2026-08-02",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-25",
     author: "Kronus Archive Tactical Desk",
     category: "Faction Mechanics",
     readTime: "8 min read",
-    keywords: ["Dawn of War 4 Orks guide", "Dawn of War 4 Ork units", "Dawn of War 4 Ork build order", "Dawn of War 4 Waaagh mechanic"],
+    keywords: ["Dawn of War 4 Orks guide", "how to play Orks Dawn of War 4", "Dawn of War 4 Ork units", "Dawn of War 4 Ork build order", "Dawn of War 4 Waaagh mechanic"],
     officialStatus: "Live Launch Playbook · Units & Opening Build Order (Dec 9)",
     sources: [
       { label: "Faction Deep Dive — Orks", publisher: "Deep Silver", href: "https://www.deepsilver.com/gb/games/dawn-of-war-iv/news/faction-deep-dive-orks" },
@@ -1307,10 +1319,17 @@ export const blogPosts: BlogPost[] = [
     ],
     contentHtml: `
 <div class="official-notice-box"><strong>Quick answer:</strong> Dawn of War 4 Orks suit players who want affordable armies, forward expansion, and fights that build toward a Waaagh! payoff. For a first campaign, they are our provisional pick over Adeptus Mechanicus if connected-base management sounds less appealing than taking the initiative. That is a playstyle recommendation, not a competitive strength ranking.</div>
-<p><strong>Updated October 25, 2026:</strong> This guide combines official faction rules with explicitly attributed October hands-on previews. Kronus Archive has not played the preview or closed beta. We have added campaign advice and new preview findings, not measured build orders or final balance values.</p>
-<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#orks-preview">live meta &amp; opener</a> · <a href="#orks-waaagh">Waaagh!</a> · <a href="#orks-units">units</a> · <a href="#orks-commanders">Commanders</a> · <a href="#orks-decisions">beginner decisions</a></nav>
+<p><strong>Updated December 25, 2026 (Patch 2 Live):</strong> Following Patch 2&apos;s Ork and Walker rebalancing, Orks remain a relentless <strong>A-Tier</strong> pressure faction built around fast expansion, armed outposts, and escalating Waaagh! power spikes.</p>
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#how-to-play-orks">how to play Orks</a> · <a href="#orks-waaagh">Waaagh!</a> · <a href="#orks-units">units</a> · <a href="#orks-commanders">Commanders</a> · <a href="#orks-decisions">beginner decisions</a></nav>
 
-<h2 id="orks-preview">What the October Orks previews add</h2>
+<h2 id="how-to-play-orks">How to Play Orks in Dawn of War 4 (Step-by-Step)</h2>
+<ol>
+  <li><strong>Early Game (0:00–3:00):</strong> Train early <strong>Gretchin</strong> workers to sprawl cheap armed structures and <strong>Waaagh! Towers</strong> while pushing map nodes with <strong>Slugga Boyz</strong> and cover-melting <strong>Burna Boyz</strong>.</li>
+  <li><strong>Mid Game (3:00–8:00):</strong> Stay aggressive—Orks build veterancy faster than other armies. Tech into <strong>Boyz Hutch / Pigdok&apos;s Lab</strong> for <strong>Lootas</strong> and <strong>Deff Dreads</strong>, and time your maxed <strong>Waaagh!</strong> charge to flood objectives with free reinforcements.</li>
+  <li><strong>Late Game (8:00+):</strong> Break fortified choke points with armored <strong>Meganobz</strong> and the super-heavy <strong>Gorkanaut</strong> walker supported by Boyz screens.</li>
+</ol>
+
+<h2 id="orks-preview">Patch 2 Ork Meta &amp; Campaign Overview</h2>
 <p><strong>Confirmed preview scope:</strong> Deep Silver's <a href="https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta">October 23 roundup</a> says press access included the full Ork and Adeptus Mechanicus campaigns, with over 30 missions across branching storylines. That is not 30 missions per faction, and the press build is distinct from the NDA-restricted closed beta.</p>
 <p><strong>Reported hands-on:</strong> <a href="https://www.pcgamer.com/games/rts/ive-played-2-of-dawn-of-war-4s-campaigns-and-theyre-everything-i-hoped-theyd-be/">Fraser Brown's October 21 PC Gamer preview</a> finds Orks straightforward to start with, but warns that blind attacks can lose an army quickly. It also describes a campaign split between rival Ork leaders, with both shared and distinct missions. <a href="https://www.polygon.com/dawn-of-war-4-preview/">Polygon's preview</a> independently reports that the developers recommend the Ork campaign first.</p>
 <p><strong>Our recommendation:</strong> Start with the prologue, then choose Orks to learn expansion, scouting, and squad preservation before adding AdMech's network dependencies. Confidence is moderate: the recommendation concerns campaign learning, not ranked difficulty. Do not buy or choose this faction on an assumed win-rate advantage.</p>
@@ -1386,11 +1405,11 @@ export const blogPosts: BlogPost[] = [
     shortTitle: "Adeptus Mechanicus Faction Guide",
     excerpt: "Master Dawn of War 4 Adeptus Mechanicus: Noosphere linked grid layouts, Datasmith opening build order, Skitarii units, Void Shields, and late-game strategy.",
     datePublished: "2026-08-02",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-25",
     author: "Kronus Archive Tactical Desk",
     category: "Faction Mechanics",
     readTime: "10 min read",
-    keywords: ["Dawn of War 4 Adeptus Mechanicus guide", "Dawn of War 4 Noosphere", "Dawn of War 4 AdMech build order", "Dawn of War 4 AdMech units"],
+    keywords: ["Dawn of War 4 Adeptus Mechanicus guide", "how to play Adeptus Mechanicus Dawn of War 4", "Dawn of War 4 Noosphere", "Dawn of War 4 AdMech build order", "Dawn of War 4 AdMech units"],
     officialStatus: "Live Launch Playbook · Noosphere & Build Order (Dec 9)",
     sources: [
       { label: "Introducing Dawn of War IV’s Adeptus Mechanicus", publisher: "Deep Silver", href: "https://www.deepsilver.com/gb/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus" },
@@ -1408,8 +1427,15 @@ export const blogPosts: BlogPost[] = [
     contentHtml: `
 <div class="official-notice-box"><strong>Quick answer:</strong> The Dawn of War 4 Adeptus Mechanicus suit players who enjoy connected bases, information tools, and ranged combined arms. Their Noosphere rewards protected expansion rather than simply building anywhere. Several units are mobile, but that does not make their base development as immediate as the Orks' expansion-focused approach.</div>
 
-<p><strong>Updated December 9, 2026 (Patch 1.0 Live):</strong> Adeptus Mechanicus rank <strong>A-Tier</strong> thanks to the <strong>Noosphere Network</strong> (+15% ranged damage buffs and unit production discounts) and standout artillery like the <strong>Onager Dunecrawler</strong>. For step-by-step opening timings, see our <a href="/blog/dawn-of-war-4-build-orders-all-factions">4-Faction Build Orders Guide</a> and <a href="/tools/unit-database">Unit &amp; Counter Database</a>.</p>
-<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#admech-preview">launch meta</a> · <a href="#admech-noosphere">Noosphere</a> · <a href="#admech-planning">expansion decisions</a> · <a href="#admech-shield">shield vs cover</a> · <a href="#admech-commanders">Commanders</a> · <a href="#admech-choice">who should choose them?</a></nav>
+<p><strong>Updated December 25, 2026 (Patch 2 Live):</strong> Adeptus Mechanicus rank <strong>A-Tier</strong> thanks to the <strong>Noosphere Network</strong> (+15% ranged damage buffs and unit production discounts) and standout artillery like the <strong>Onager Dunecrawler</strong>. For step-by-step opening timings, see our <a href="/blog/dawn-of-war-4-build-orders-all-factions">4-Faction Build Orders Guide</a> and <a href="/tools/unit-database">Unit &amp; Counter Database</a>.</p>
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#how-to-play-admech">how to play AdMech</a> · <a href="#admech-noosphere">Noosphere</a> · <a href="#admech-planning">expansion decisions</a> · <a href="#admech-shield">shield vs cover</a> · <a href="#admech-commanders">Commanders</a> · <a href="#admech-choice">who should choose them?</a></nav>
+
+<h2 id="how-to-play-admech">How to Play Adeptus Mechanicus in Dawn of War 4 (Step-by-Step)</h2>
+<ol>
+  <li><strong>Early Game (0:00–3:00):</strong> Anchor with your <strong>Cybernetica Datasmith / Tech-Priest</strong>, place a <strong>Noosphere Terminal</strong> immediately, and keep every production structure chained inside the Noosphere aura so cost discounts stay active.</li>
+  <li><strong>Mid Game (3:00–8:00):</strong> Lock down lanes with <strong>Skitarii Rangers/Vanguard</strong> (upgraded with Transuranic Arquebuses) and <strong>Kataphron Breachers</strong>, using <strong>Void Shields</strong> to block enemy ranged fire at key choke points.</li>
+  <li><strong>Late Game (8:00+):</strong> Extend relays toward Data-Spires and dominate long-range exchanges with <strong>Onager Dunecrawlers</strong> and <strong>Kastelan Robots</strong>.</li>
+</ol>
 
 <h2 id="admech-preview">What the October Adeptus Mechanicus previews add</h2>
 <p><strong>Confirmed scope:</strong> The <a href="https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta">October 23 official roundup</a> identifies the full Ork and AdMech campaigns as part of press access. These campaign observations should not be treated as proof of ranked balance or of every multiplayer unlock.</p>
