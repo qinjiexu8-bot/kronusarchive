@@ -57,8 +57,8 @@ const releasePart = (type: Intl.DateTimeFormatPartTypes) =>
 
 const featuredBriefingSlugs = [
   "dawn-of-war-4-tier-list-factions-units",
-  "dawn-of-war-4-build-orders-all-factions",
-  "dawn-of-war-4-campaign-order-missions-guide",
+  "dawn-of-war-4-necrons-faction-guide",
+  "dawn-of-war-4-download-file-size-storage",
 ];
 
 const featuredBriefings = featuredBriefingSlugs

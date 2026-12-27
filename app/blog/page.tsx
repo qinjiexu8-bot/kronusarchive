@@ -16,13 +16,13 @@ export const metadata: Metadata = {
 
 const priorityOrder = new Map([
   ["dawn-of-war-4-tier-list-factions-units", 0],
-  ["dawn-of-war-4-build-orders-all-factions", 1],
-  ["dawn-of-war-4-campaign-order-missions-guide", 2],
-  ["dawn-of-war-4-patch-notes-hotfix-1-0-3", 3],
-  ["dawn-of-war-4-best-pc-settings-fps-stutter-fix", 4],
-  ["dawn-of-war-4-system-requirements-speculations", 5],
-  ["dawn-of-war-4-orks-faction-guide", 6],
-  ["dawn-of-war-4-necrons-faction-guide", 7],
+  ["dawn-of-war-4-download-file-size-storage", 1],
+  ["dawn-of-war-4-necrons-faction-guide", 2],
+  ["dawn-of-war-4-build-orders-all-factions", 3],
+  ["dawn-of-war-4-campaign-order-missions-guide", 4],
+  ["dawn-of-war-4-patch-notes-hotfix-1-0-3", 5],
+  ["dawn-of-war-4-best-pc-settings-fps-stutter-fix", 6],
+  ["dawn-of-war-4-orks-faction-guide", 7],
 ]);
 
 export default function BlogIndexPage() {

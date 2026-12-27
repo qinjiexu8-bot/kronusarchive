@@ -118,7 +118,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="storage-size">125 GB Storage &amp; November 27 Preload Preparation</h2>
 <p>Steam preload opens on <strong>November 27, 2026</strong>, giving both Commander Edition (November 30 advance access) and Standard Edition (December 3 global launch) buyers time to download before unlock. Leave at least <strong>135–150 GB free on an SSD</strong> so Steam has temporary unpacking headroom during preload decryption and the Day-One patch.</p>
-<p>For exact global unlock hours by time zone, check our updated <a href="/blog/dawn-of-war-4-release-date-editions-early-access">Dawn of War 4 release time, preload &amp; early access guide</a>. If you are still deciding which army to play first, see our <a href="/blog/dawn-of-war-4-factions-compared">four launch factions comparison</a>.</p>
+<p>For exact global unlock hours by time zone, check our updated <a href="/blog/dawn-of-war-4-release-date-editions-early-access">Dawn of War 4 release time, preload &amp; early access guide</a>. If you are still deciding which army to play first, see our <a href="/blog/dawn-of-war-4-tier-list-factions-units">four launch factions comparison</a>.</p>
 
 <h2 id="pc-checklist">Pre-Launch PC Checklist (Before Nov 30 / Dec 3)</h2>
 <ol>
@@ -318,7 +318,7 @@ export const blogPosts: BlogPost[] = [
     <li><strong>Buy Commander Edition ($89.99 US list price) if:</strong> You want to jump in on November 30 and already plan to play both the <em>Blood Ravens Story Prologue</em> and the 2027 <em>Aftermath</em> expansion.</li>
   </ul>
 </div>
-<p>Before downloading the 125 GB Steam install, verify your hardware against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official Dawn of War 4 PC system requirements</a> (16 GB min / 32 GB recommended RAM, Windows 11 64-bit) and apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">best PC settings &amp; stutter fix guide</a>. You can also review our <a href="/blog/dawn-of-war-4-factions-compared">four launch factions guide</a> and <a href="/blog/dawn-of-war-4-year-one-roadmap-dlc">Year One roadmap tracker</a>.</p>
+<p>Before downloading the 125 GB Steam install, verify your hardware against the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official Dawn of War 4 PC system requirements</a> (16 GB min / 32 GB recommended RAM, Windows 11 64-bit) and apply our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">best PC settings &amp; stutter fix guide</a>. You can also review our <a href="/blog/dawn-of-war-4-tier-list-factions-units">four launch factions guide</a> and <a href="/blog/dawn-of-war-4-year-one-roadmap-dlc">Year One roadmap tracker</a>.</p>
 `,
   },
   {
@@ -679,7 +679,7 @@ export const blogPosts: BlogPost[] = [
 <h2 id="necron-tba">Key Late-Game Priorities &amp; Patch Tracking</h2>
 <ul><li>The complete unit, structure, research, and multiplayer Commander rosters.</li><li>Tomb Citadel upgrade costs, production times, and technology tiers.</li><li>Dominion income rates and exact Matrix healing or toughness bonuses.</li><li>Resurrection Gallery cooldowns, limits, targeting rules, and exclusions.</li><li>Teleportation costs, cooldowns, visibility rules, and counterplay.</li><li>Verified openings, matchups, counters, and late-game compositions.</li></ul>
 <div class="recommendation-box"><h3>Who should choose Necrons?</h3><ul><li>Players who enjoy methodical pressure rather than constant early mobility.</li><li>Players who want territory and economy to reinforce battlefield strength.</li><li>Players comfortable protecting a formation while it advances.</li></ul></div>
-<p>For a side-by-side view of every army, read the <a href="/blog/dawn-of-war-4-factions-compared">four-faction comparison</a>. For shared preservation rules, see the <a href="/blog/dawn-of-war-4-cover-retreat-reinforcement-guide">cover, retreat, and reinforcement guide</a>.</p>
+<p>For a side-by-side view of every army, read the <a href="/blog/dawn-of-war-4-tier-list-factions-units">four-faction comparison</a>. For shared preservation rules, see the <a href="/blog/dawn-of-war-4-cover-retreat-reinforcement-guide">cover, retreat, and reinforcement guide</a>.</p>
 `,
   },
   {
@@ -1157,7 +1157,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Why dynamic objectives change an RTS match</h2>
 <p>A fixed objective lets players build a plan around known terrain. A dynamic objective can pull armies away from established firing lines, expose an expansion, or create a short window in which mobility matters more than raw defensive strength. That conclusion is an editorial inference from the confirmed rule—not a published balance claim.</p>
-<p>The four <a href="/blog/dawn-of-war-4-factions-compared">launch factions</a> approach map movement differently. Ork construction and pressure, Space Marine orbital deployment, Necron teleport infrastructure, and the Adeptus Mechanicus Noosphere could all shape how players respond. Exact Maelstrom strategies must wait for final maps and scoring rules.</p>
+<p>The four <a href="/blog/dawn-of-war-4-tier-list-factions-units">launch factions</a> approach map movement differently. Ork construction and pressure, Space Marine orbital deployment, Necron teleport infrastructure, and the Adeptus Mechanicus Noosphere could all shape how players respond. Exact Maelstrom strategies must wait for final maps and scoring rules.</p>
 
 <h2>Three decisions players should expect</h2>
 <ol>
@@ -1335,7 +1335,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Our recommendation:</strong> Start with the prologue, then choose Orks to learn expansion, scouting, and squad preservation before adding AdMech's network dependencies. Confidence is moderate: the recommendation concerns campaign learning, not ranked difficulty. Do not buy or choose this faction on an assumed win-rate advantage.</p>
 
 <h2>How the Orks play in Dawn of War 4</h2>
-<p>Orks are one of four confirmed <a href="/blog/dawn-of-war-4-factions-compared">launch factions</a>. Deep Silver’s faction preview positions them as an aggressive army that expands through fighting and looting. Their roster can add models and unlock weapons or upgrades early, while many units and structures sit among the game’s cheaper options.</p>
+<p>Orks are one of four confirmed <a href="/blog/dawn-of-war-4-tier-list-factions-units">launch factions</a>. Deep Silver’s faction preview positions them as an aggressive army that expands through fighting and looting. Their roster can add models and unlock weapons or upgrades early, while many units and structures sit among the game’s cheaper options.</p>
 <table class="data-table">
   <thead><tr><th>Confirmed feature</th><th>Battlefield meaning</th><th>Still unknown</th></tr></thead>
   <tbody>
@@ -1515,7 +1515,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="admech-choice">Who should choose Adeptus Mechanicus?</h2>
 <div class="recommendation-box"><h3>Best fit player profile</h3><ul><li>Choose them if you enjoy spatial base planning and connected infrastructure.</li><li>Choose them if you prefer ranged combined arms over constant melee pressure.</li><li>Choose them if information tools and adaptable technology appeal to you.</li><li>Expect a learning curve: network placement creates more dependencies than the straightforward Space Marine structure system.</li></ul></div>
-<p>Players who prefer relentless numbers may be happier with the <a href="/blog/dawn-of-war-4-orks-faction-guide">Orks faction guide</a>. Those comparing all four armies should use the <a href="/blog/dawn-of-war-4-factions-compared">faction comparison</a>. For the shared preservation systems surrounding cover and reinforcement, read the <a href="/blog/dawn-of-war-4-cover-retreat-reinforcement-guide">cover, retreat, and reinforcement guide</a>.</p>
+<p>Players who prefer relentless numbers may be happier with the <a href="/blog/dawn-of-war-4-orks-faction-guide">Orks faction guide</a>. Those comparing all four armies should use the <a href="/blog/dawn-of-war-4-tier-list-factions-units">faction comparison</a>. For the shared preservation systems surrounding cover and reinforcement, read the <a href="/blog/dawn-of-war-4-cover-retreat-reinforcement-guide">cover, retreat, and reinforcement guide</a>.</p>
 
 <h2>Launch-day Adeptus Mechanicus test checklist</h2>
 <ul>
@@ -1610,7 +1610,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Five Commander Crusades and replayability</h2>
 <p>Deep Silver says five Commanders will have dedicated Crusades. Each brings its own goals and starting conditions plus combat advantages and disadvantages. These variables are intended to make runs feel different and give the strategic map a purpose beyond a sequence of unrelated Skirmish battles.</p>
 <p>Five does not necessarily mean one campaign for every named story character, and it should not be interpreted as the complete Commander roster. The official announcement does not list all five scenarios. Additional Crusades are planned as free post-launch content, aligning with the broader <a href="/blog/dawn-of-war-4-year-one-roadmap-dlc">Year One roadmap</a>.</p>
-<p>The faction choice should also alter the RTS layer. Space Marines, Orks, Necrons, and Adeptus Mechanicus have different economies, buildings, Commanders, and preservation systems. Review the <a href="/blog/dawn-of-war-4-factions-compared">four-faction comparison</a> before deciding which mechanics you want to manage across an extended campaign.</p>
+<p>The faction choice should also alter the RTS layer. Space Marines, Orks, Necrons, and Adeptus Mechanicus have different economies, buildings, Commanders, and preservation systems. Review the <a href="/blog/dawn-of-war-4-tier-list-factions-units">four-faction comparison</a> before deciding which mechanics you want to manage across an extended campaign.</p>
 
 <h2>How long does a Crusade take?</h2>
 <p>The publisher estimates that a Crusade takes approximately eight to ten hours. “Typical” leaves room for variation by difficulty, map decisions, failed battles, co-op pacing, and player familiarity. It should not be presented as a guaranteed completion time.</p>
@@ -1739,7 +1739,7 @@ export const blogPosts: BlogPost[] = [
   <li>Whether every named campaign character has a separate multiplayer equivalent.</li>
   <li>Matchup rankings, best picks, counters, and tournament rules.</li>
 </ul>
-<p>The reliable pre-launch conclusion is simple: Dawn of War 4 Commanders are a planned strategic layer selected before battle and purchased during it. Their exact competitive value cannot be measured until the final build is available. Until then, use the <a href="/blog/dawn-of-war-4-factions-compared">faction comparison</a> and <a href="/blog/dawn-of-war-4-resources-map-control-guide">resource guide</a> to understand the army and economy around the Commander.</p>
+<p>The reliable pre-launch conclusion is simple: Dawn of War 4 Commanders are a planned strategic layer selected before battle and purchased during it. Their exact competitive value cannot be measured until the final build is available. Until then, use the <a href="/blog/dawn-of-war-4-tier-list-factions-units">faction comparison</a> and <a href="/blog/dawn-of-war-4-resources-map-control-guide">resource guide</a> to understand the army and economy around the Commander.</p>
 `,
   },
   {
@@ -2036,12 +2036,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-best-pc-settings-fps-stutter-fix",
-    title: "Dawn of War 4 Best PC Settings, Optimization & Stutter Fix",
-    seoTitle: "Dawn of War 4 Best Settings, Optimization & Stutter Fix",
-    shortTitle: "Best PC Settings, FPS & Stutter Fix",
-    excerpt: "Optimize Dawn of War 4 on PC: best graphics settings for 60+ FPS, camera panning stutter fixes, Day 1 Patch notes, and free PC Spec Checker tool.",
+    title: "Dawn of War 4 Best PC Settings, Stutter & Screen Tearing Fix",
+    seoTitle: "Dawn of War 4 Best Settings, Stutter & Tearing Fix",
+    shortTitle: "Best PC Settings, Stutter & Tearing Fix",
+    excerpt: "Optimize Dawn of War 4 on PC: best graphics settings for 60+ FPS, camera stutter & screen tearing fixes (G-Sync/FreeSync/V-Sync), and free PC Spec Checker.",
     datePublished: "2026-12-01",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-27",
     author: "Kronus Archive Tech Desk",
     category: "System Specs",
     readTime: "8 min read",
@@ -2061,6 +2061,7 @@ export const blogPosts: BlogPost[] = [
       { question: "How do I fix camera panning stutters in Dawn of War 4?", answer: "Cap your frame rate to your monitor's refresh rate using NVIDIA Control Panel, AMD Adrenalin, or RTSS; ensure the 125 GB install is on an SSD; and enable Hardware-Accelerated GPU Scheduling (HAGS) in Windows Graphics Settings." },
       { question: "Why does Dawn of War 4 hitch on the Last Stand match-result screen?", answer: "Early Access testers have reported a brief memory/frame-rate hitch when match-result screens trigger in co-op modes like Last Stand. Give the screen a few seconds before alt-tabbing, and restart the client if memory stays elevated." },
       { question: "Does Dawn of War 4 work on Steam Deck or Linux?", answer: "Valve currently lists Dawn of War IV as Unsupported on SteamOS out of the box. Linux players testing via Proton report that the game boots and runs, though minor shader-compilation hiccups occur during initial play." },
+      { question: "How do I fix screen tearing in Dawn of War 4?", answer: "Keep in-game V-Sync Off, switch Display Mode to Exclusive Fullscreen, enable G-Sync or FreeSync on your monitor, and cap your FPS 3 frames below your monitor refresh rate (e.g., 141 FPS on 144Hz) in NVIDIA Control Panel or AMD Adrenalin—with driver-level V-Sync On." },
     ],
     contentHtml: `
 <div class="official-notice-box"><strong>Launch Tech Note (Updated Dec 4, 2026):</strong> <em>Dawn of War IV</em> is out now globally with the Day 1 Patch live. While modern GPUs deliver solid baseline frame rates, <strong>fast camera panning stutters</strong> and <strong>late-game CPU spikes</strong> remain the two most common bottlenecks. Apply the settings table below before starting a 3v3/4v4 match.</div>
@@ -2147,6 +2148,14 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="steam-deck">4. Steam Deck &amp; Linux (Proton) Launch Status</h2>
 <p>Valve currently lists <em>Warhammer 40,000: Dawn of War IV</em> as <strong>Unsupported</strong> on SteamOS out of the box. Early Linux testers running the game through Proton report that it does boot and play, with minor shader-compilation stutters during early missions. Until official verification or a Steam Deck preset arrives, desktop Windows 11 PC remains the primary supported experience.</p>
+
+<h2 id="screen-tearing">5. How to Fix Screen Tearing in Dawn of War 4</h2>
+<p>Horizontal screen tearing is common when panning fast across Kronus maps with uncapped frame rates or Borderless Windowed mode. Use the exact driver setup below to eliminate tearing without adding mouse input lag:</p>
+<ol>
+  <li><strong>G-Sync / FreeSync Monitors:</strong> Keep in-game <strong>V-Sync Off</strong>, enable <strong>V-Sync On</strong> globally in NVIDIA Control Panel / AMD Adrenalin, and set a <strong>Max Frame Rate 3 FPS below your refresh rate</strong> (e.g. <code>141 FPS</code> for 144Hz, <code>117 FPS</code> for 120Hz).</li>
+  <li><strong>Standard 60Hz Monitors (No Variable Refresh):</strong> Switch to <strong>Exclusive Fullscreen</strong>, cap FPS to <strong>60</strong> in GPU drivers, and enable <strong>Fast Sync (NVIDIA)</strong> or <strong>Enhanced Sync (AMD)</strong> for tear-free camera panning.</li>
+  <li><strong>Ultrawide 32:9 Displays:</strong> Confirm you are running the latest Steam build (Day 1 Patch / Patch 2) and select your native refresh rate explicitly in Windows Display Settings.</li>
+</ol>
 
 <div class="recommendation-box">
   <h3>Quick 60-Second Optimization Checklist</h3>
@@ -2745,6 +2754,62 @@ export const blogPosts: BlogPost[] = [
     <li>You can step down to <em>Story</em> or <em>Easy</em> difficulty anytime to scale down incoming damage and speed up resource income on punishing defense gauntlets.</li>
   </ul>
 </div>
+`,
+  },
+  {
+    slug: "dawn-of-war-4-download-file-size-storage",
+    title: "Dawn of War 4 Download Size & File Size: 125 GB Storage Explained",
+    seoTitle: "Dawn of War 4 File Size & Download Size (125 GB)",
+    shortTitle: "Dawn of War 4 Download & File Size (125 GB)",
+    excerpt: "How big is Dawn of War 4 on PC? Official Steam storage requirement is 125 GB—see base install size, cutscene/patch headroom, SSD vs HDD impact, and free-space tips.",
+    datePublished: "2026-12-27",
+    dateModified: "2026-12-27",
+    author: "Kronus Archive Tech Desk",
+    category: "System Specs",
+    readTime: "5 min read",
+    keywords: [
+      "Dawn of War 4 file size",
+      "Dawn of War 4 download size",
+      "how big is Dawn of War 4",
+      "Dawn of War 4 size",
+      "Dawn of War 4 125 GB",
+    ],
+    officialStatus: "Verified Steam Storage Requirement · 125 GB (Patch 2)",
+    sources: [
+      { label: "Dawn of War IV Steam Store Page (Official Requirements)", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
+      { label: "Dawn of War IV Official Support", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
+    ],
+    faqs: [
+      { question: "How big is Dawn of War 4 on PC?", answer: "Steam officially requires 125 GB of available storage space for Warhammer 40,000: Dawn of War IV. The base installation uses roughly 100 GB, with ~25 GB allocated for high-resolution campaign cinematics and patches (including Patch 1 and Patch 2)." },
+      { question: "How much free SSD space should I leave for downloading and patches?", answer: "Plan for 135–150 GB of free space on your SSD so Steam has enough temporary room to unpack compressed download chunks and apply major updates cleanly." },
+      { question: "Do I need an SSD for Dawn of War 4, or will an HDD work?", answer: "An NVMe or SATA SSD is strongly recommended. Because the 125 GB install streams high-detail unit models, Sync Kill animations, and large maps dynamically, mechanical HDDs cause slow map loads and camera panning micro-stutters." },
+      { question: "Does Dawn of War 4 have Steam Cloud Saves?", answer: "Yes. Steam Cloud Saves were enabled in Hotfix 1.0.3 (Dec 1, 2026), so you can uninstall or move the 125 GB install to a faster SSD without losing campaign progress." },
+    ],
+    contentHtml: `
+<div class="official-notice-box"><strong>Quick Answer (Checked Dec 27, 2026):</strong> <em>Warhammer 40,000: Dawn of War IV</em> requires <strong>125 GB of available storage</strong> on Steam (~100 GB base install + ~25 GB allocated for four-faction campaign cinematics and updates through Patch 2). Leave <strong>135–150 GB free on an SSD</strong> for smooth Steam unpacking. Check your full rig with our <a href="/tools/pc-spec-checker">interactive PC Spec Checker →</a></div>
+
+<h2 id="size-breakdown">1. Dawn of War 4 File Size &amp; Storage Breakdown</h2>
+<table class="data-table">
+  <thead>
+    <tr><th>Storage Metric</th><th>Size / Target</th><th>Notes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Official Steam Requirement</strong></td><td><strong>125 GB available space</strong></td><td>Listed for both Minimum and Recommended PC tiers.</td></tr>
+    <tr><td><strong>Base Game Footprint</strong></td><td>~100 GB</td><td>Covers all 4 launch factions, 76 campaign missions, Skirmish, MP, Last Stand &amp; Army Painter assets.</td></tr>
+    <tr><td><strong>Cinematics &amp; Patch Headroom</strong></td><td>~25 GB</td><td>Accounts for high-res cutscenes, Hotfix 1.0.3/1.0.5, Day 1 Patch, Patch 1, and Patch 2.</td></tr>
+    <tr><td><strong>Recommended Free Space</strong></td><td><strong>135–150 GB on SSD</strong></td><td>Prevents Steam disk-write stalls during compressed chunk unpacking and future 2027 updates.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="ssd-vs-hdd">2. Why an SSD Matters for a 125 GB RTS</h2>
+<p>Unlike smaller older RTS titles, Dawn of War IV streams detailed squad models, destructible terrain assets, and cinematic Sync Kill animations during active battles. Installing on a mechanical HDD leads to long mission load screens and noticeable micro-stutters when panning across crowded 3v3 or 4v4 battlefields. Moving the install folder to an NVMe or SATA SSD via Steam (<em>Properties → Installed Files → Move install folder</em>) is safe because <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">Steam Cloud Saves</a> protect your campaign progress.</p>
+
+<h2 id="next-steps">3. Hardware &amp; Optimization Next Steps</h2>
+<ul>
+  <li>Check your CPU, GPU, and 16 GB vs. 32 GB RAM readiness in our <a href="/tools/pc-spec-checker">Dawn of War 4 PC Spec Checker</a>.</li>
+  <li>Fix camera stutters and screen tearing with our <a href="/blog/dawn-of-war-4-best-pc-settings-fps-stutter-fix">Best PC Settings, Stutter &amp; Screen Tearing Guide</a>.</li>
+  <li>Review the full hardware table in our <a href="/blog/dawn-of-war-4-system-requirements-speculations">Official PC System Requirements Guide</a>.</li>
+</ul>
 `,
   },
 ];
