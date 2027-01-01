@@ -34,7 +34,7 @@ export default function StandardsPage() {
                   Trust Is a Battlefield Asset.
                 </h1>
                 <p style={{ color: "var(--ink-muted)", fontSize: "18px", maxWidth: "680px" }}>
-                  We separate confirmed facts, observed mechanics, evidence-based estimates, and player-tested results so readers know both the best current answer and the evidence behind it.
+                  We separate publisher-confirmed facts, reported observations from cited press coverage, and our own labeled synthesis. The author has not played the game, so nothing here is presented as first-hand testing.
                 </p>
               </div>
             </div>
@@ -46,7 +46,7 @@ export default function StandardsPage() {
             <p className="kicker">Archive Status</p>
             <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", margin: "8px 0 16px" }}>Launch Edition</h2>
             <p style={{ color: "var(--ink-muted)", fontSize: "14px" }}>
-              The current archive combines first-party records with labeled estimates based on comparable games, series precedent, and observed material. Hands-on results begin after playable access.
+              The current archive combines first-party records with labeled synthesis based on official patch direction, series precedent, and cited reporting. It contains no first-hand gameplay testing.
             </p>
           </aside>
 

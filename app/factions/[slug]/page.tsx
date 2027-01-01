@@ -95,7 +95,7 @@ export default async function FactionPage({ params }: FactionPageProps) {
     dateModified: "2026-08-01",
     author: {
       "@type": "Organization",
-      name: "Kronus Archive Editorial Desk",
+      name: "Jerry Thomas",
     },
     publisher: {
       "@type": "Organization",

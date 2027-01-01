@@ -26,7 +26,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Official Dawn of War 4 PC system requirements & 125 GB file size: Windows 11 64-bit, 16 GB min / 32 GB recommended RAM, GTX 1660 to RTX 3060 Ti + free PC Spec Checker.",
     datePublished: "2026-08-01",
     dateModified: "2026-12-09",
-    author: "Kronus Archive Tech Desk",
+    author: "Jerry Thomas",
     category: "System Specs",
     readTime: "8 min read",
     keywords: [
@@ -112,7 +112,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>GTX 1660 / RX 5700 with 16 GB RAM:</strong> Meets the official minimum floor. Plan for 1080p at Low-to-Medium settings, dialing back shadows and physics effects during large 3v3 or 4v4 battles.</li>
   <li><strong>RTX 2060 / RTX 3060 with 16 GB RAM:</strong> Comfortably above minimum on the GPU side, though heavy late-game skirmishes may be memory- or CPU-bound if your processor is older than an i5-10600K.</li>
   <li><strong>RTX 3060 Ti / RX 9060 (8GB) with 32 GB RAM &amp; i7-12700 / Ryzen 5 7600X:</strong> Matches the official recommended tier for smooth high-detail 1080p/1440p play across both campaign and multiplayer.</li>
-  <li><strong>Older 8 GB RAM or GTX 1060 Rigs:</strong> Below the official minimum specification. Upgrading system RAM to 16–32 GB and ensuring an SSD install are the highest-impact steps before launch.</li>
+  <li><strong>Older 8 GB RAM or GTX 1060 Rigs:</strong> Below the official minimum specification. Upgrading system RAM to 16–32 GB and ensuring an SSD install are the highest-impact upgrade steps.</li>
   <li><strong>Steam Deck / Handheld PCs:</strong> No official Steam Deck Verified badge has been announced yet; the 125 GB footprint and CPU-heavy RTS simulation make desktop PC the primary target at launch.</li>
 </ul>
 
@@ -137,7 +137,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Dawn of War 4 is out now on Steam. Compare Standard ($59.99) vs Commander Edition ($89.99), Blood Ravens Story Prologue, 2027 Aftermath DLC, and which to buy.",
     datePublished: "2026-08-01",
     dateModified: "2026-12-09",
-    author: "Kronus Archive Commercial Desk",
+    author: "Jerry Thomas",
     category: "Pre-order & Editions",
     readTime: "9 min read",
     keywords: [
@@ -329,7 +329,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Compare all four confirmed Dawn of War 4 factions—Space Marines, Orks, Necrons, and Adeptus Mechanicus—and find the army that fits your RTS style.",
     datePublished: "2026-08-01",
     dateModified: "2026-10-19",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "12 min read",
     keywords: ["Dawn of War 4 factions comparison", "Dawn of War 4 best faction", "Dawn of War 4 army pick guide"],
@@ -452,7 +452,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Compare Dawn of War 4's Blood Ravens and Dark Angels, including their campaign roles, commanders, Deathwing, Ravenwing, and confirmed differences.",
     datePublished: "2026-08-01",
     dateModified: "2026-08-12",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "9 min read",
     keywords: ["Dawn of War 4 Dark Angels", "Blood Ravens vs Dark Angels Dawn of War IV", "Space Marines sub-factions"],
@@ -496,8 +496,8 @@ export const blogPosts: BlogPost[] = [
 <p>Deep Silver also lists Alistair Petrie as the Lion in the English voice cast. That confirms the character's presence but not mission count, playable status, or the extent of his involvement. See the <a href="/blog/dawn-of-war-4-voice-cast-characters">voice cast and character guide</a> for the complete announced ensemble.</p>
 
 <h2 id="chapter-choice">Which Chapter should you follow?</h2>
-<div class="recommendation-box"><ul><li><strong>Follow Blood Ravens</strong> if you care most about the returning Dawn of War cast and a flexible Chapter identity.</li><li><strong>Follow Dark Angels</strong> if Deathwing resilience, Ravenwing mobility, and a more specialized shock-assault theme appeal to you.</li><li><strong>Wait for hands-on data</strong> before choosing based on competitive strength; no reliable tier list exists before launch.</li></ul></div>
-<h2>Evidence-based pre-launch verdict</h2>
+<div class="recommendation-box"><ul><li><strong>Follow Blood Ravens</strong> if you care most about the returning Dawn of War cast and a flexible Chapter identity.</li><li><strong>Follow Dark Angels</strong> if Deathwing resilience, Ravenwing mobility, and a more specialized shock-assault theme appeal to you.</li><li><strong>Check the patch direction</strong> before choosing based on competitive strength; our <a href="/blog/dawn-of-war-4-tier-list-factions-units">tier synthesis</a> explains its methodology and limits.</li></ul></div>
+<h2>Evidence-based verdict</h2>
 <p>Blood Ravens are the safer recommendation for players who want the main returning narrative and a broadly flexible identity. Dark Angels are the more distinctive choice for players already attracted to Deathwing, Ravenwing, and shock assaults. Confidence is medium because the high-level identities are official, while exact multiplayer rosters and balance remain unpublished.</p>
 <h2>What remains unconfirmed</h2>
 <ul><li>Complete Chapter-specific unit and Commander rosters.</li><li>Unit prices, statistics, production times, and tech requirements.</li><li>Whether every faction-wide unit is shared by both Chapters.</li><li>Matchup-specific strengths, counters, and competitive tier placement.</li></ul>
@@ -511,7 +511,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Complete Dawn of War 4 Space Marines guide: Chapel Barracks opening build order, four commanders, orbital reserves, Thunderhawk transport, and elite squad tips.",
     datePublished: "2026-08-02",
     dateModified: "2026-12-25",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "10 min read",
     keywords: ["Dawn of War 4 Space Marines guide", "how to play Space Marines Dawn of War 4", "Dawn of War 4 Space Marine build order", "Dawn of War 4 Space Marine units"],
@@ -596,7 +596,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Complete Dawn of War 4 Necrons guide: Canoptek Scarab opening build order, Power Matrix & Dominion economy, Resurrection Galleries, and late-game units.",
     datePublished: "2026-08-02",
     dateModified: "2026-12-25",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "10 min read",
     keywords: ["Dawn of War 4 Necrons guide", "how to play Necrons Dawn of War 4", "Dawn of War 4 Necron build order", "Necron Power Matrix Dawn of War 4"],
@@ -689,7 +689,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Optimal Noosphere building connection layouts, Skitarii opening build order, and turret overcharge node placement for Adeptus Mechanicus in Dawn of War IV.",
     datePublished: "2026-08-02",
     dateModified: "2026-08-02",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "8 min read",
     keywords: ["Adeptus Mechanicus build order Dawn of War 4", "AdMech Noosphere layout", "Noosphere network patterns"],
@@ -769,7 +769,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Master Dawn of War 4 Last Stand: 3-player co-op arena waves, 5 playable heroes, loadout & stability fixes from Day 1 Patch / Hotfix 1.0.3, and survival tips.",
     datePublished: "2026-08-02",
     dateModified: "2026-12-09",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "7 min read",
     keywords: ["Dawn of War 4 Last Stand", "Dawn of War 4 Last Stand mode", "Dawn of War 4 co-op"],
@@ -834,7 +834,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Complete Dawn of War 4 multiplayer guide: Annihilation, Domination, Maelstrom, 2-player campaign co-op, Skirmish AI limits, and 3-player Last Stand.",
     datePublished: "2026-08-01",
     dateModified: "2026-12-09",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "10 min read",
     keywords: ["Dawn of War 4 multiplayer modes", "Dawn of War 4 Last Stand mode", "Dawn of War 4 co-op campaign"],
@@ -952,7 +952,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Dawn of War 4 supports 2-player online co-op across 70+ campaign missions. See confirmed co-op rules, army pairing tips, and Steam Cloud Save guidance.",
     datePublished: "2026-08-13",
     dateModified: "2026-12-04",
-    author: "Kronus Archive Campaign Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "9 min read",
     keywords: ["Dawn of War 4 co-op campaign", "Dawn of War 4 co-op", "Dawn of War 4 campaign multiplayer"],
@@ -1035,7 +1035,7 @@ export const blogPosts: BlogPost[] = [
   <li>Whether pause, save, replay, and checkpoint behavior changes online.</li>
   <li>Whether campaign co-op requires both players to own the same premium story content.</li>
 </ul>
-<p>These omissions are not signs that the feature is missing; they are normal pre-launch details that usually appear in a dedicated showcase, review build, or support article. This guide will replace expectations with tested answers when that evidence becomes available.</p>
+<p>These omissions are not signs that the feature is missing; they are normal pre-launch details that usually appear in a dedicated showcase, review build, or support article. This guide will replace expectations with publisher-confirmed answers as official details are published.</p>
 
 <h2>Should you buy Dawn of War 4 primarily for co-op?</h2>
 <p>The confirmed foundation is substantial: a two-player campaign spanning a 70-plus-mission package, plus cooperative Skirmish and Last Stand. That is enough to treat co-op as a major part of the game rather than a small bonus. It is not enough to promise seamless guest progression or unrestricted faction combinations.</p>
@@ -1050,7 +1050,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Learn how Dawn of War 4 cover, retreat, and on-field reinforcement work, including faction exceptions and the tactical choices confirmed by developers.",
     datePublished: "2026-08-02",
     dateModified: "2026-08-02",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "6 min read",
     keywords: ["Dawn of War 4 cover", "Dawn of War 4 retreat", "Dawn of War 4 reinforcement"],
@@ -1127,7 +1127,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Dawn of War 4 Maelstrom mode uses dynamically appearing objectives. Learn its confirmed win condition, how it differs from Domination, and what remains TBA.",
     datePublished: "2026-08-02",
     dateModified: "2026-08-02",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "5 min read",
     keywords: ["Dawn of War 4 Maelstrom mode", "Dawn of War IV Maelstrom", "Dawn of War 4 multiplayer objectives"],
@@ -1204,7 +1204,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Compare Dawn of War 4's base game, free Year One updates and paid story expansions. Check Crusade timing, Commander Edition access and what remains undated.",
     datePublished: "2026-08-02",
     dateModified: "2026-10-22",
-    author: "Kronus Archive Commercial Desk",
+    author: "Jerry Thomas",
     category: "Pre-order & Editions",
     readTime: "6 min read",
     keywords: ["Dawn of War 4 DLC roadmap", "Dawn of War 4 Year One expansion", "Dawn of War 4 Crusade mode"],
@@ -1301,7 +1301,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Master Dawn of War 4 Orks: unit roles, Gretchin-to-Burna opening build order, Waaagh! energy mechanics, and Gorgutz tips for campaign and multiplayer.",
     datePublished: "2026-08-02",
     dateModified: "2026-12-25",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "8 min read",
     keywords: ["Dawn of War 4 Orks guide", "how to play Orks Dawn of War 4", "Dawn of War 4 Ork units", "Dawn of War 4 Ork build order", "Dawn of War 4 Waaagh mechanic"],
@@ -1406,7 +1406,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Master Dawn of War 4 Adeptus Mechanicus: Noosphere linked grid layouts, Datasmith opening build order, Skitarii units, Void Shields, and late-game strategy.",
     datePublished: "2026-08-02",
     dateModified: "2026-12-25",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "10 min read",
     keywords: ["Dawn of War 4 Adeptus Mechanicus guide", "how to play Adeptus Mechanicus Dawn of War 4", "Dawn of War 4 Noosphere", "Dawn of War 4 AdMech build order", "Dawn of War 4 AdMech units"],
@@ -1427,7 +1427,7 @@ export const blogPosts: BlogPost[] = [
     contentHtml: `
 <div class="official-notice-box"><strong>Quick answer:</strong> The Dawn of War 4 Adeptus Mechanicus suit players who enjoy connected bases, information tools, and ranged combined arms. Their Noosphere rewards protected expansion rather than simply building anywhere. Several units are mobile, but that does not make their base development as immediate as the Orks' expansion-focused approach.</div>
 
-<p><strong>Updated December 25, 2026 (Patch 2 Live):</strong> Adeptus Mechanicus rank <strong>A-Tier</strong> thanks to the <strong>Noosphere Network</strong> (+15% ranged damage buffs and unit production discounts) and standout artillery like the <strong>Onager Dunecrawler</strong>. For step-by-step opening timings, see our <a href="/blog/dawn-of-war-4-build-orders-all-factions">4-Faction Build Orders Guide</a> and <a href="/tools/unit-database">Unit &amp; Counter Database</a>.</p>
+<p><strong>Updated December 25, 2026 (Patch 2 Live):</strong> Adeptus Mechanicus rank <strong>A-Tier</strong> thanks to the <strong>Noosphere Network</strong> (ranged-damage buffs and unit production discounts inside the connected network; KING Art has not published the exact percentages) and standout artillery like the <strong>Onager Dunecrawler</strong>. For step-by-step opening timings, see our <a href="/blog/dawn-of-war-4-build-orders-all-factions">4-Faction Build Orders Guide</a> and <a href="/tools/unit-database">Unit &amp; Counter Database</a>.</p>
 <nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#how-to-play-admech">how to play AdMech</a> · <a href="#admech-noosphere">Noosphere</a> · <a href="#admech-planning">expansion decisions</a> · <a href="#admech-shield">shield vs cover</a> · <a href="#admech-commanders">Commanders</a> · <a href="#admech-choice">who should choose them?</a></nav>
 
 <h2 id="how-to-play-admech">How to Play Adeptus Mechanicus in Dawn of War 4 (Step-by-Step)</h2>
@@ -1526,7 +1526,7 @@ export const blogPosts: BlogPost[] = [
   <li>Test which attacks the Void Shield blocks and how enemies can damage or bypass it.</li>
   <li>Compare Potentia and Sek-Ix-23 upgrades without assuming campaign and multiplayer loadouts are identical.</li>
 </ul>
-<p>The lasting answer to “how do Adeptus Mechanicus play in Dawn of War IV?” is that they convert connected territory and information into technological power. Build the Noosphere carefully, protect its critical links, and use ranged units and specialized tools as one system. Return after launch for measured values and replay-tested openings.</p>
+<p>The lasting answer to “how do Adeptus Mechanicus play in Dawn of War IV?” is that they convert connected territory and information into technological power. Build the Noosphere carefully, protect its critical links, and use ranged units and specialized tools as one system. Exact values remain unpublished by KING Art; this guide will be updated from official notes as they appear.</p>
 `,
   },
   {
@@ -1537,7 +1537,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Learn how Dawn of War 4 Crusade mode works: the turn-based Kronus map, Action Points, Requisition, Strike Forces, Commander campaigns, and co-op before launch.",
     datePublished: "2026-08-02",
     dateModified: "2026-10-22",
-    author: "Kronus Archive Campaign Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "10 min read",
     keywords: ["Dawn of War 4 Crusade mode", "Dawn of War IV Crusade guide", "Dawn of War 4 turn-based map"],
@@ -1626,7 +1626,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 <p>Crusade’s distinguishing feature is context. Territory, Requisition, persistent force development, and a Commander objective explain why the next RTS battle matters. For individual matchmaking win conditions, see the <a href="/blog/dawn-of-war-4-multiplayer-modes-guide">multiplayer modes guide</a>.</p>
 
-<h2>What remains unconfirmed before launch</h2>
+<h2>What remains unconfirmed</h2>
 <ul>
   <li>The complete map, territory count, and how layouts vary between runs.</li>
   <li>The number of Action Points per turn and the cost of every action.</li>
@@ -1636,7 +1636,7 @@ export const blogPosts: BlogPost[] = [
   <li>Enemy strategic AI, counterattacks, diplomacy, and difficulty behavior.</li>
   <li>Detailed co-op control, saving, ownership, and matchmaking rules.</li>
 </ul>
-<p>The correct pre-launch conclusion is not that these systems are absent; it is that their details are not yet public. Once Crusade is playable, Kronus Archive will replace this list with measured values, screenshots, and repeatable campaign tests.</p>
+<p>The correct pre-launch conclusion is not that these systems are absent; it is that their details are not yet public. Once Crusade ships, Kronus Archive will update this list from the official release notes and cited reporting.</p>
 
 <h2>Launch-day Crusade test checklist</h2>
 <ol>
@@ -1658,7 +1658,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Learn how Dawn of War 4 Commanders work in multiplayer, including pre-match selection, headquarters production, custom settings, and confirmed characters.",
     datePublished: "2026-08-07",
     dateModified: "2026-08-07",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "8 min read",
     keywords: ["Dawn of War 4 Commanders", "Dawn of War IV heroes", "Dawn of War 4 Commander system"],
@@ -1721,8 +1721,8 @@ export const blogPosts: BlogPost[] = [
 <h3>Space Marine sub-factions</h3>
 <p>For Space Marines, Commander identity carries additional weight because Blood Ravens and Dark Angels operate as related Chapters within the same broader faction. Shared units preserve the Space Marine foundation, while different leaders can push the army toward a different tactical emphasis. Read the <a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines faction guide</a> for the systems both Chapters share.</p>
 
-<h2>How to choose before launch</h2>
-<p>There is not enough public balance data to recommend a best Commander. A useful pre-launch choice starts with role and faction identity rather than a tier list. Decide whether you want a Commander that supports the army’s existing strengths, covers a weakness, pressures a particular type of target, or changes how you plan the middle of the match.</p>
+<h2>How to choose</h2>
+<p>There is not enough public balance data to recommend a best Commander. A useful choice starts with role and faction identity rather than a tier list. Decide whether you want a Commander that supports the army’s existing strengths, covers a weakness, pressures a particular type of target, or changes how you plan the middle of the match.</p>
 <ol>
   <li><strong>Choose the faction first.</strong> Its economy, structures, mobility, and preservation systems affect every minute of play.</li>
   <li><strong>Identify the Commander’s confirmed role.</strong> Separate official descriptions from community assumptions.</li>
@@ -1750,7 +1750,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Complete Dawn of War 4 buildings and base building guide: compare Space Marine orbital drops, armed Ork outposts, Necron Power Matrix, and AdMech Noosphere.",
     datePublished: "2026-08-07",
     dateModified: "2026-12-09",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "9 min read",
     keywords: ["Dawn of War 4 base building", "Dawn of War 4 buildings", "Dawn of War 4 factions base mechanics"],
@@ -1842,7 +1842,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Understand Dawn of War 4 resources, Resource Points, Power, Dominion, map control, reinforcement spending, and how faction economies shape expansion.",
     datePublished: "2026-08-07",
     dateModified: "2026-08-07",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "9 min read",
     keywords: ["Dawn of War 4 resources", "Dawn of War IV Resource Points", "Dawn of War 4 map control"],
@@ -1942,7 +1942,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "See the confirmed Dawn of War 4 voice cast, including Brian Drummond as Gorgutz, Steve Blum as Cyrus, Alistair Petrie as the Lion, and every named role.",
     datePublished: "2026-08-12",
     dateModified: "2026-08-29",
-    author: "Kronus Archive Narrative Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "9 min read",
     keywords: ["Dawn of War 4 voice cast", "Dawn of War IV actors", "Dawn of War 4 characters"],
@@ -2042,7 +2042,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Optimize Dawn of War 4 on PC: best graphics settings for 60+ FPS, camera stutter & screen tearing fixes (G-Sync/FreeSync/V-Sync), and free PC Spec Checker.",
     datePublished: "2026-12-01",
     dateModified: "2026-12-27",
-    author: "Kronus Archive Tech Desk",
+    author: "Jerry Thomas",
     category: "System Specs",
     readTime: "8 min read",
     keywords: [
@@ -2175,7 +2175,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "New to Dawn of War 4? Master control groups, cover discipline, Kronus branching campaign choices, Requisition economy, and which of the 4 launch factions to pick first.",
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "9 min read",
     keywords: [
@@ -2267,13 +2267,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dawn-of-war-4-early-access-launch-guide-worth-buying",
-    title: "Dawn of War 4 Early Access: Launch State, Bugs & Verdict",
-    seoTitle: "Dawn of War 4 Early Access Review & Verdict",
-    shortTitle: "Early Access Launch State & Verdict",
-    excerpt: "Commander Edition Early Access is live ahead of the December 3 global launch. See early impressions, standout features, known bugs, and whether to buy now or wait.",
+    title: "Dawn of War 4 After Launch: State of the Game & Buying Verdict",
+    seoTitle: "Dawn of War 4 State of the Game & Buying Verdict (2027)",
+    shortTitle: "State of the Game & Buying Verdict",
+    excerpt: "Dawn of War IV launched December 3, 2026 and is on Patch 2. What the launch reviews praised, which rough edges patches have addressed, and whether Standard or Commander Edition is worth it now.",
     datePublished: "2026-12-01",
-    dateModified: "2026-12-01",
-    author: "Kronus Archive Commercial Desk",
+    dateModified: "2027-01-01",
+    author: "Jerry Thomas",
     category: "Pre-order & Editions",
     readTime: "7 min read",
     keywords: [
@@ -2282,24 +2282,24 @@ export const blogPosts: BlogPost[] = [
       "Dawn of War 4 review summary",
       "Dawn of War 4 known bugs",
     ],
-    officialStatus: "Out Now Globally (Dec 3) · Launch State & Buying Verdict",
+    officialStatus: "Out Now · Patch 2 (Dec 17) · Buying Verdict",
     sources: [
       { label: "Dawn of War IV Steam Store Page", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
       { label: "Editions & Year One Expansion Details", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed" },
     ],
     faqs: [
-      { question: "Is Dawn of War 4 Early Access a beta or the full game?", answer: "It is 3-day advance access to the full release build for Commander Edition owners (starting November 30), not a limited beta. Standard Edition unlocks globally on December 3 at 16:00 GMT." },
-      { question: "How is Dawn of War 4 being received during Early Access?", answer: "Early critical and player impressions are broadly positive, praising it as a strong return to classic Dawn of War 1 base building combined with Dawn of War 2 squad and hero depth, plus a standout Army Painter." },
-      { question: "What are the main known issues right now?", answer: "Players have noted smaller multiplayer matchmaking pools during the restricted advance-access window, occasional camera panning stutters, and a frame-rate/memory hitch on Last Stand match-result screens." },
-      { question: "Should I buy Commander Edition now or wait for December 3?", answer: "Wait 48 hours for the $59.99 Standard Edition unless you already want the 2027 Aftermath expansion, Blood Ravens Story Prologue, and soundtrack bundled in the $89.99 Commander Edition." },
+      { question: "Is Dawn of War 4 out now?", answer: "Yes. Dawn of War IV launched globally on Steam on December 3, 2026. The current build is Patch 2 (December 17, 2026), with Patch 3 reported as planned for the first week of January 2027." },
+      { question: "How was Dawn of War 4 received at launch?", answer: "Launch-period critical impressions were broadly positive, praising a return to classic Dawn of War 1 base building combined with Dawn of War 2 squad and hero depth, plus a standout Army Painter. This archive summarizes reported reception; it is not a review site and the author has not played the game." },
+      { question: "What issues have patches addressed so far?", answer: "Hotfixes and Patch 1/Patch 2 addressed stability, matchmaking and input responsiveness, Last Stand fixes, and Ork/Walker balance. See the patch tracker for the full sequence." },
+      { question: "Standard or Commander Edition?", answer: "Standard ($59.99) contains the full base game. Commander ($89.99) adds the Blood Ravens Story Prologue, the 2027 Aftermath expansion, and the soundtrack — worth it only if you want that content, since the early-access window has passed." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Launch Status (Updated Dec 2, 2026):</strong> Commander Edition advance access is live now ahead of the global Standard Edition release on <strong>December 3 at 16:00 GMT</strong>. Here is a clear, spoiler-free snapshot of what works well, what is still rough, and which edition makes sense for launch week.</div>
+<div class="official-notice-box"><strong>Updated January 1, 2027:</strong> Dawn of War IV launched globally on <strong>December 3, 2026</strong> and is currently on <strong>Patch 2 (December 17)</strong>. This page was originally written during the Commander Edition early-access window and has been revised into a post-launch summary. Kronus Archive is a research archive — the author has not played the game — so reception points below summarize cited reporting, not first-hand review.</div>
 
-<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#whats-working">what players love</a> · <a href="#known-issues">known Early Access issues</a> · <a href="#buy-or-wait">Commander vs. wait for Dec 3</a></nav>
+<nav aria-label="Article contents"><strong>In this guide:</strong> <a href="#whats-working">what reviewers praised</a> · <a href="#known-issues">launch rough edges and patch response</a> · <a href="#buy-or-wait">which edition to buy</a></nav>
 
-<h2 id="whats-working">1. What Is Working Well in Early Access</h2>
-<p>Early reviews and hands-on impressions from the November 30 advance-access rollout frame <em>Dawn of War IV</em> as a genuine course correction for the franchise after the divisive <em>Dawn of War III</em>:</p>
+<h2 id="whats-working">1. What Launch Coverage Praised</h2>
+<p>Reviews and reported impressions from the November 30 advance-access rollout and December 3 launch frame <em>Dawn of War IV</em> as a genuine course correction for the franchise after the divisive <em>Dawn of War III</em>:</p>
 <ul>
   <li><strong>True Classic RTS Return:</strong> Base building, territorial Requisition control, and large army clashes from <em>Dawn of War I</em> are back, blended cleanly with squad preservation and hero commander abilities inspired by <em>Dawn of War II</em>.</li>
   <li><strong>Four Distinct Kronus Campaigns:</strong> All four launch armies—<a href="/blog/dawn-of-war-4-space-marines-faction-guide">Space Marines</a>, <a href="/blog/dawn-of-war-4-orks-faction-guide">Orks</a>, <a href="/blog/dawn-of-war-4-necrons-faction-guide">Necrons</a>, and the series-debut <a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">Adeptus Mechanicus</a>—bring distinct economies and intertwined story perspectives.</li>
@@ -2307,14 +2307,14 @@ export const blogPosts: BlogPost[] = [
   <li><strong>Solid Baseline GPU Performance:</strong> On modern hardware meeting the <a href="/blog/dawn-of-war-4-system-requirements-speculations">official PC specs</a>, High settings hold strong frame rates even in busy prologue battles.</li>
 </ul>
 
-<h2 id="known-issues">2. Known Early Access Rough Edges (Pre-Dec 3)</h2>
-<p>Before spending extra for the final 48 hours of advance access, factor in these early launch-week caveats:</p>
+<h2 id="known-issues">2. Launch Rough Edges — and What Patches Did</h2>
+<p>These were the caveats reported during the early-access window. Since launch, Hotfix 1.0.5, Patch 1 (Dec 10) and Patch 2 (Dec 17) have addressed stability, input/matchmaking, and balance; our <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">patch tracker</a> compares each update side by side:</p>
 
 <table class="data-table">
   <thead>
     <tr>
       <th>Area</th>
-      <th>Current Early Access State</th>
+      <th>Reported at Launch</th>
       <th>Practical Impact</th>
     </tr>
   </thead>
@@ -2322,12 +2322,12 @@ export const blogPosts: BlogPost[] = [
     <tr>
       <td><strong>Online Matchmaking Pool</strong></td>
       <td>Smaller population during Commander-only window</td>
-      <td>Queue times for PvP and <a href="/blog/dawn-of-war-4-last-stand-mode-guide">Last Stand</a> will jump dramatically once Standard Edition unlocks Dec 3.</td>
+      <td>Resolved as a structural issue by the December 3 global launch; Patch 1 also improved matchmaking.</td>
     </tr>
     <tr>
       <td><strong>Last Stand Result Screen</strong></td>
       <td>Reported FPS drop / memory hitch on match end</td>
-      <td>Occasional client reload needed after long co-op sessions; hotfixes expected around global launch.</td>
+      <td>Last Stand fixes shipped in the Day 1 patch and Patch 2 (wargear after revives).</td>
     </tr>
     <tr>
       <td><strong>Camera Panning Stutters</strong></td>
@@ -2344,13 +2344,13 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="buy-or-wait">3. Should You Buy Commander Edition or Standard Edition?</h2>
 <div class="recommendation-box">
-  <h3>Launch Week Buying Verdict</h3>
+  <h3>Buying Verdict (January 2027)</h3>
   <ul>
-    <li><strong>Pick Standard Edition ($59.99 · Dec 3 at 16:00 GMT) if:</strong> You only want the base game (all 4 launch factions, full campaign, Skirmish, multiplayer, and Last Stand). Paying $30 extra purely for advance access is poor value—and you get the full global multiplayer pool plus early hotfixes on December 3.</li>
-    <li><strong>Buy Commander Edition ($89.99) now if:</strong> You already know you want the <em>Blood Ravens Story Prologue</em>, the 2027 <em>Aftermath</em> campaign expansion (with a new faction), and the digital soundtrack, making immediate play today a nice bonus on top of the DLC bundle.</li>
+    <li><strong>Pick Standard Edition ($59.99) if:</strong> You want the base game (all 4 launch factions, full campaign, Skirmish, multiplayer, and Last Stand). The early-access benefit of Commander Edition has expired.</li>
+    <li><strong>Buy Commander Edition ($89.99) if:</strong> You want the <em>Blood Ravens Story Prologue</em>, the 2027 <em>Aftermath</em> campaign expansion (with a new faction), and the digital soundtrack — that content, not access timing, is now the whole case for the $30 difference.</li>
   </ul>
 </div>
-<p>Ready to plan your download and unlock hour? Check our <a href="/blog/dawn-of-war-4-release-date-editions-early-access">global release time &amp; preload schedule</a>, review the <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">Hotfix 1.0.3 patch notes</a>, or dive straight into our <a href="/blog/dawn-of-war-4-beginners-guide-campaign-combat-tips">Dawn of War 4 beginner&apos;s guide</a>.</p>
+<p>Comparing editions in detail? See our <a href="/blog/dawn-of-war-4-release-date-editions-early-access">editions comparison</a> and the <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">full patch tracker</a>, or dive straight into our <a href="/blog/dawn-of-war-4-beginners-guide-campaign-combat-tips">Dawn of War 4 beginner&apos;s guide</a>.</p>
 `,
   },
   {
@@ -2361,7 +2361,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Full Dawn of War 4 Steam patch history through December 2026: Patch 2 (Ork & Walker rebalance, new Space Marine decals), Patch 1 (input & matchmaking), Hotfix 1.0.5, and Day 1 Patch.",
     datePublished: "2026-12-03",
     dateModified: "2026-12-20",
-    author: "Kronus Archive Tech Desk",
+    author: "Jerry Thomas",
     category: "System Specs",
     readTime: "8 min read",
     keywords: [
@@ -2377,15 +2377,26 @@ export const blogPosts: BlogPost[] = [
       { label: "Dawn of War IV Official Support & Updates", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
     ],
     faqs: [
-      { question: "What changed in Dawn of War 4 Patch 2 (December 17–18, 2026)?", answer: "Patch 2 focused on Ork and Walker unit rebalancing, general stability fixes, and expanding the Army Painter with new Space Marine decals." },
+      { question: "What changed in Dawn of War 4 Patch 2 (December 17, 2026)?", answer: "Patch 2 focused on Ork and Walker unit rebalancing, general stability fixes, and expanding the Army Painter with new Space Marine decals." },
       { question: "What did Dawn of War 4 Patch 1 (December 10) improve?", answer: "Patch 1 was the first major post-launch update, targeting RTS input responsiveness, faster online matchmaking, and broad multiplayer balance adjustments." },
       { question: "What was in Hotfix 1.0.5 (December 4)?", answer: "Hotfix 1.0.5 delivered initial faction balance tweaks—particularly for Adeptus Mechanicus and Space Marines—alongside multiplayer lobby and Army Painter fixes." },
-      { question: "Is there an official Patch 1.0.4 on Steam?", answer: "No. KING Art Games moved from Hotfix 1.0.3 (Dec 1) and the Day 1 Patch (Dec 3) to Hotfix 1.0.5 (Dec 4), Patch 1 (Dec 10), and Patch 2 (Dec 17–18). References to 1.0.4 usually refer to community Nexus Mods releases." },
+      { question: "Is there an official Patch 1.0.4 on Steam?", answer: "No. KING Art Games moved from Hotfix 1.0.3 (Dec 1) and the Day 1 Patch (Dec 3) to Hotfix 1.0.5 (Dec 4), Patch 1 (Dec 10), and Patch 2 (Dec 17). References to 1.0.4 usually refer to community Nexus Mods releases." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Updated Dec 20, 2026 — Patch 2 Live on Steam:</strong> KING Art Games has now shipped five sequential launch-month updates—<strong>Patch 2 (Dec 17–18)</strong>, <strong>Patch 1 (Dec 10)</strong>, <strong>Hotfix 1.0.5 (Dec 4)</strong>, the <strong>Day 1 Patch (Dec 3)</strong>, and <strong>Hotfix 1.0.3 (Dec 1)</strong>. See every major balance, stability, and Army Painter change below.</div>
+<div class="official-notice-box"><strong>Updated Dec 20, 2026 — Patch 2 Live on Steam:</strong> KING Art Games has now shipped five sequential launch-month updates—<strong>Patch 2 (Dec 17)</strong>, <strong>Patch 1 (Dec 10)</strong>, <strong>Hotfix 1.0.5 (Dec 4)</strong>, the <strong>Day 1 Patch (Dec 3)</strong>, and <strong>Hotfix 1.0.3 (Dec 1)</strong>. See every major balance, stability, and Army Painter change below.</div>
 
-<nav aria-label="Article contents"><strong>Jump to update:</strong> <a href="#patch-2">Patch 2 (Dec 17–18)</a> · <a href="#patch-1">Patch 1 (Dec 10)</a> · <a href="#hotfix-1-0-5">Hotfix 1.0.5 (Dec 4)</a> · <a href="#day-1-patch">Day 1 Patch (Dec 3)</a> · <a href="#hotfix-1-0-3">Hotfix 1.0.3 (Dec 1)</a></nav>
+<h2>Patch Timeline at a Glance (Archive Synthesis)</h2>
+<p>The table below is our own comparison compiled from the official notes linked in each section — it exists so readers can see the sequence without opening five announcements. Dates and focus areas are publisher-stated; the "what it means" column is labeled archive synthesis.</p>
+<table class="data-table"><thead><tr><th>Update</th><th>Date</th><th>Official focus</th><th>What it means (synthesis)</th></tr></thead><tbody>
+<tr><td>Hotfix 1.0.3</td><td>Dec 1, 2026</td><td>Steam Cloud Saves, Last Stand stability</td><td>Early-access housekeeping before global launch</td></tr>
+<tr><td>Day 1 Patch</td><td>Dec 3, 2026</td><td>Launch build, Army Painter pause, ultrawide support</td><td>The build most launch reviews describe</td></tr>
+<tr><td>Hotfix 1.0.5</td><td>Dec 4, 2026</td><td>First balance tweaks (AdMech, Space Marines), lobby fixes</td><td>First signal of KING Art's balance cadence: weekly</td></tr>
+<tr><td>Patch 1</td><td>Dec 10, 2026</td><td>Input responsiveness, matchmaking, multiplayer balance</td><td>Feel and queue quality over unit numbers</td></tr>
+<tr><td>Patch 2</td><td>Dec 17, 2026</td><td>Ork and Walker rebalancing, 100+ Painter decals, Maelstrom and settings changes</td><td>First faction-direction patch; basis for our current tier synthesis</td></tr>
+</tbody></table>
+<p>Patch 3 was reported as planned for the first week of January 2027; this tracker will be updated when official notes publish.</p>
+
+<nav aria-label="Article contents"><strong>Jump to update:</strong> <a href="#patch-2">Patch 2 (Dec 17)</a> · <a href="#patch-1">Patch 1 (Dec 10)</a> · <a href="#hotfix-1-0-5">Hotfix 1.0.5 (Dec 4)</a> · <a href="#day-1-patch">Day 1 Patch (Dec 3)</a> · <a href="#hotfix-1-0-3">Hotfix 1.0.3 (Dec 1)</a></nav>
 
 <h2 id="patch-2">1. Patch 2 Highlights (December 17–18, 2026)</h2>
 <p>The second major post-launch update zeroes in on mid-to-late-game armored walkers, Ork balance, stability, and tabletop customization:</p>
@@ -2448,7 +2459,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Proven Dawn of War 4 opening build orders for Space Marines, Orks, Necrons, and Adeptus Mechanicus—step-by-step first 5 minutes for Skirmish and multiplayer.",
     datePublished: "2026-12-09",
     dateModified: "2026-12-09",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "9 min read",
     keywords: [
@@ -2555,7 +2566,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Updated Dawn of War 4 Patch 2 tier list (Dec 2026): Space Marines, Orks, Adeptus Mechanicus, and Necrons rankings after Patch 1 & Patch 2 Ork/Walker rebalancing.",
     datePublished: "2026-12-09",
     dateModified: "2026-12-20",
-    author: "Kronus Archive Tactical Desk",
+    author: "Jerry Thomas",
     category: "Faction Mechanics",
     readTime: "8 min read",
     keywords: [
@@ -2565,7 +2576,7 @@ export const blogPosts: BlogPost[] = [
       "Dawn of War 4 strongest faction",
       "Dawn of War 4 best units",
     ],
-    officialStatus: "Updated for Patch 2 (Dec 18, 2026) · Competitive Meta Snapshot",
+    officialStatus: "Updated for Patch 2 (Dec 17, 2026) · Competitive Meta Snapshot",
     sources: [
       { label: "Dawn of War IV Official Faction Overview", publisher: "Deep Silver", href: "https://www.deepsilver.com/games/dawn-of-war-iv" },
       { label: "Dawn of War IV Steam Community & Patch Hub", publisher: "Steam", href: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" },
@@ -2577,7 +2588,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Will this tier list change after balance patches?", answer: "Yes. Early competitive meta snapshots reflect Patch 1.0 / Day 1 Patch builds and will be updated as KING Art Games releases multiplayer balance patches." },
     ],
     contentHtml: `
-<div class="official-notice-box"><strong>Updated Dec 20, 2026 (Patch 2 Meta):</strong> Rankings below incorporate Hotfix 1.0.5 (Space Marine &amp; AdMech tuning), Patch 1 (multiplayer balance &amp; input responsiveness), and <strong>Patch 2 (Dec 17–18 Ork &amp; Walker rebalancing)</strong>. See full changelog details in our <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">Patch 2 Notes Tracker</a> or search counters in our <a href="/tools/unit-database">interactive Unit &amp; Counter Database →</a></div>
+<div class="official-notice-box"><strong>Updated Dec 20, 2026 (Patch 2 Meta):</strong> Rankings below incorporate Hotfix 1.0.5 (Space Marine &amp; AdMech tuning), Patch 1 (multiplayer balance &amp; input responsiveness), and <strong>Patch 2 (Dec 17 Ork &amp; Walker rebalancing)</strong>. See full changelog details in our <a href="/blog/dawn-of-war-4-patch-notes-hotfix-1-0-3">Patch 2 Notes Tracker</a> or search counters in our <a href="/tools/unit-database">interactive Unit &amp; Counter Database →</a></div>
 
 <nav aria-label="Article contents"><strong>In this tier list:</strong> <a href="#faction-tiers">Patch 1.0 Faction Tier List</a> · <a href="#best-units">Strongest Units by Faction</a> · <a href="#team-vs-1v1">1v1 vs. 2v2–4v4 Meta</a></nav>
 
@@ -2602,7 +2613,7 @@ export const blogPosts: BlogPost[] = [
     <tr>
       <td><strong>A-Tier</strong></td>
       <td><strong>Adeptus Mechanicus</strong></td>
-      <td>Noosphere Network provides crucial +15% ranged damage buffs and unit production discounts; devastating ranged lines anchored by Onager Dunecrawlers.</td>
+      <td>Noosphere Network provides ranged-damage buffs and unit production discounts inside the connected network (exact percentages unpublished by KING Art); devastating ranged lines anchored by Onager Dunecrawlers.</td>
       <td><a href="/blog/dawn-of-war-4-adeptus-mechanicus-faction-guide">AdMech Guide →</a></td>
     </tr>
     <tr>
@@ -2624,7 +2635,7 @@ export const blogPosts: BlogPost[] = [
       <td><strong>Space Marines</strong></td>
       <td>Terminator Squad</td>
       <td>Repulsor Executioner</td>
-      <td>Primarch <strong>Lion El&apos;Jonson</strong> also headlines Supreme Commanders with a 17,500 HP pool.</td>
+      <td>Primarch <strong>Lion El&apos;Jonson</strong> also headlines the Supreme Commanders.</td>
     </tr>
     <tr>
       <td><strong>Orks</strong></td>
@@ -2636,7 +2647,7 @@ export const blogPosts: BlogPost[] = [
       <td><strong>Adeptus Mechanicus</strong></td>
       <td>Skitarii Rangers (Arquebus)</td>
       <td>Onager Dunecrawler</td>
-      <td>Keep Noosphere relays intact to maintain +15% damage and cost discounts.</td>
+      <td>Keep Noosphere relays intact to maintain the network damage buff and cost discounts.</td>
     </tr>
     <tr>
       <td><strong>Necrons</strong></td>
@@ -2665,7 +2676,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Best spoiler-free chronological order to play all 76 Dawn of War 4 campaign missions: Prologue (2), Orks (21), AdMech (23), Necrons (16), and Space Marines (14).",
     datePublished: "2026-12-09",
     dateModified: "2026-12-09",
-    author: "Kronus Archive Campaign Desk",
+    author: "Jerry Thomas",
     category: "Campaign & Co-op",
     readTime: "7 min read",
     keywords: [
@@ -2764,7 +2775,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "How big is Dawn of War 4 on PC? Official Steam storage requirement is 125 GB—see base install size, cutscene/patch headroom, SSD vs HDD impact, and free-space tips.",
     datePublished: "2026-12-27",
     dateModified: "2026-12-27",
-    author: "Kronus Archive Tech Desk",
+    author: "Jerry Thomas",
     category: "System Specs",
     readTime: "5 min read",
     keywords: [

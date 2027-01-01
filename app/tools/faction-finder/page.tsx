@@ -57,7 +57,7 @@ export default function FactionFinderPage() {
     {
       question: "Which faction is hardest to learn in Dawn of War 4?",
       answer:
-        "Adeptus Mechanicus has the highest base-planning skill ceiling because maintaining an unbroken Noosphere Network chain is critical for unit cost discounts and +15% ranged damage buffs.",
+        "Adeptus Mechanicus has the highest base-planning skill ceiling because maintaining an unbroken Noosphere Network chain is critical for unit cost discounts and ranged damage buffs.",
     },
   ];
 

@@ -177,7 +177,7 @@ export default function Home() {
               </div>
               <div>
                 <dt>Latest Patch</dt>
-                <dd>Patch 2 (Dec 18) · Cloud Saves</dd>
+                <dd>Patch 2 (Dec 17) · Cloud Saves</dd>
               </div>
             </dl>
             <a href={site.steamUrl} target="_blank" rel="noreferrer">
@@ -403,7 +403,7 @@ export default function Home() {
               Zero Fabricated Statistics.
             </h2>
             <p style={{ color: "var(--ink-muted)", fontSize: "16px", marginBottom: "24px" }}>
-              Every guide separates first-party facts from hands-on launch observations and patch-checked testing, with direct links to primary sources.
+              Every guide separates publisher-confirmed facts from our labeled synthesis and estimates, with direct links to primary sources. This is a research archive, not a player review site.
             </p>
             <Link href="/standards" className="button button-quiet" style={{ display: "inline-flex" }}>
               Review Editorial Standards →

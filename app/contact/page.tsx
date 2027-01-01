@@ -51,7 +51,7 @@ export default function ContactPage() {
               <p className="kicker">01 // Direct Contact</p>
               <h2>Email &amp; public issue tracker</h2>
               <p>
-                For editorial corrections, privacy requests, advertising inquiries, or rights notices, email the editorial desk directly at{" "}
+                For editorial corrections, privacy requests, advertising inquiries, or rights notices, email Jerry Thomas directly at{" "}
                 <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
               </p>
               <p>You can also submit public corrections and source updates through the project&apos;s GitHub issue tracker. Reports posted on GitHub are public, so use email for private inquiries.</p>

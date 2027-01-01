@@ -61,14 +61,14 @@ export default function AboutPage() {
             <article className="record-block blog-post-content">
               <p className="kicker">01 // Mission</p>
               <h2>Why this archive exists</h2>
-              <p>Game information and patch changes are often scattered across publisher posts, store listings, patch notes, interviews, and community testing. Kronus Archive turns those records into direct answers about launch timing, PC performance, factions, campaign co-op, multiplayer, and Year One updates.</p>
+              <p>Game information and patch changes are often scattered across publisher posts, store listings, patch notes, interviews, and press reporting. Kronus Archive turns those records into direct answers about launch timing, PC performance, factions, campaign co-op, multiplayer, and Year One updates.</p>
               <p>Our goal is not to repeat announcements. Each guide explains what a confirmed fact means for a player, identifies what remains uncertain, and gives a defensible estimate when waiting for perfect information would leave the reader without a useful answer.</p>
             </article>
 
             <article className="record-block blog-post-content">
               <p className="kicker">02 // Editorial Process</p>
               <h2>Research, verification, and patch tracking</h2>
-              <p>Kronus Archive is researched, structured, and reviewed by an independent editorial desk tracking Steam patch notes, publisher documentation, and live gameplay meta. Every published guide is verified against current game builds and cited primary sources.</p>
+              <p>Kronus Archive is researched and written by Jerry Thomas, an independent editor who tracks Steam patch notes, publisher documentation, and reputable reporting. To be explicit: Jerry has not played Dawn of War IV, and this is a research archive, not a player review site. Guides synthesize cited primary sources; where the archive draws its own conclusions (tier placements, comparisons, decision frameworks), that synthesis is labeled as such, and numbers the publisher has not released are not invented.</p>
               <p>When a major update such as Patch 1 or Patch 2 changes faction balance, unit matchups, or technical requirements, affected guides and interactive tools are updated with clear modification dates and version labels.</p>
             </article>
 

@@ -13,9 +13,9 @@ export const site = {
 } as const;
 
 export const editorial = {
-  name: "Kronus Archive Editorial Desk",
+  name: "Jerry Thomas",
   published: "2026-08-01",
-  modified: "2026-12-27",
+  modified: "2027-01-01",
 } as const;
 
 export type Faction = {
@@ -168,7 +168,7 @@ export const roadmap = [
 
 export const facts = [
   ["Release status", "Out now globally (Dec 3, 2026)"],
-  ["Latest patch", "Patch 2 (Dec 18) · Patch 1 · Hotfix 1.0.5"],
+  ["Latest patch", "Patch 2 (Dec 17) · Patch 1 · Hotfix 1.0.5"],
   ["Steam download", "125 GB storage · Cloud Saves live"],
   ["Platform", "Windows 11 PC (64-bit) via Steam"],
   ["Launch factions", "Space Marines, Orks, Necrons, Adeptus Mechanicus"],
@@ -201,7 +201,7 @@ export const faqs = [
   {
     question: "Is Dawn of War IV coming to PlayStation or Xbox?",
     answer:
-      "Only the Windows PC version via Steam has been officially confirmed. No PlayStation or Xbox release has been announced as of December 4, 2026.",
+      "Only the Windows PC version via Steam has been officially confirmed. No PlayStation or Xbox release had been announced as of January 1, 2027.",
   },
   {
     question: "What are the official Dawn of War 4 PC system requirements?",
