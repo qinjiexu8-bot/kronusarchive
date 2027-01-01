@@ -11,7 +11,7 @@ const VISUALS: Record<string, VisualConfig> = {
   "dawn-of-war-4-system-requirements-speculations": {
     kicker: "HARDWARE BENCHMARK DIAGRAM // OFFICIAL STEAM SPECS",
     caption:
-      "Official Steam PC requirements: Minimum vs. Recommended tiers and 125 GB SSD allocation breakdown.",
+      "Official Steam PC requirements: Minimum vs. Recommended tiers and the 125 GB storage requirement. Chart drawn by Kronus Archive from the Steam listing; no official storage breakdown has been published.",
     ariaLabel:
       "Visual chart comparing Dawn of War 4 official minimum and recommended PC system requirements including 16 GB vs 32 GB RAM and 125 GB storage.",
     svg: (
@@ -22,7 +22,7 @@ const VISUALS: Record<string, VisualConfig> = {
         </text>
         {/* Minimum Card */}
         <rect x="32" y="64" width="364" height="170" rx="6" fill="#121723" stroke="#334155" />
-        <text x="52" y="94" fill="#94a3b8" fontSize="12" fontWeight="700">MINIMUM TIER (1080P LOW-MED)</text>
+        <text x="52" y="94" fill="#94a3b8" fontSize="12" fontWeight="700">MINIMUM TIER (OFFICIAL STEAM LISTING)</text>
         <text x="52" y="124" fill="#f8fafc" fontSize="15" fontWeight="700">CPU: i5-10600K / Ryzen 5 2600X</text>
         <text x="52" y="152" fill="#f8fafc" fontSize="15" fontWeight="700">GPU: GTX 1660 / RX 5700</text>
         <text x="52" y="180" fill="#f5c039" fontSize="15" fontWeight="700">RAM: 16 GB</text>
@@ -30,34 +30,32 @@ const VISUALS: Record<string, VisualConfig> = {
         <rect x="212" y="196" width="160" height="14" rx="3" fill="#1e293b" />
         {/* Recommended Card */}
         <rect x="424" y="64" width="364" height="170" rx="6" fill="#121723" stroke="#69c7a0" />
-        <text x="444" y="94" fill="#69c7a0" fontSize="12" fontWeight="700">RECOMMENDED TIER (1080P/1440P HIGH)</text>
+        <text x="444" y="94" fill="#69c7a0" fontSize="12" fontWeight="700">RECOMMENDED TIER (OFFICIAL STEAM LISTING)</text>
         <text x="444" y="124" fill="#f8fafc" fontSize="15" fontWeight="700">CPU: i7-12700 / Ryzen 5 7600X</text>
         <text x="444" y="152" fill="#f8fafc" fontSize="15" fontWeight="700">GPU: RTX 3060 Ti / RX 9060 (8GB)</text>
-        <text x="444" y="180" fill="#69c7a0" fontSize="15" fontWeight="700">RAM: 32 GB (2× Headroom for 4v4)</text>
+        <text x="444" y="180" fill="#69c7a0" fontSize="15" fontWeight="700">RAM: 32 GB</text>
         <rect x="444" y="196" width="320" height="14" rx="3" fill="#69c7a0" />
         {/* Storage Bar */}
         <text x="32" y="268" fill="#cbd5e1" fontSize="13" fontWeight="700">
-          STORAGE FOOTPRINT: 125 GB REQUIRED (SSD STRONGLY ADVISED)
+          STORAGE FOOTPRINT: 125 GB REQUIRED (OFFICIAL STEAM LISTING)
         </text>
-        <rect x="32" y="280" width="600" height="22" rx="4" fill="#b21f2d" />
-        <text x="44" y="295" fill="#ffffff" fontSize="12" fontWeight="700">~100 GB Base Game + 4 Faction Campaigns</text>
-        <rect x="636" y="280" width="152" height="22" rx="4" fill="#d45a42" />
-        <text x="646" y="295" fill="#ffffff" fontSize="12" fontWeight="700">~25 GB Cutscenes/Patch</text>
+        <rect x="32" y="280" width="752" height="22" rx="4" fill="#b21f2d" />
+        <text x="44" y="295" fill="#ffffff" fontSize="12" fontWeight="700">125 GB available space (no official breakdown published)</text>
       </svg>
     ),
   },
 
   "dawn-of-war-4-best-pc-settings-fps-stutter-fix": {
-    kicker: "PERFORMANCE OPTIMIZATION CHART // FPS GAIN BY SETTING",
+    kicker: "PERFORMANCE SYNTHESIS CHART // REPORTED IMPACT BY SETTING (NOT BENCHMARKED)",
     caption:
-      "Relative FPS and frame-pacing recovery from lowering each graphics setting in large RTS battles.",
+      "Illustrative synthesis of cited reporting on which settings most affect FPS and frame pacing. Bar lengths are editorial estimates, not measurements — the author has not run the game.",
     ariaLabel:
-      "Horizontal bar chart showing relative FPS impact of Shadows, Effects and Particles, Environment Clutter, Post-Processing, and Textures in Dawn of War 4.",
+      "Illustrative synthesis chart (not benchmarked) ranking the reported FPS impact of Shadows, Effects and Particles, Environment Clutter, Post-Processing, and Textures in Dawn of War 4.",
     svg: (
       <svg viewBox="0 0 820 320" width="100%" height="auto" role="img">
         <rect width="820" height="320" rx="8" fill="#0b0e15" stroke="#262c3a" />
         <text x="32" y="42" fill="#f5c039" fontSize="13" fontWeight="700" letterSpacing="1.5">
-          WHERE TO RECOVER FPS FIRST (HIGHEST → LOWEST IMPACT)
+          REPORTED IMPACT ORDER (SYNTHESIS, NOT MEASURED)
         </text>
         {[
           { label: "Shadow Quality (Extreme → Medium)", pct: 86, tag: "HIGHEST GAIN", color: "#69c7a0" },
@@ -86,16 +84,16 @@ const VISUALS: Record<string, VisualConfig> = {
   },
 
   "dawn-of-war-4-factions-compared": {
-    kicker: "DOCTRINE COMPARISON MATRIX // 4 LAUNCH ARMIES",
+    kicker: "DOCTRINE COMPARISON MATRIX // 4 LAUNCH ARMIES (EDITORIAL SYNTHESIS)",
     caption:
-      "Relative playstyle profile across Space Marines, Orks, Necrons, and Adeptus Mechanicus.",
+      "Editorial synthesis of the confirmed faction doctrines — bar lengths are this archive's interpretation, not measured stats or hands-on findings.",
     ariaLabel:
       "Visual comparison chart of Dawn of War 4 launch factions comparing Beginner Friendliness, Early Aggression, Late-Game Power, and Base Complexity.",
     svg: (
       <svg viewBox="0 0 820 340" width="100%" height="auto" role="img">
         <rect width="820" height="340" rx="8" fill="#0b0e15" stroke="#262c3a" />
         <text x="32" y="40" fill="#f5c039" fontSize="13" fontWeight="700" letterSpacing="1.5">
-          4 LAUNCH FACTIONS · PLAYSTYLE PROFILE COMPARISON
+          4 LAUNCH FACTIONS · PLAYSTYLE SYNTHESIS (NOT MEASURED)
         </text>
         {[
           { name: "Space Marines", color: "#b21f2d", role: "Beginner Friendly · Elite Squads", bars: [92, 68, 76] },
@@ -129,9 +127,9 @@ const VISUALS: Record<string, VisualConfig> = {
   },
 
   "dawn-of-war-4-adeptus-mechanicus-faction-guide": {
-    kicker: "NOOSPHERE NETWORK SCHEMATIC // BASE SYNERGY DIAGRAM",
+    kicker: "ILLUSTRATIVE SCHEMATIC // EDITORIAL SYNTHESIS, NOT IN-GAME UI",
     caption:
-      "How linked Adeptus Mechanicus structures form a Noosphere grid to reduce unit production costs and empower perimeter turrets.",
+      "Illustrative diagram (archive synthesis, generic node labels — not official structure names or in-game UI): linked Adeptus Mechanicus structures form a Noosphere grid that official material says can reduce production costs and strengthen turrets.",
     ariaLabel:
       "Schematic diagram of the Adeptus Mechanicus Noosphere Network connecting a central Power Node to linked Manufactorums and overcharged perimeter turrets.",
     svg: (
@@ -149,7 +147,7 @@ const VISUALS: Record<string, VisualConfig> = {
         {/* Left Node */}
         <rect x="44" y="122" width="170" height="86" rx="6" fill="#121723" stroke="#d45a42" />
         <text x="60" y="152" fill="#f5c039" fontSize="11" fontWeight="700">01 // POWER CORE</text>
-        <text x="60" y="175" fill="#ffffff" fontSize="15" fontWeight="700">Cog Generator</text>
+        <text x="60" y="175" fill="#ffffff" fontSize="15" fontWeight="700">Power Structure</text>
         <text x="60" y="195" fill="#94a3b8" fontSize="11">Initializes Noosphere Aura</text>
         {/* Center Node */}
         <rect x="325" y="122" width="170" height="86" rx="6" fill="#121723" stroke="#38bdf8" />
@@ -164,7 +162,7 @@ const VISUALS: Record<string, VisualConfig> = {
         {/* Right Bottom Node */}
         <rect x="590" y="186" width="194" height="78" rx="6" fill="#121723" stroke="#f5c039" />
         <text x="606" y="214" fill="#f5c039" fontSize="11" fontWeight="700">04 // EXPANSION NODE</text>
-        <text x="606" y="236" fill="#ffffff" fontSize="14" fontWeight="700">Forward Relay Chain</text>
+        <text x="606" y="236" fill="#ffffff" fontSize="14" fontWeight="700">Forward Linked Structure</text>
         <text x="606" y="253" fill="#94a3b8" fontSize="11">Extends Grid to Map Nodes</text>
       </svg>
     ),
@@ -255,7 +253,7 @@ export const ARTICLE_SCREENSHOTS: Record<string, ScreenshotConfig> = {
   "dawn-of-war-4-build-orders-all-factions": {
     src: "/images/dow4/screen-3.jpg",
     alt: "Top-down RTS battlefield in Dawn of War IV showing Space Marines Repulsors engaging Necron Canoptek Doomstalkers and Power Matrix structures",
-    caption: "Live top-down RTS clash: Space Marine Repulsors and Dreadnought pressing Necron Doomstalkers and Power Matrix pylons. Image credit: KING Art Games / Deep Silver (Steam).",
+    caption: "Official screenshot of a top-down RTS clash: Space Marine Repulsors and Dreadnought pressing Necron Doomstalkers and Power Matrix pylons. Image credit: KING Art Games / Deep Silver (Steam).",
   },
   "dawn-of-war-4-necrons-faction-guide": {
     src: "/images/dow4/screen-4.jpg",
@@ -274,8 +272,8 @@ export const ARTICLE_SCREENSHOTS: Record<string, ScreenshotConfig> = {
   },
   "dawn-of-war-4-tier-list-factions-units": {
     src: "/images/dow4/screen-1.jpg",
-    alt: "S-Tier Space Marines army featuring Invictor Warsuit and Repulsor Executioner in Dawn of War IV Patch 1.0",
-    caption: "Patch 1.0 S-Tier Space Marines core: Invictor Warsuit and Repulsor Executioner tanks backed by Intercessors. Image credit: KING Art Games / Deep Silver (Steam).",
+    alt: "Official Dawn of War IV screenshot of Space Marines with an Invictor Warsuit and Repulsor Executioner tanks",
+    caption: "Invictor Warsuit and Repulsor Executioner tanks backed by Intercessors — units this archive's synthesis rates S-Tier on a Patch 1.0 baseline (Patch 2, December 17, rebalanced Ork and Walker units). Image credit: KING Art Games / Deep Silver (Steam).",
   },
   "dawn-of-war-4-multiplayer-modes-guide": {
     src: "/images/dow4/screen-3.jpg",

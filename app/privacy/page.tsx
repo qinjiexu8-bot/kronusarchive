@@ -28,7 +28,7 @@ export default function PrivacyPage() {
               Privacy Policy.
             </h1>
             <p style={{ color: "var(--ink-muted)", fontSize: "18px" }}>
-              Last updated: November 25, 2026. Transparency regarding analytics, advertising, cookies, and data processing.
+              Last updated: January 1, 2027. Transparency regarding analytics, advertising, cookies, and data processing.
             </p>
           </div>
         </section>
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
                 Information We Process
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                {site.name} is a static, source-checked reference field guide. We do not require account registration, login credentials, or user passwords. We do not collect Personally Identifiable Information (PII) such as full names, residential addresses, or billing data.
+                {site.name} is a static, source-checked reference field guide operated by Jerry Thomas. We do not require account registration, login credentials, or user passwords. We do not collect Personally Identifiable Information (PII) such as full names, residential addresses, or billing data.
               </p>
             </article>
 
@@ -110,7 +110,9 @@ export default function PrivacyPage() {
                 Privacy Questions &amp; Requests
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                To raise a privacy question or report information that should not appear on this site, use the public process described on our <Link href="/contact" style={{ color: "var(--accent-gold)" }}>Contact &amp; Corrections</Link> page. Do not post sensitive personal information in a public issue.
+                To raise a privacy question or report information that should not appear on this site, email Jerry Thomas at{" "}
+                <a href="mailto:contact@kronusarchive.com" style={{ color: "var(--accent-gold)" }}>contact@kronusarchive.com</a>{" "}
+                or use the process described on the <Link href="/contact" style={{ color: "var(--accent-gold)" }}>Contact &amp; Corrections</Link> page. Do not post sensitive personal information in a public issue.
               </p>
             </article>
           </div>

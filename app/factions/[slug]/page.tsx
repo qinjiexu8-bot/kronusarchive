@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { factions, getFaction, site } from "@/lib/site-data";
+import { editorial, factions, getFaction, site } from "@/lib/site-data";
 
 type FactionPageProps = {
   params: Promise<{ slug: string }>;
@@ -32,13 +32,9 @@ export async function generateMetadata({
 
   return {
     title: `Dawn of War 4 ${faction.name} Faction Guide`,
-    description: `Learn how the ${faction.name} faction plays in Dawn of War IV, including confirmed mechanics, campaign details and launch strategy topics.`,
+    description: `Dawn of War IV ${faction.name} record: confirmed mechanics and campaign details from official sources, plus this archive's labeled who-should-pick synthesis.`,
     alternates: {
       canonical: `/factions/${faction.slug}`,
-    },
-    robots: {
-      index: false,
-      follow: true,
     },
   };
 }
@@ -91,11 +87,12 @@ export default async function FactionPage({ params }: FactionPageProps) {
     "@type": "Article",
     headline: `Dawn of War 4 ${faction.name} Faction Guide`,
     description: faction.summary,
-    datePublished: "2026-08-01",
-    dateModified: "2026-08-01",
+    datePublished: editorial.published,
+    dateModified: editorial.modified,
     author: {
-      "@type": "Organization",
-      name: "Jerry Thomas",
+      "@type": "Person",
+      name: editorial.name,
+      url: `${site.url}/about`,
     },
     publisher: {
       "@type": "Organization",
@@ -156,11 +153,11 @@ export default async function FactionPage({ params }: FactionPageProps) {
             <p>{faction.doctrine}</p>
             <div className="status-row">
               <span>Record status</span>
-              <span>Pre-launch verified</span>
+              <span>Source-checked · research archive</span>
             </div>
             <div className="status-row">
               <span>Last reviewed</span>
-              <span>12 Aug 2026</span>
+              <span>1 Jan 2027</span>
             </div>
           </aside>
 
@@ -179,17 +176,30 @@ export default async function FactionPage({ params }: FactionPageProps) {
             </article>
 
             <article className="record-block">
-              <p className="kicker">Launch verification queue</p>
-              <h2>What we will test.</h2>
+              <p className="kicker">Editorial synthesis</p>
+              <h2>Who should pick {faction.name}?</h2>
               <p>
-                These topics need live-game data. They remain clearly marked as
-                pending until a game version, method, and verification date can
-                be attached.
+                The summary below is this archive&apos;s synthesis from the
+                confirmed facts above — the author has not played the game,
+                so it is a decision aid, not a hands-on verdict.
+              </p>
+              <p>{faction.whoShouldPick}</p>
+              <p>{faction.considerInstead}</p>
+            </article>
+
+            <article className="record-block">
+              <p className="kicker">Open questions</p>
+              <h2>What remains unpublished.</h2>
+              <p>
+                The publisher has not released rules or numbers for the
+                topics below, so this archive does not publish figures for
+                them. They are tracked in official patch notes and updated
+                here only when a primary source states them.
               </p>
               <div className="pending-list">
-                {faction.verifyAtLaunch.map((item) => (
+                {faction.unpublished.map((item) => (
                   <div key={item}>
-                    ▧ Pending <span aria-hidden="true">{"//"}</span> {item}
+                    ▧ Unpublished <span aria-hidden="true">{"//"}</span> {item}
                   </div>
                 ))}
               </div>
@@ -200,8 +210,8 @@ export default async function FactionPage({ params }: FactionPageProps) {
               <h2>Continue the record.</h2>
               <p>
                 Continue to the complete source-checked faction guide for
-                mechanics, units, strategic interpretation, FAQs, and launch
-                verification priorities.
+                mechanics, units, labeled strategic synthesis, FAQs, and the
+                open questions still tracked in official notes.
               </p>
               <div className="hero-actions">
                 <Link

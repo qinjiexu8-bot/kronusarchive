@@ -8,7 +8,7 @@ import { site } from "@/lib/site-data";
 export const metadata: Metadata = {
   title: "Dawn of War 4 Unit & Counter Database (All 4 Factions)",
   description:
-    "Search and filter Dawn of War IV units across Space Marines, Orks, Necrons, and Adeptus Mechanicus—see Patch 1.0 tiers, strengths, and hard counters.",
+    "Search and filter Dawn of War IV units across Space Marines, Orks, Necrons, and Adeptus Mechanicus—see labeled synthesis tiers (Patch 1.0 baseline), strengths, and counters.",
   alternates: { canonical: "/tools/unit-database" },
 };
 
@@ -21,7 +21,7 @@ export default function UnitDatabasePage() {
     applicationCategory: "GameApplication",
     operatingSystem: "Any",
     description:
-      "Searchable unit roster, Patch 1.0 tier ratings, and counter lookup tool for all four launch factions in Warhammer 40,000: Dawn of War IV.",
+      "Searchable unit roster with labeled synthesis tier ratings (Patch 1.0 baseline) and counter lookup for all four launch factions in Warhammer 40,000: Dawn of War IV.",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -45,9 +45,9 @@ export default function UnitDatabasePage() {
 
   const faqs = [
     {
-      question: "Which Dawn of War 4 units are S-Tier in Patch 2?",
+      question: "Which Dawn of War 4 units does this archive rate S-Tier?",
       answer:
-        "Standout S-Tier units include the Space Marine Terminator Squad, Invictor Tactical Warsuit, Repulsor Executioner, Ork Gorkanaut, Adeptus Mechanicus Onager Dunecrawler, and Necron Canoptek Doomstalker and Monolith.",
+        "In this archive's labeled synthesis (Patch 1.0 baseline, not hands-on testing), S-Tier units include the Space Marine Terminator Squad, Invictor Tactical Warsuit, Repulsor Executioner, Ork Gorkanaut, Adeptus Mechanicus Onager Dunecrawler, and Necron Canoptek Doomstalker and Monolith. Patch 2 (December 17, 2026) rebalanced Ork and Walker units, so treat those placements as provisional until official notes support a revision.",
     },
     {
       question: "What counters heavy vehicles and walkers in Dawn of War 4?",
@@ -57,12 +57,12 @@ export default function UnitDatabasePage() {
     {
       question: "What are the best early-game Ork units?",
       answer:
-        "Open with Gretchin for rapid Waaagh! Tower sprawl, followed by Slugga/Boyz Mobs and Burna Boyz to melt entrenched cover squads and snowball early map control.",
+        "Cited launch guides commonly open with Gretchin for Waaagh! Tower expansion, followed by Slugga/Boyz Mobs and Burna Boyz against entrenched cover squads. This is reported synthesis, not a tested build order from this archive.",
     },
     {
       question: "Did Patch 2 rebalance Ork and Walker units?",
       answer:
-        "Yes. Released December 17–18, 2026, Patch 2 specifically rebalanced Ork forces and armored Walkers across factions alongside stability improvements and new Space Marine Army Painter decals.",
+        "Yes. Released December 17, 2026, Patch 2 specifically rebalanced Ork forces and armored Walkers across factions alongside stability improvements and new Space Marine Army Painter decals.",
     },
   ];
 
@@ -102,7 +102,7 @@ export default function UnitDatabasePage() {
               <span>Unit Database</span>
             </div>
             <p className="kicker">
-              Interactive Utility <span aria-hidden="true">{"//"}</span> Patch 1.0 Roster &amp; Counters
+              Interactive Utility <span aria-hidden="true">{"//"}</span> Roster &amp; Counters · Synthesis Tiers
             </p>
             <h1
               style={{
@@ -116,7 +116,7 @@ export default function UnitDatabasePage() {
               Dawn of War 4 Unit &amp; Counter Database.
             </h1>
             <p style={{ color: "var(--ink-muted)", fontSize: "18px", maxWidth: "760px" }}>
-              Filter key units across Space Marines, Orks, Necrons, and Adeptus Mechanicus by battlefield role to check Patch 1.0 meta tiers, strengths, and counterplay.
+              Filter key units across Space Marines, Orks, Necrons, and Adeptus Mechanicus by battlefield role. Tier labels are this archive’s labeled synthesis on a Patch 1.0 baseline — the author has not played the game, and Patch 2 (December 17) rebalanced Ork and Walker units.
             </p>
           </div>
         </section>

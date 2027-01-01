@@ -49,7 +49,7 @@ export default function TermsPage() {
                 Independent Reference Archive
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                {site.name} is an independent, unofficial player reference and field guide created to track announced details for <em>Warhammer 40,000: Dawn of War IV</em>. Content is provided for informational and educational purposes. The site may display third-party advertising to support its operation; advertising does not imply endorsement by a game developer, publisher, platform, or rights holder.
+                {site.name} is an independent, unofficial research archive and field guide for <em>Warhammer 40,000: Dawn of War IV</em>, researched and written by Jerry Thomas, who has not played the game. Content is provided for informational and educational purposes. The site may display third-party advertising to support its operation; advertising does not imply endorsement by a game developer, publisher, platform, or rights holder.
               </p>
             </article>
 
@@ -69,7 +69,7 @@ export default function TermsPage() {
                 Game &amp; Patch Information Accuracy
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                While we strive for 100% verification against primary sources and live game builds, video game details, balance values, release schedules, and mechanical specs are subject to change through patches and expansions from KING Art Games and Deep Silver. All information is provided &quot;as is&quot; without warranty of any kind.
+                Content is checked against primary sources and cited reporting, and editorial synthesis is labeled as such; it is not hands-on testing. Video game details, balance values, release schedules, and mechanical specs are subject to change through patches and expansions from KING Art Games and Deep Silver. All information is provided &quot;as is&quot; without warranty of any kind.
               </p>
             </article>
 

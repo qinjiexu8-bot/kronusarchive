@@ -57,12 +57,12 @@ export default function PcSpecCheckerPage() {
     {
       question: "Does Dawn of War 4 work on Windows 10 or Steam Deck?",
       answer:
-        "Windows 11 (64-bit) is the official Steam target for both tiers, though players report Windows 10 compatibility with current DirectX 12 drivers. Valve currently lists SteamOS as Unsupported out of the box, while Linux Proton runs with minor shader-compilation hitches.",
+        "Windows 11 (64-bit) is the official Steam target for both tiers. Windows 10 and Linux/Proton are not officially supported; player reports describe them working with current DirectX 12 drivers, but this archive has not tested them. Valve lists SteamOS as Unsupported out of the box.",
     },
     {
       question: "Which graphics setting gives the biggest FPS boost in Dawn of War 4?",
       answer:
-        "Lowering Shadow Quality and Effects/Particles to Medium plus capping frame rate externally in NVIDIA Control Panel or AMD Adrenalin recovers the most FPS and eliminates camera panning micro-stutters.",
+        "In this archive's synthesis from cited reporting — not our own benchmarks, as the author has not run the game — lowering Shadow Quality and Effects/Particles to Medium and capping frame rate in the GPU driver are the most commonly reported FPS and frame-pacing improvements.",
     },
   ];
 
@@ -116,7 +116,7 @@ export default function PcSpecCheckerPage() {
               Can My PC Run Dawn of War 4?
             </h1>
             <p style={{ color: "var(--ink-muted)", fontSize: "18px", maxWidth: "740px" }}>
-              Select your hardware below to compare against the official Steam requirements (Windows 11 64-bit, 16 GB minimum / 32 GB recommended RAM, 125 GB storage) and generate tailored launch graphics settings.
+              Select your hardware below to compare against the official Steam requirements (Windows 11 64-bit, 16 GB minimum / 32 GB recommended RAM, 125 GB storage) and generate suggested starting graphics settings (labeled synthesis, not measured benchmarks).
             </p>
           </div>
         </section>

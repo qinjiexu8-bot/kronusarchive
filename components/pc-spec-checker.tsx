@@ -53,7 +53,7 @@ export function PcSpecChecker() {
 
     if (storage === "hdd") {
       warnings.push(
-        "Mechanical HDD detected: Dawn of War IV requires 125 GB and streams unit/Sync Kill assets dynamically. Installing on an HDD will cause severe loading and camera pan stutters."
+        "Mechanical HDD selected: Dawn of War IV needs 125 GB of storage. An SSD is the safer install target for loading times; this archive has not benchmarked HDD performance."
       );
     }
 
@@ -63,7 +63,7 @@ export function PcSpecChecker() {
       );
     } else if (os === "linux") {
       warnings.push(
-        "Valve lists Dawn of War IV as SteamOS Unsupported out of the box. Linux Proton runs the game for many testers, though minor initial shader-compilation hitches occur."
+        "Valve lists Dawn of War IV as SteamOS Unsupported out of the box. Player reports describe Linux Proton working with minor shader-compilation hitches; this archive has not tested it."
       );
     }
 
@@ -228,7 +228,7 @@ export function PcSpecChecker() {
           {result.headline}
         </h2>
         <p style={{ color: "var(--ink-muted)", fontSize: "16px", marginBottom: "20px" }}>
-          Estimated Planning Band: <strong style={{ color: "var(--ink)" }}>{result.expectedFps}</strong>
+          Estimated planning band (synthesis from the official spec tiers, not a measured benchmark — the author has not run the game): <strong style={{ color: "var(--ink)" }}>{result.expectedFps}</strong>
         </p>
 
         {result.warnings.length > 0 && (
@@ -253,13 +253,13 @@ export function PcSpecChecker() {
             marginBottom: "12px",
           }}
         >
-          Tailored In-Game Graphics Settings
+          Suggested Starting Graphics Settings (Synthesis)
         </h3>
         <table className="data-table">
           <thead>
             <tr>
               <th>Setting</th>
-              <th>Recommended for Your PC</th>
+              <th>Suggested starting point</th>
             </tr>
           </thead>
           <tbody>

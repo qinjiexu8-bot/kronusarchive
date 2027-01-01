@@ -89,7 +89,7 @@ const UNITS: UnitEntry[] = [
     specialty: "Anti-Armor",
     tier: "S",
     accent: "#b21f2d",
-    strengths: "Fast mid-game walker power spike popular in aggressive Chapel-to-Warsuit build orders.",
+    strengths: "Fast mid-game walker power spike featured in cited aggressive build orders.",
     counters: "Focus down with early anti-tank lances, Skitarii Arquebuses, or Doomstalkers.",
     guideHref: "/blog/dawn-of-war-4-build-orders-all-factions",
   },
@@ -101,7 +101,7 @@ const UNITS: UnitEntry[] = [
     specialty: "Siege",
     tier: "S",
     accent: "#b21f2d",
-    strengths: "Top-tier Patch 1.0 elite infantry with massive armor, melee punch, and heavy shooting.",
+    strengths: "Elite infantry rated S-Tier in this archive's Patch 1.0-baseline synthesis for its armor, melee punch, and heavy shooting.",
     counters: "High cost; focus down with dedicated anti-armor plasma, lances, or Doomstalkers.",
     guideHref: "/blog/dawn-of-war-4-space-marines-faction-guide",
   },
@@ -233,7 +233,7 @@ const UNITS: UnitEntry[] = [
     specialty: "Support",
     tier: "A",
     accent: "#69c7a0",
-    strengths: "Fast 0:20 opener unit for early scouting, point harassment, and buying Power Matrix time.",
+    strengths: "Fast early unit used in cited guides for scouting, point harassment, and buying Power Matrix time.",
     counters: "Low durability in sustained gunfights; use for harassment rather than frontline brawls.",
     guideHref: "/blog/dawn-of-war-4-necrons-faction-guide",
   },
@@ -417,6 +417,14 @@ export function UnitDatabase() {
 
   return (
     <div style={{ display: "grid", gap: "24px" }}>
+      <p style={{ color: "var(--ink-muted)", fontSize: "14px", margin: 0 }}>
+        <strong style={{ color: "var(--accent-gold)" }}>Synthesis, not testing:</strong>{" "}
+        S/A/B tier labels, strengths, and counters below are this archive&apos;s
+        editorial synthesis from official unit descriptions and cited reporting
+        on a Patch 1.0 baseline. The author has not played the game, and
+        Patch 2 (December 17, 2026) rebalanced Ork and Walker units, so those
+        placements are provisional.
+      </p>
       <div className="record-block" style={{ display: "grid", gap: "16px" }}>
         <input
           type="search"

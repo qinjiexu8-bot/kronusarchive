@@ -59,7 +59,7 @@ export default function CopyrightPage() {
                 Deep Silver &amp; KING Art Games
               </h2>
               <p style={{ color: "var(--ink-muted)", lineHeight: 1.7 }}>
-                *Warhammer 40,000: Dawn of War IV* is published by <strong>Deep Silver</strong> (a division of PLAION) and developed by <strong>KING Art Games</strong> under license from Games Workshop. PC digital distribution marks belong to Valve Corporation (Steam).
+                <em>Warhammer 40,000: Dawn of War IV</em> is published by <strong>Deep Silver</strong> (a division of PLAION) and developed by <strong>KING Art Games</strong> under license from Games Workshop. PC digital distribution marks belong to Valve Corporation (Steam).
               </p>
             </article>
 
@@ -69,7 +69,7 @@ export default function CopyrightPage() {
                 Independent Commentary &amp; Advertising
               </h2>
               <p style={{ color: "var(--ink-muted)", lineHeight: 1.7 }}>
-                {site.name} publishes original commentary, research summaries, comparisons, and player guidance. It does not sell third-party game assets or place editorial content behind a paywall. The site may display third-party advertising; advertisements are operational funding and do not indicate sponsorship, licensing, or endorsement by Games Workshop or any other rights holder.
+                {site.name} publishes original commentary, research summaries, comparisons, and player guidance written by Jerry Thomas. It does not sell third-party game assets or place editorial content behind a paywall. The site may display third-party advertising; advertisements are operational funding and do not indicate sponsorship, licensing, or endorsement by Games Workshop or any other rights holder.
               </p>
             </article>
 
@@ -79,7 +79,9 @@ export default function CopyrightPage() {
                 Report a Rights Concern
               </h2>
               <p style={{ color: "var(--ink-muted)", lineHeight: 1.7 }}>
-                Rights holders can identify an affected URL and the material at issue through our <Link href="/contact" style={{ color: "var(--accent-gold)" }}>Contact &amp; Corrections</Link> process. Valid concerns will be reviewed promptly.
+                Rights holders can identify an affected URL and the material at issue by emailing{" "}
+                <a href="mailto:contact@kronusarchive.com" style={{ color: "var(--accent-gold)" }}>contact@kronusarchive.com</a>{" "}
+                or through the <Link href="/contact" style={{ color: "var(--accent-gold)" }}>Contact &amp; Corrections</Link> process. Valid concerns will be reviewed promptly.
               </p>
             </article>
           </div>

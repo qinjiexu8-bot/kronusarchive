@@ -16,9 +16,9 @@ import {
 } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "Dawn of War 4 Guide: Patch 2 Tier List, Build Orders & Specs",
+  title: "Dawn of War 4 Guide: Tier List Synthesis, Build Orders & Specs",
   description:
-    "Dawn of War 4 Patch 2 is live on Steam. Explore our updated Patch 2 Tier List, 4-faction build orders, interactive Unit Database, PC Spec Checker, and 76-mission campaign order.",
+    "Dawn of War 4 Patch 2 (December 17) is live on Steam. Explore the archive's labeled tier-list synthesis, 4-faction guides, interactive Unit Database, PC Spec Checker, and campaign order.",
   alternates: {
     canonical: "/",
   },
@@ -129,7 +129,7 @@ export default function Home() {
             <div className="signal-line">
               <span className="live-dot" />
               COMMUNICATION LINK ONLINE
-              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>OUT NOW · PATCH 2 LIVE (DEC 18)</span>
+              <span style={{ color: "var(--ink-muted)", opacity: 0.8 }}>OUT NOW · PATCH 2 LIVE (DEC 17)</span>
             </div>
             <p className="kicker">
               BATTLEFIELD INTELLIGENCE ARCHIVE <span aria-hidden="true">{"//"}</span> KRONUS SECTOR
@@ -139,7 +139,7 @@ export default function Home() {
               <span>FIELD GUIDE &amp; MATRIX</span>
             </h1>
             <p className="hero-lede">
-              An independent, source-led intelligence field guide for the December 3 global launch—covering
+              An independent, source-led research archive covering the game since its December 3 global launch—
               PC performance settings, beginner tactics, four playable factions, 70+ campaign missions, and Year One updates.
             </p>
             <div className="hero-actions">
@@ -203,7 +203,7 @@ export default function Home() {
             </p>
             <h2>Dawn of War IV Overview.</h2>
             <p>
-              Verified launch intelligence compiled from Warhammer Community, Deep Silver, Steam, and Early Access testing.
+              Source-checked intelligence compiled from Warhammer Community, Deep Silver, Steam patch notes, and cited reporting. The author has not played the game; synthesis is labeled as such.
             </p>
           </div>
           <dl className="fact-grid">
@@ -216,7 +216,7 @@ export default function Home() {
           </dl>
           <p className="update-note">
             <span>Last Reviewed:</span> {lastReviewedLabel}
-            <span style={{ marginLeft: "auto" }}><span>Evidence Protocol:</span> First-Party Verified</span>
+            <span style={{ marginLeft: "auto" }}><span>Evidence Protocol:</span> Primary sources cited · synthesis labeled</span>
           </p>
         </section>
 
@@ -227,7 +227,7 @@ export default function Home() {
             </p>
             <h2 id="latest-briefings-title">What Changed &amp; What to Know.</h2>
             <p>
-              Dawn of War IV is out now worldwide alongside the December 3 Day 1 Patch. Start with the full patch notes, PC performance fixes, and essential beginner combat tips.
+              Dawn of War IV launched December 3, 2026; Patch 2 (December 17) is the latest balance update. Start with the patch notes, PC performance fixes, and essential beginner combat tips.
             </p>
           </div>
           <div className="faction-grid">
@@ -297,7 +297,7 @@ export default function Home() {
               <span className="card-index">UTILITY 03 · ROSTER</span>
               <h3 style={{ marginTop: "16px" }}>Unit &amp; Counter Database</h3>
               <p style={{ textTransform: "none", letterSpacing: "normal", fontWeight: 400 }}>
-                Filter standout Patch 1.0 units across all 4 factions by battlefield role to check strengths and hard counters.
+                Filter standout units across all 4 factions by battlefield role. Tier labels are this archive's labeled synthesis (Patch 1.0 baseline), not measured results.
               </p>
               <span className="open-record">Browse Units DB ↗</span>
             </Link>
@@ -318,7 +318,7 @@ export default function Home() {
             {factions.map((faction, index) => (
               <Link
                 className="faction-card"
-                href={factionGuideRoutes[faction.slug] ?? `/factions/${faction.slug}`}
+                href={`/factions/${faction.slug}`}
                 key={faction.slug}
                 style={{ "--faction": faction.accent } as React.CSSProperties}
               >

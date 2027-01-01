@@ -47,17 +47,17 @@ export default function FactionFinderPage() {
     {
       question: "Which Dawn of War 4 faction is best for beginners?",
       answer:
-        "Space Marines are the most beginner-friendly launch army thanks to durable elite squads, Armour of Contempt damage absorption, and straightforward base building with no builder-unit micro.",
+        "In this archive's synthesis from the confirmed faction identities, Space Marines are the most beginner-friendly launch army: durable elite squads and a doctrine built on preserving them rather than replacing cheap units. The author has not played the game, so this is a decision aid, not a hands-on verdict.",
     },
     {
       question: "Which faction is strongest in Dawn of War 4 Patch 2?",
       answer:
-        "Space Marines remain top-tier in fast 1v1 openings, while Orks and Adeptus Mechanicus hold strong A-Tier spots and Necrons shine heavily in 2v2–4v4 late-game team matches.",
+        "This archive does not publish a measured Patch 2 power ranking — the author has not played the game and no official win-rate data has been released. Our labeled synthesis rates Space Marines strongest for fast 1v1 openings, Orks and Adeptus Mechanicus close behind, and Necrons best suited to late-game team matches; treat that as interpretation of the confirmed doctrines, not results data.",
     },
     {
       question: "Which faction is hardest to learn in Dawn of War 4?",
       answer:
-        "Adeptus Mechanicus has the highest base-planning skill ceiling because maintaining an unbroken Noosphere Network chain is critical for unit cost discounts and ranged damage buffs.",
+        "In this archive's synthesis, Adeptus Mechanicus has the highest base-planning skill ceiling because its confirmed Noosphere mechanic rewards keeping production buildings linked for unit cost discounts and stronger defensive turrets.",
     },
   ];
 

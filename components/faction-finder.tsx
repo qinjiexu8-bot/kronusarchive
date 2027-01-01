@@ -53,7 +53,7 @@ const QUESTIONS: Question[] = [
       },
       {
         label: "Cheap forward expansion everywhere",
-        detail: "Drop armed huts and push territory aggressively across the map.",
+        detail: "Expand forward and push territory aggressively across the map.",
         weights: { "space-marines": 0, orks: 3, necrons: 1, "adeptus-mechanicus": 1 },
       },
       {
@@ -311,6 +311,11 @@ export function FactionFinder() {
           ))}
         </div>
 
+        <p style={{ color: "var(--ink-muted)", fontSize: "13px", marginBottom: "20px" }}>
+          Match percentages are this quiz&apos;s own scoring of your answers
+          against the confirmed faction doctrines — editorial synthesis, not
+          win rates or hands-on testing.
+        </p>
         <div className="hero-actions">
           <Link href={top.guideHref} className="button button-primary">
             Read {top.name} Playbook ↗

@@ -27,7 +27,11 @@ export type Faction = {
   doctrine: string;
   accent: string;
   confirmed: string[];
-  verifyAtLaunch: string[];
+  /** Topics the publisher has not published rules/numbers for; tracked in official notes, not tested here. */
+  unpublished: string[];
+  /** Labeled editorial synthesis derived from the confirmed facts above — not hands-on findings. */
+  whoShouldPick: string;
+  considerInstead: string;
 };
 
 export const factions: Faction[] = [
@@ -47,12 +51,16 @@ export const factions: Faction[] = [
       "Dedicated faction campaign within the wider Kronus narrative",
       "Unique commanders, units, buildings, and mechanics",
     ],
-    verifyAtLaunch: [
+    unpublished: [
       "Opening build orders",
       "Squad upgrade breakpoints",
       "Commander matchups",
       "Dark Angels roster differences",
     ],
+    whoShouldPick:
+      "Pick Space Marines if you want the headline campaign (Blood Ravens, with Dark Angels as a playable sub-faction) and, per the confirmed doctrine, a smaller elite force that rewards preserving durable squads over replacing cheap ones.",
+    considerInstead:
+      "If you would rather trade units freely or build your economy around a network mechanic, the Orks or Adeptus Mechanicus fit that confirmed identity better.",
   },
   {
     slug: "orks",
@@ -70,12 +78,16 @@ export const factions: Faction[] = [
       "Faction-specific commanders and economy",
       "Expanded cinematic Sync Kill system",
     ],
-    verifyAtLaunch: [
+    unpublished: [
       "Waaagh! thresholds",
       "Economy scaling",
       "Early rush timings",
       "Vehicle transition routes",
     ],
+    whoShouldPick:
+      "Pick Orks if large armies, classic base construction, and momentum appeal to you — the confirmed identity is numbers and aggression, with a dedicated campaign and faction-specific economy.",
+    considerInstead:
+      "If losing squads frustrates you, a durable elite force (Space Marines) or a reanimation-focused one (Necrons) matches the published doctrine better.",
   },
   {
     slug: "necrons",
@@ -93,12 +105,16 @@ export const factions: Faction[] = [
       "Dedicated campaign and commander roster",
       "Monolith and Canoptek units shown in official gameplay",
     ],
-    verifyAtLaunch: [
+    unpublished: [
       "Reanimation rules",
       "Power curve by tech tier",
       "Optimal structure placement",
       "Anti-vehicle counters",
     ],
+    whoShouldPick:
+      "Pick Necrons if durability and attrition appeal to you: reanimation and structures that support fallen-unit revival are confirmed parts of the faction identity, alongside Monolith and Canoptek units shown in official gameplay.",
+    considerInstead:
+      "If you prefer early pressure over a methodical climb, the Orks' confirmed large-army aggression is the opposite end of the launch roster.",
   },
   {
     slug: "adeptus-mechanicus",
@@ -116,12 +132,16 @@ export const factions: Faction[] = [
       "Linked structures can reduce unit production costs",
       "Network strength can improve defensive turrets",
     ],
-    verifyAtLaunch: [
+    unpublished: [
       "Network efficiency formula",
       "Building connection radius",
       "Best expansion patterns",
       "Unit production breakpoints",
     ],
+    whoShouldPick:
+      "Pick Adeptus Mechanicus if base layout itself is the fun: it is the faction's Dawn of War debut, and the confirmed Noosphere mechanic links production buildings to cut unit costs and strengthen turrets.",
+    considerInstead:
+      "If you want the most straightforward first campaign, the Space Marines' elite-squad doctrine asks less of your base planning than maintaining a linked network.",
   },
 ];
 
@@ -150,7 +170,7 @@ export const features = [
 
 export const roadmap = [
   {
-    date: "LIVE · PATCH 2 (DEC 18)",
+    date: "LIVE · PATCH 2 (DEC 17)",
     label: "Ork & Walker Rebalance",
     detail: "Ork & Walker balance pass, stability fixes, and new Space Marine Army Painter decals.",
   },

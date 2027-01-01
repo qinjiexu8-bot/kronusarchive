@@ -34,7 +34,7 @@ export default function StandardsPage() {
                   Trust Is a Battlefield Asset.
                 </h1>
                 <p style={{ color: "var(--ink-muted)", fontSize: "18px", maxWidth: "680px" }}>
-                  We separate publisher-confirmed facts, reported observations from cited press coverage, and our own labeled synthesis. The author has not played the game, so nothing here is presented as first-hand testing.
+                  Publisher-confirmed facts, reported observations from cited press coverage, and labeled editorial synthesis are kept separate. The author, Jerry Thomas, has not played the game, so nothing here is presented as first-hand testing.
                 </p>
               </div>
             </div>
@@ -44,7 +44,7 @@ export default function StandardsPage() {
         <section className="dossier-body shell">
           <aside className="dossier-summary">
             <p className="kicker">Archive Status</p>
-            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", margin: "8px 0 16px" }}>Launch Edition</h2>
+            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "28px", margin: "8px 0 16px" }}>Current Edition</h2>
             <p style={{ color: "var(--ink-muted)", fontSize: "14px" }}>
               The current archive combines first-party records with labeled synthesis based on official patch direction, series precedent, and cited reporting. It contains no first-hand gameplay testing.
             </p>
@@ -76,7 +76,7 @@ export default function StandardsPage() {
                 Version-Checked Reviews &amp; Corrections.
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                Every published guide undergoes editorial verification against live Steam builds and official patch notes. Learn more on the <Link href="/about" style={{ color: "var(--accent-gold)" }}>About page</Link>, or report a discrepancy through <Link href="/contact" style={{ color: "var(--accent-gold)" }}>Contact &amp; Corrections</Link>.
+                Every published guide is checked against official patch notes, the Steam store record, and cited reporting. Because the author has not played the game, no guide claims verification against a live build. Learn more on the <Link href="/about" style={{ color: "var(--accent-gold)" }}>About page</Link>, or report a discrepancy through <Link href="/contact" style={{ color: "var(--accent-gold)" }}>Contact &amp; Corrections</Link>.
               </p>
             </article>
 
@@ -89,7 +89,7 @@ export default function StandardsPage() {
                 <strong>“Confirmed”</strong> means a primary source explicitly supports the claim.
                 <strong>“Observed”</strong> means a mechanic is visible in official gameplay footage but lacks published rules.
                 <strong>“Estimated”</strong> means we provide a useful range or likely answer derived from comparable games, series precedent, or several credible reports; the page must name the basis and confidence level.
-                <strong>“Tested”</strong> requires a live game version, repeatable method, and verification date.
+                <strong>“Tested”</strong> requires a live game version, repeatable method, and verification date — a label this archive does not currently use, since the author has not played the game.
               </p>
             </article>
 
@@ -99,7 +99,7 @@ export default function StandardsPage() {
                 No Fabricated Data.
               </h2>
               <p style={{ color: "var(--ink-muted)" }}>
-                We do not present estimates as official facts. Before launch, we may publish useful ranges, likely player counts, hardware targets, and provisional recommendations when a defensible comparison exists. Exact damage values and optimal build orders still require observable or repeatable evidence.
+                Estimates are never presented as official facts. Where a defensible comparison exists, the archive may publish labeled ranges, hardware planning bands, and provisional recommendations with their basis stated. Exact damage values, win rates, and optimal build orders are not published without a primary source or cited, repeatable evidence.
               </p>
             </article>
           </div>

@@ -77,7 +77,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     datePublished: post.datePublished,
     dateModified: post.dateModified,
     author: {
-      "@type": "Organization",
+      "@type": "Person",
       name: post.author,
       url: `${site.url}/about`,
     },
