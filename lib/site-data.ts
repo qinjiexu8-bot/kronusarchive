@@ -188,7 +188,7 @@ export const roadmap = [
 
 export const facts = [
   ["Release status", "Out now globally (Dec 3, 2026)"],
-  ["Latest patch", "Patch 2 (Dec 17) · Patch 1 · Hotfix 1.0.5"],
+  ["Latest patch", "Patch 2 (Dec 17) · Hotfix 1.0.6 · Patch 1"],
   ["Steam download", "125 GB storage · Cloud Saves live"],
   ["Platform", "Windows 11 PC (64-bit) via Steam"],
   ["Launch factions", "Space Marines, Orks, Necrons, Adeptus Mechanicus"],

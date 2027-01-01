@@ -2386,7 +2386,7 @@ export const blogPosts: BlogPost[] = [
 
 <nav aria-label="Article contents"><strong>Jump to update:</strong> <a href="#patch-2">Patch 2 (Dec 17)</a> · <a href="#patch-1">Patch 1 (Dec 10)</a> · <a href="#hotfix-1-0-6">Hotfix 1.0.6 (Dec 8)</a> · <a href="#hotfix-1-0-5">Hotfix 1.0.5 (Dec 4)</a> · <a href="#day-1-patch">Day 1 Patch (Dec 3)</a> · <a href="#hotfix-1-0-3">Hotfix 1.0.3 (Dec 1)</a></nav>
 
-<h2 id="patch-2">1. Patch 2 Highlights (December 17–18, 2026)</h2>
+<h2 id="patch-2">1. Patch 2 Highlights (December 17, 2026)</h2>
 <p>The second major post-launch update zeroes in on mid-to-late-game armored walkers, Ork balance, stability, and tabletop customization:</p>
 <ul>
   <li><strong>Ork &amp; Walker Rebalancing:</strong> Adjusted combat pacing for <a href="/blog/dawn-of-war-4-orks-faction-guide">Ork forces</a> and heavy Walker units across factions (see updated rankings in our <a href="/blog/dawn-of-war-4-tier-list-factions-units">Patch 2 Tier List</a>).</li>
